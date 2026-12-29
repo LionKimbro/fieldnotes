@@ -1,0 +1,109 @@
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
+const locations={
+ hav:['Havana',-82.35,23.14,'Port, Cuban government and civilian accounts'],
+ gtmo:['Guantánamo Bay',-75.15,19.91,'U.S. base and defensive preparations'],
+ dc:['Washington, D.C.',-77.04,38.9,'U.S. policy and Congress'],
+ ny:['New York',-74,40.75,'United Nations headquarters'],
+ palm:['Palm Beach',-80.04,26.69,'Mar-a-Lago briefing'],
+ keys:['Key West',-81.78,24.56,'Possible target in the May allegation'],
+ fl:['Florida',-81.8,28.6,'Regional context for reported aircraft movements'],
+ caracas:['Caracas',-66.9,10.49,'January raid and Venezuelan oil supply'],
+ tehran:['Tehran',51.39,35.69,'Iran, named in a U.S. intelligence assessment']
+}
+const globe=topojson.feature(world,world.objects.countries)
+const bay=new Image();bay.src='assets/bay.webp'
+let mode='bay',zoom=1,dx=0,dy=0,anchor='hav',site='hav'
+const carto=$('#carto'), canvas=$('#plot'), ctx=canvas.getContext('2d')
+function geoXY(lon,lat){
+ return [((lon+180)/360*16384-4442)*800,((1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)*8192-7107)*800]
+}
+function mapAt(next,loc='hav'){
+ mode=next;anchor=loc;zoom=1;dx=dy=0;draw()
+ carto.animate([{opacity:.55,transform:'scale(.98)'},{opacity:1,transform:'none'}],{duration:300})
+}
+function draw(){
+ const W=canvas.clientWidth,H=canvas.clientHeight
+ if(!W||!H)return
+ const r=Math.min(2,window.devicePixelRatio||1)
+ canvas.width=W*r;canvas.height=H*r;ctx.scale(r,r)
+ let html='',credit='',scale=0
+ function label(cls,x,y,title,attr=''){
+ const kind=cls.includes('pin')||cls=='spot'?'button':'div'
+ html+='<'+kind+' class="'+cls+'" style="left:'+x+'px;top:'+y+'px" '+attr+'>'+title+'</'+kind+'>'
+ }
+ if(mode==='bay'){
+ let s=Math.max(W/2900,H/2320)*zoom,[cx,cy]=geoXY(-82.343,23.139)
+ let x=Math.min(0,Math.max(W-4000*s,W/2-cx*s+dx)),y=Math.min(0,Math.max(H-3200*s,H/2-cy*s+dy))
+ if(bay.naturalWidth)ctx.drawImage(bay,x,y,4000*s,3200*s)
+ scale=2.81/s
+ const xy=(a,b)=>geoXY(a,b).map((v,i)=>v*s+(i?y:x))
+ for(let [a,b,t,c='place'] of [[-82.364,23.139,'Havana','place big'],[-82.353,23.132,'Old Havana'],[-82.329,23.124,'Regla'],[-82.338,23.136,'Havana Bay','sea'],[-82.356,23.155,'Straits of Florida','sea'],[-82.318,23.153,'Habana del Este'],[-82.347,23.148,'La Cabaña']]){
+ let [u,v]=xy(a,b)
+ if(u>26&&u<W-32&&v>60&&v<H-13&&!(W<560&&['La Cabaña','Habana del Este','Regla'].includes(t)))label(c,u,v,t)
+ }
+ const [u,v]=xy(-82.3345,23.144)
+ label('spot',u,v,'<strong><em>Shipyard area</em>Casablanca</strong>','data-location="hav" aria-label="Casablanca shipyard area, approximate"')
+ credit='<a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>'
+ }else{
+ let global=mode==='world',p=global?d3.geoNaturalEarth1():d3.geoMercator()
+ let center=locations[anchor].slice(1,3)
+ if(!global){
+ let broad=['dc','ny','caracas'].includes(anchor)
+ p.center(broad?[-76,26]:[-79.9,23.4]).scale(Math.min(W/(broad?47:23),H/(broad?45:15))*57.3*zoom)
+ if(zoom>1.4)p.center(center)
+ scale=6371000*Math.cos(center[1]*Math.PI/180)/p.scale()
+ }else p.fitExtent([[12,34],[W-12,H-15]],{type:'Sphere'}).scale(p.scale()*zoom)
+ p.translate([W/2+dx,H/2+dy])
+ let path=d3.geoPath(p,ctx)
+ ctx.beginPath();path(d3.geoGraticule().step([global?30:5,global?30:5])());ctx.strokeStyle='#294351';ctx.lineWidth=.6;ctx.stroke()
+ for(let f of globe.features){
+ if(f.id==='192')continue
+ ctx.beginPath();path(f);ctx.fillStyle='#405d67';ctx.fill();ctx.strokeStyle='#789098';ctx.lineWidth=.55;ctx.stroke()
+ }
+ ctx.beginPath();path(cuba);ctx.fillStyle='#91ada7';ctx.fill();ctx.strokeStyle='#c1d2c9';ctx.stroke()
+ const spread=global&&zoom<2
+ let items=spread?['hav','dc','caracas','tehran']:Object.keys(locations)
+ if(!items.includes(anchor))items.push(anchor)
+ let taken=[]
+ for(let key of [anchor,...items.filter(k=>k!==anchor)]){
+ let [name,a,b]=locations[key],[x,y]=p([a,b])
+ if(x<0||y<0||x>W||y>H)continue
+ let side=['dc','fl','hav','keys','caracas'].includes(key)?' west':''
+ if(x<115)side=''
+ if(x>W-130)side=' west'
+ if(key==='fl'&&mode==='region'&&W>570)side=' up'
+ let canFit=!taken.some(([xx,yy,d])=>Math.abs(y-yy)<26&&Math.abs(x-xx)<110&&d===side)
+ if(canFit)taken.push([x,y,side])
+ label('pin'+side+(key===anchor?' hot':''),x,y,canFit?'<span>'+name+'</span>':'','data-location="'+key+'" title="'+name+'" aria-label="'+name+'"')
+ }
+ credit='<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · Places indicate context, not routes'
+ }
+ $('#labels').innerHTML=html
+ $('#credit').innerHTML=credit
+ $('#inset').hidden=mode!=='bay'
+ $('#maptabs').innerHTML=['bay','region','world'].map((m,i)=>'<button data-map="'+m+'" class="'+(m===mode?'active':'')+'">'+['Havana Bay','Region','World'][i]+'</button>').join('')
+ $('#scalebar').hidden=!scale
+ if(scale){let d=[50,100,200,500,1000,2000,5000,10000,20000,50000,100000,200000,500000,1000000].filter(v=>v<scale*110).pop()||50
+ $('#scalebar').style.width=d/scale+'px';$('#scalebar').innerHTML='<span>'+(d>=1000?d/1000+' km':d+' m')+'</span>'}
+}
+function zoomBy(f){
+ if(!f){mapAt(mode,anchor);return}
+ let z=Math.max(1,Math.min(mode==='bay'?4:9,zoom*f))
+ dx*=z/zoom;dy*=z/zoom;zoom=z
+ if(z===1)dx=dy=0
+ draw()
+}
+let drag
+carto.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;drag=[e.clientX-dx,e.clientY-dy];carto.setPointerCapture(e.pointerId)})
+carto.addEventListener('pointermove',e=>{if(!drag)return;dx=e.clientX-drag[0];dy=e.clientY-drag[1];draw()})
+carto.onlostpointercapture=()=>drag=null
+carto.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.shiftKey)return;e.preventDefault();zoomBy(e.deltaY<0?1.25:.8)},{passive:false})
+new ResizeObserver(draw).observe(carto);bay.onload=draw
+function locator(){
+ let c=$('#locator').getContext('2d'),p=d3.geoMercator().center([-79,22.9]).translate([185,96]).scale(1220),path=d3.geoPath(p,c)
+ c.fillStyle='#102736';c.fillRect(0,0,370,195)
+ c.fillStyle='#4b6671';c.beginPath();path(globe);c.fill()
+ c.beginPath();path(cuba);c.fillStyle='#d8dfd8';c.fill()
+ c.beginPath();c.arc(...p([-82.34,23.14]),8,0,Math.PI*2);c.fillStyle='#f46542';c.fill();c.strokeStyle='white';c.lineWidth=2;c.stroke()
+}
+locator()

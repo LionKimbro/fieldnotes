@@ -1,0 +1,36 @@
+const photos = {
+jet:['F-35A Lightning II in flight · 2013','Donald R. Allen / U.S. Air Force'],
+base:['Guantánamo Bay naval station · 2010','Bill Mesta / U.S. Navy'],
+tanker:['KC-46 Pegasus tanker · 2016','Christopher Okula / U.S. Air Force'],
+city:['Havana waterfront · 2019','RenaatPeeters','by-sa/4.0'],
+port:['Havana Bay · NASA archive','NASA / U.S. government'],
+harbor:['Havana port · 2018','kuhnmi','by/2.0'],
+palace:['Palace of the Revolution · 2015','Maxence','by-sa/2.0'],
+caracas:['Caracas · 2010','Olga Berrios','by/2.0'],
+capitol:['U.S. Capitol · 2013','Martin Falbisoner','by-sa/3.0'],
+caine:['Dan Caine · 2026','Benjamin D. Applebaum / U.S. DoD'],
+donovan:['Francis Donovan · 2026','U.S. Marine Corps'],
+trump:['Donald Trump · 2025','Daniel Torok / White House'],
+rubio:['Marco Rubio · 2025','U.S. Department of State'],
+un:['António Guterres · 2025','Österreichisches Außenministerium','by/2.0'],
+diaz:['Miguel Díaz-Canel · 2025','El divo de placetas','by-sa/4.0'],
+bruno:['Bruno Rodríguez · 2013','MRECIC ARG','by-sa/2.0']
+};
+const photoURLs = {
+  "tanker": "https://commons.wikimedia.org/wiki/File:KC-46_Pegasus_prepares_to_refuel_C-17_%28cropped%29.jpg",
+  "base": "https://commons.wikimedia.org/wiki/File:US_Navy_100506-N-8241M-191_An_aerial_view_of_Bulkeley_Hall_at_Naval_Station_Guantanamo_Bay%2C_Cuba._Bulkeley_Hall_is_the_naval_station_headquarters_and_administration_building.jpg",
+  "un": "https://commons.wikimedia.org/wiki/File:Beate_Meinl-Reisinger_New-York_visit_-_March_2025_-_MGR8622_%28cropped_1%29.jpg",
+  "capitol": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+  "caracas": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+  "trump": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+  "rubio": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg",
+  "caine": "https://commons.wikimedia.org/wiki/File:Gen_J._Daniel_Caine_%282%29.jpg",
+  "donovan": "https://commons.wikimedia.org/wiki/File:Gen_Francis_L._Donovan.jpg",
+  "diaz": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg",
+  "bruno": "https://commons.wikimedia.org/wiki/File:Bruno_Rodriguez_Parrilla_%288592488549%29_%28cropped%29.jpg",
+  "jet": "https://commons.wikimedia.org/wiki/File:F-35A_flight_%28cropped%29.jpg",
+  "port": "https://commons.wikimedia.org/wiki/File:La_Habana_Nasa.jpg",
+  "harbor": "https://commons.wikimedia.org/wiki/File:Havana_Port_%2840389777970%29.jpg",
+  "city": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+  "palace": "https://commons.wikimedia.org/wiki/File:Comit%C3%A9_Central_del_Partido_Comunista_-_Palacio_de_la_Revolucion_%2818086011665%29.jpg"
+};
