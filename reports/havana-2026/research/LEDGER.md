@@ -72,6 +72,7 @@ The crisis extended beyond electricity and transport: municipal services depende
 
 - Emergency restrictions → 2026-02-07 / Havana introduces emergency fuel restrictions
 - Later water and sanitation crisis → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+- Dengue by September → 2026-09-22 / Dengue estimated at seven times the expected level
 
 ## 2026-02-20 Reporting — Tankers encounter a tightening fuel blockade
 
@@ -108,6 +109,8 @@ The state newspaper Invasor, quoted by Reuters, said an initially peaceful prote
 - Background to the protests → 2026-02-07 / Havana introduces emergency fuel restrictions
 - Talks confirmed the same day → 2026-03-13 / Havana confirms talks with Washington
 - National outage three days later → 2026-03-16 / Cuba suffers a nationwide blackout
+- Havana protests in May → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+- June peak → 2026-06-30 / Protests reach a 2026 high in June
 
 ## 2026-03-16  — Trump muses about taking Cuba
 
@@ -132,6 +135,31 @@ The power system had already been in severe difficulty since 2024. The interrupt
 - Public frustration → 2026-03-13 / Residents protest power cuts and shortages
 - Fuel rationing → 2026-02-07 / Havana introduces emergency fuel restrictions
 - UN response → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- Second collapse five days later → 2026-03-21 / A second national blackout follows within a week
+
+## 2026-03-21  — A second national blackout follows within a week
+
+Grid operator · reporting · Civilian · gridtwo
+
+The national grid failed again on the evening of Saturday, March 21, five days after the previous collapse. [OnCubaNews with EFE](https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/) · [Martí Noticias](https://www.martinoticias.com/a/cuba-sufre-sexto-apag%C3%B3n-nacional-del-a%C3%B1o-tras-colapso-total-del-sistema-el%C3%A9ctrico/473519.html)
+
+Reports count March’s failures differently. OnCuba and EFE list two nationwide collapses and a partial one on March 4. The UN coordinator in Cuba later said the grid had disconnected three times that month. [OnCubaNews with EFE](https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/) · [UN News](https://news.un.org/en/story/2026/04/1167254)
+
+- First national blackout → 2026-03-16 / Cuba suffers a nationwide blackout
+- UN relief plan four days later → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- Failures resume in July → 2026-07-06 / The national grid fails for the first time since March
+
+## 2026-03-24  — An international aid convoy reaches Havana by sea
+
+Reported · Civilian · convoy
+
+The first of three expected ships from the Our America Convoy arrived from Mexico on March 24. AP reported solar panels, bicycles, food and medicine aboard. More than 650 people from 33 countries took part in the wider convoy, organized by international activists. [Associated Press via WLRN](https://www.wlrn.org/americas/2026-03-24/aid-vessel-arrives-in-havana-as-cubas-economic-and-energy-crises-deepen)
+
+AP described residents already coping with two islandwide blackouts in recent days. The report does not establish how the cargo was eventually distributed. [Associated Press via WLRN](https://www.wlrn.org/americas/2026-03-24/aid-vessel-arrives-in-havana-as-cubas-economic-and-energy-crises-deepen)
+
+- Blackout three days earlier → 2026-03-21 / A second national blackout follows within a week
+- UN relief plan the next day → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- Later U.S. aid through the Church → 2026-07-21 / First shipment of a U.S. aid package reaches Havana
 
 ## 2026-03-25  — UN expands humanitarian operations for the energy crisis
 
@@ -145,6 +173,8 @@ The accompanying needs assessment described shortages affecting health care, wat
 - Delivery exception → 2026-03-31 / Russian crude reaches Matanzas under an exception
 - Later sanitation crisis → 2026-09-30 / Havana’s water system deteriorates amid power cuts
 - Humanitarian operations in October → 2026-10-19 / World Food Programme describes costly relief operations
+- April update → 2026-04-06 / UN says one oil delivery has not ended the emergency
+- Funding by June → 2026-06-04 / UN tells member states a third of relief funding has arrived
 
 ## 2026-03-31  — Russian crude reaches Matanzas under an exception
 
@@ -157,6 +187,20 @@ Other limited supplies were entering separately. Reuters reported on March 25 th
 - February shipping disruption → 2026-02-20 / Tankers encounter a tightening fuel blockade
 - Private supply later expands → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
 - Continuing humanitarian need → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- Needs after the delivery → 2026-04-06 / UN says one oil delivery has not ended the emergency
+- Reserves run out → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+
+## 2026-04-06  — UN says one oil delivery has not ended the emergency
+
+UN briefing · Civilian · aprilneeds
+
+UN Resident Coordinator Francisco Pichón said more than 96,000 surgeries were pending, including 11,000 for children. About one million people depended on water delivered by truck, a service itself limited by the diesel shortage. [UN News](https://news.un.org/en/story/2026/04/1167254)
+
+Pichón said humanitarian needs remained despite the arrival of Russian oil. The UN had raised $26.2 million and reported a $68 million gap. The briefing did not give the date of the surgery count. [UN News](https://news.un.org/en/story/2026/04/1167254)
+
+- The Russian delivery → 2026-03-31 / Russian crude reaches Matanzas under an exception
+- March relief plan → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- Surgery backlog in May → 2026-05-15 / UN and WHO describe hospitals suspending operations
 
 ## 2026-04-12  — Díaz-Canel describes Cuba’s defense strategy
 
@@ -170,6 +214,37 @@ The interview documents the government’s publicly stated military posture. Act
 - Public material on Cuban drone technology → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - December invasion warning → 2026-12-19 / Díaz-Canel warns against invasion
 
+## 2026-05-13 Night — Protests spread in Havana as Cuba reports no diesel or fuel oil
+
+Reported · Civilian · mayprotest
+
+Energy Minister Vicente de la O Levy said Cuba had “absolutely no” fuel oil or diesel. Some Havana districts were without power for 20 to 22 hours a day, he said. [Reuters via Yahoo News](https://www.yahoo.com/news/articles/cuba-run-diesel-fuel-oil-005822381.html)
+
+That night hundreds of people in several outlying neighborhoods blocked roads with burning rubbish. Reuters called it Havana’s largest single night of protest since the energy crisis began. [Reuters via Yahoo News](https://www.yahoo.com/news/articles/cuba-run-diesel-fuel-oil-005822381.html)
+
+Accounts differ on when the Russian oil ran out: AP later put it at the end of April, while AFP reported the minister’s statement in mid-May. Díaz-Canel answered a U.S. offer of $100 million in aid by saying Washington should lift the blockade. [Associated Press via WTOP](https://wtop.com/world/2026/07/island-wide-blackout-hits-cuba-as-its-fuel-reserve-dwindles/) · [France 24 with AFP](https://www.france24.com/en/americas/20260514-cuba-oil-reserves-have-run-out-blackouts-fuel-shortages-spark-protests)
+
+- The delivery that had run out → 2026-03-31 / Russian crude reaches Matanzas under an exception
+- March protests in Morón → 2026-03-13 / Residents protest power cuts and shortages
+- Hospitals two days later → 2026-05-15 / UN and WHO describe hospitals suspending operations
+- Drone allegations four days later → 2026-05-17 / A drone threat enters public debate
+- Protests peak in June → 2026-06-30 / Protests reach a 2026 high in June
+
+## 2026-05-15  — UN and WHO describe hospitals suspending operations
+
+UN briefing · Civilian · hospitals
+
+After a three-day visit, OCHA’s Edem Wosornu and WHO’s Altaf Musani said more than 100,000 patients were waiting for surgery, including 11,000 children. Blackouts of up to 20 hours had led hospitals to suspend non-emergency operations. [UN News](https://news.un.org/en/story/2026/05/1167524)
+
+They described disruption to ambulances, maternity care and cancer treatment. With pumps out of service, staff carried water upstairs while women gave birth. [UN News](https://news.un.org/en/story/2026/05/1167524)
+
+The figure for children is unchanged from April, and neither briefing explained how patients were counted. The backlog should not be read as entirely caused by the 2026 fuel shortage. [UN News](https://news.un.org/en/story/2026/04/1167254) · [UN News](https://news.un.org/en/story/2026/05/1167524)
+
+- April’s count → 2026-04-06 / UN says one oil delivery has not ended the emergency
+- Fuel reserves exhausted → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+- WHO’s November visit → 2026-11-24 / WHO warns of severe pressures on Cuban health care
+- Medicine shortages in December → 2026-12-17 / State drugmaker says it has stopped making antidepressants
+
 ## 2026-05-17  — A drone threat enters public debate
 
 Intelligence claim · Policy · drones
@@ -182,6 +257,7 @@ The Cuban embassy subsequently invoked the right of self-defense; Foreign Minist
 - Earlier public evidence → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - Later State Department assessment → 2026-07-20 / Washington links the drones to Iran
 - How the evidence held up → 2026-12-28 / What do the published images show?
+- Havana protests that week → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
 
 ## 2026-05-22 Analysis — Cuban imagery documents unmanned aircraft before the strike
 
@@ -198,6 +274,75 @@ This supports the existence of Cuban unmanned aircraft and some evidence of mili
 - Later official assessment → 2026-07-20 / Washington links the drones to Iran
 - December photographic evidence → 2026-12-28 / What do the published images show?
 
+## 2026-06-04  — UN tells member states a third of relief funding has arrived
+
+UN briefing · automatic transcript · Civilian · junebrief
+
+OCHA said about $31 million of a $94 million plan had been secured. The UN coordinator said 2.7 million people were affected by water shortages, and that the national water system was operating with 37% of the fuel it needed. [UN Transcripts · OCHA](https://transcripts.un.org/en/asset/k1k/k1kwb8umzw)
+
+He also reported 2,900 metric tons of delayed food and said about 30% of essential medicines were available. U.S. representatives pointed to $9 million in aid since Hurricane Melissa and a further $100 million package through the Catholic Church. [UN Transcripts · OCHA](https://transcripts.un.org/en/asset/k1k/k1kwb8umzw)
+
+These figures come from a machine-generated transcript that is not an official record and contains recognition errors. [UN Transcripts · OCHA](https://transcripts.un.org/en/asset/k1k/k1kwb8umzw)
+
+- The plan announced in March → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- First U.S. shipment → 2026-07-21 / First shipment of a U.S. aid package reaches Havana
+- Water shortages by August → 2026-09-15 / UN links power cuts to water shortages and vaccination risks
+
+## 2026-06-15 From this date — Cuba ends the school year early
+
+Government measure · Civilian · schoolclose
+
+The education ministry began a gradual end to the school year on June 15, citing the lack of fuel and related logistical limits. University entrance exams were canceled. [UPI](https://www.upi.com/Top_News/World-News/2026/06/01/latam-cuba-energy-crisis-educational-system/6251780339940/) · [EFE via Swissinfo](https://www.swissinfo.ch/spa/el-curso-escolar-en-cuba-comenzar%C3%A1-en-septiembre,-tras-un-cierre-adelantado-por-la-crisis/91930132)
+
+Reports disagree on how much was lost: UPI and The New York Times say about two weeks, while AP later said a month. UNESCO’s regional director told the Times that all 240 boarding schools had closed during the semester. [UPI](https://www.upi.com/Top_News/World-News/2026/06/01/latam-cuba-energy-crisis-educational-system/6251780339940/) · [The New York Times via The Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/cuba-schools-closed-us-oil-embargo-20260622.html) · [Associated Press via KSAT](https://www.ksat.com/business/2026/09/01/schools-reopen-across-cuba-as-fuel-water-and-power-shortages-persist/)
+
+The U.S. government rejected blame. The State Department questioned why schools lacked fuel while Interior Ministry forces had it. [The New York Times via The Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/cuba-schools-closed-us-oil-embargo-20260622.html)
+
+- Fuel reserves run out → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+- Schools reopen in September → 2026-09-01 / Schools reopen with teachers, uniforms and food in short supply
+
+## 2026-06-30 Month total — Protests reach a 2026 high in June
+
+Monitoring groups · Civilian · protestcount
+
+The rights group Cubalex counted 253 public protests in June, its highest monthly total since monitoring began in 2022. It counted 199 in July and 94 in August. Pot-banging protests over outages had already returned to central Havana on May 30. [ADN Cuba](https://adncuba.com/tendencias/cacerolazos-y-protestas-el-descontento-que-el-regimen-no-logro-contener-en-2026/) · [Infobae](https://www.infobae.com/america/america-latina/2026/06/01/los-apagones-asfixian-a-los-cubanos-y-hubo-nuevos-cacerolazos-en-la-calles-de-la-habana/)
+
+Another group, the Observatorio Cubano de Conflictos, counted far fewer in-person protests: 107 in June, 72 in July and 34 in August. Its widely quoted July record of 1,415 also includes complaints and critical statements, so the two groups’ totals cannot be combined. [Infobae](https://www.infobae.com/cuba/2026/09/02/cuba-registro-1185-protestas-denuncias-y-expresiones-criticas-contra-el-regimen-en-agosto/)
+
+The groups use different methods, but both show street protests falling after June. The conflict monitor ACLED also places a peak in June and calls 2026 Cuba’s most active protest year since its coverage began in 2018. [ADN Cuba](https://adncuba.com/tendencias/cacerolazos-y-protestas-el-descontento-que-el-regimen-no-logro-contener-en-2026/) · [Infobae](https://www.infobae.com/cuba/2026/09/02/cuba-registro-1185-protestas-denuncias-y-expresiones-criticas-contra-el-regimen-en-agosto/) · [Infobae](https://www.infobae.com/cuba/2026/12/21/cuba-registro-en-2026-el-mayor-ciclo-de-protestas-de-su-historia-apagones-arrestos-y-represion-en-las-carceles/)
+
+- Havana protests in May → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+- March protests in Morón → 2026-03-13 / Residents protest power cuts and shortages
+- July’s grid failures → 2026-07-06 / The national grid fails for the first time since March
+- Protests in October → 2026-10-30 / Residents block a Havana avenue as protests continue
+
+## 2026-07-06  — The national grid fails for the first time since March
+
+Grid operator · reporting · Civilian · julygrid
+
+A total grid failure on July 6 cut power to a country of nearly 10 million people. The state utility reported it on social media and said the cause was under investigation. [Associated Press via WTOP](https://wtop.com/world/2026/07/island-wide-blackout-hits-cuba-as-its-fuel-reserve-dwindles/) · [OnCubaNews with EFE](https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/)
+
+Lina May, 36, told AP she needed to buy charcoal to cook rice. Richard Valdés, 40, said there would be no water or gas until power returned. AP reported that rationed outages could already last more than 24 hours. [Associated Press via WTOP](https://wtop.com/world/2026/07/island-wide-blackout-hits-cuba-as-its-fuel-reserve-dwindles/)
+
+Díaz-Canel accused Washington of trying to incite unrest by strangling Cuba’s fuel supply. AP also described an aging and crumbling grid. [Associated Press via WTOP](https://wtop.com/world/2026/07/island-wide-blackout-hits-cuba-as-its-fuel-reserve-dwindles/)
+
+- Last national failure, in March → 2026-03-21 / A second national blackout follows within a week
+- Two more within eight days → 2026-07-14 / The grid collapses for the third time in eight days
+- Fuel reserves exhausted in May → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+
+## 2026-07-14  — The grid collapses for the third time in eight days
+
+Grid operator · reporting · Civilian · julythird
+
+National failures followed on July 10 and July 14. The third began at about 11:00 and left about 10 million people without power. Recovery from each of the previous two had taken more than 24 hours. [Al Jazeera](https://www.aljazeera.com/news/2026/7/14/cubas-power-grid-collapses-again-triggering-third-blackout-in-10-days) · [OnCubaNews with EFE](https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/)
+
+Residents had banged pots in scattered Havana protests the week before. The Cuban government blamed the fuel blockade; U.S. Ambassador to the UN Michael Waltz blamed Cuba’s leaders. [Al Jazeera](https://www.aljazeera.com/news/2026/7/14/cubas-power-grid-collapses-again-triggering-third-blackout-in-10-days)
+
+- First July failure → 2026-07-06 / The national grid fails for the first time since March
+- Protest counts → 2026-06-30 / Protests reach a 2026 high in June
+- State Department drone report six days later → 2026-07-20 / Washington links the drones to Iran
+- August failures → 2026-08-02 / The grid fails again, then falters during recovery
+
 ## 2026-07-20  — Washington links the drones to Iran
 
 U.S. assessment · Policy · report
@@ -210,6 +355,21 @@ That assessment concerns acquisition and advice. It gives no date for an attack 
 - Earlier public material → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - December justification → 2026-12-28 / Washington argues it acted to prevent a threat
 - Photos released after strike → 2026-12-28 / What do the published images show?
+- Blackouts that month → 2026-07-14 / The grid collapses for the third time in eight days
+
+## 2026-07-21  — First shipment of a U.S. aid package reaches Havana
+
+U.S. and Church accounts · Civilian · usaid
+
+The first shipment of a $100 million U.S. program arrived on July 21 with food and hygiene supplies for about 700 families. Cáritas, the Catholic charity, began distributing it the next day in Mayabeque and Artemisa provinces. [UPI](https://www.upi.com/Top_News/World-News/2026/07/23/latam-cuba-us-humanitarian-aid/8191784830774/)
+
+Cuba’s trade ministry acknowledged the delivery and said U.S. restrictions continued to harm the economy. Washington said the Church channel would keep aid from being diverted by the state. [UPI](https://www.upi.com/Top_News/World-News/2026/07/23/latam-cuba-us-humanitarian-aid/8191784830774/)
+
+A fifth flight for the Havana archdiocese arrived on December 2. Reports do not give a total number of families reached, or say how much of the $100 million has been delivered. [CiberCuba](https://en.cibercuba.com/noticias/2026-12-03-u1-e208574-s27061-nid347251-quinto-vuelo-ayuda-humanitaria-eeuu-llega-habana)
+
+- Aid offer during the May protests → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+- Drone report the previous day → 2026-07-20 / Washington links the drones to Iran
+- UN aid logistics in October → 2026-10-19 / World Food Programme describes costly relief operations
 
 ## 2026-07-30 Reporting — Cuba opens parts of the fuel market to private businesses
 
@@ -222,6 +382,88 @@ U.S. policy permitted certain fuel shipments to private Cuban businesses while r
 - Earlier limited deliveries → 2026-03-31 / Russian crude reaches Matanzas under an exception
 - Services still under pressure → 2026-09-30 / Havana’s water system deteriorates amid power cuts
 - Cost of humanitarian fuel → 2026-10-19 / World Food Programme describes costly relief operations
+- Blackouts days later → 2026-08-02 / The grid fails again, then falters during recovery
+
+## 2026-08-02 Late evening — The grid fails again, then falters during recovery
+
+Grid operator · reporting · Civilian · auggrid
+
+The grid collapsed nationwide late on Sunday, August 2, about a day after a partial failure in western Cuba. State television’s news director attributed it to an electrical oscillation. [Martí Noticias](https://www.martinoticias.com/a/cuba-sufre-sexto-apag%C3%B3n-nacional-del-a%C3%B1o-tras-colapso-total-del-sistema-el%C3%A9ctrico/473519.html) · [Al Jazeera](https://www.aljazeera.com/news/2026/8/3/grid-failure-plunges-cuba-into-nationwide-blackout)
+
+Al Jazeera and OnCuba report a further failure on August 3, hours after power began returning. Martí Noticias describes only recovery work that day. This difference helps explain why later counts of the year’s national blackouts do not agree. [Al Jazeera](https://www.aljazeera.com/news/2026/8/3/grid-failure-plunges-cuba-into-nationwide-blackout) · [OnCubaNews with EFE](https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/) · [Martí Noticias](https://www.martinoticias.com/a/cuba-sufre-sexto-apag%C3%B3n-nacional-del-a%C3%B1o-tras-colapso-total-del-sistema-el%C3%A9ctrico/473519.html)
+
+Al Jazeera described households struggling to keep food, cook or sleep in the summer heat. [Al Jazeera](https://www.aljazeera.com/news/2026/8/3/grid-failure-plunges-cuba-into-nationwide-blackout)
+
+- July’s three failures → 2026-07-14 / The grid collapses for the third time in eight days
+- Private fuel trade opens days earlier → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
+- September blackout → 2026-09-18 / A transmission failure sets off another national blackout
+
+## 2026-08-28 Reporting — Survey finds most respondents have skipped meals
+
+Survey · advocacy group · Civilian · hunger
+
+About eight in ten people surveyed said they had skipped breakfast, lunch or dinner during the previous six months because of the crisis. Among people over 61 it was nine in ten. [Infobae](https://www.infobae.com/cuba/2026/08/28/ocho-de-cada-diez-cubanos-se-salta-comidas-diarias-por-la-crisis/)
+
+The Observatorio Cubano de Derechos Humanos, a rights group critical of the government, reported more than 1,300 interviews in 79 municipalities and called the sample representative. The coverage gives no field dates. [Infobae](https://www.infobae.com/cuba/2026/08/28/ocho-de-cada-diez-cubanos-se-salta-comidas-diarias-por-la-crisis/)
+
+The news headline says people skip meals daily. The survey question, as described, covers any skipped meal over six months. [Infobae](https://www.infobae.com/cuba/2026/08/28/ocho-de-cada-diez-cubanos-se-salta-comidas-diarias-por-la-crisis/)
+
+- Food production in December → 2026-12-19 / Fuel restrictions deepen the collapse in food production
+- Ration book narrowed → 2026-11-28 / Cuba narrows its ration book to people classed as vulnerable
+- World Food Programme testimony → 2026-10-19 / World Food Programme describes costly relief operations
+
+## 2026-09-01  — Schools reopen with teachers, uniforms and food in short supply
+
+Reported · Civilian · schoolopen
+
+About 1.4 million students were due back on September 1. Education Minister Naima Trujillo said 73% of teaching needs were covered; about 3,000 teachers were being brought from eastern provinces to Havana. [EFE via Swissinfo](https://www.swissinfo.ch/spa/cuba-comenzar%C3%A1-el-curso-escolar-con-falta-de-profesores-y-dificultades-tremendas/91966677) · [Associated Press via KSAT](https://www.ksat.com/business/2026/09/01/schools-reopen-across-cuba-as-fuel-water-and-power-shortages-persist/)
+
+Uniform supplies met about 12% of primary school demand. AP cited state media saying some schools had only 15 days of food. Outages often exceeded 20 hours a day. [EFE via Swissinfo](https://www.swissinfo.ch/spa/cuba-comenzar%C3%A1-el-curso-escolar-con-falta-de-profesores-y-dificultades-tremendas/91966677) · [Associated Press via KSAT](https://www.ksat.com/business/2026/09/01/schools-reopen-across-cuba-as-fuel-water-and-power-shortages-persist/)
+
+- Early closure in June → 2026-06-15 / Cuba ends the school year early
+- Water and vaccination → 2026-09-15 / UN links power cuts to water shortages and vaccination risks
+- Illness in Havana → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+
+## 2026-09-15 Reporting — UN links power cuts to water shortages and vaccination risks
+
+UN data · secondary reporting · Civilian · waterscale
+
+OCHA said water shortages affected about 3.5 million people, around half of them in Havana. It warned that failing refrigeration put vaccination at risk for about 70,000 children. [Infobae](https://www.infobae.com/cuba/2026/09/15/la-onu-alerta-que-los-apagones-en-cuba-ponen-en-riesgo-la-vacunacion-de-70000-ninos/)
+
+Indexed text from OCHA’s August report compares that total with 2.1 million in April. The report itself could not be opened during this research. Other UN and official figures during the year range from 2.3 million to 2.7 million, and they do not always measure the same thing. [OCHA](https://www.unocha.org/publications/report/cuba/cuba-united-nations-plan-action-monthly-monitoring-august-2026) · [UN Transcripts · OCHA](https://transcripts.un.org/en/asset/k1k/k1kwb8umzw) · [UN Development Coordination Office](https://un-dco.org/stories/inside-cubas-deepening-crisis-how-un-keeping-essential-services-alive)
+
+- June water figures → 2026-06-04 / UN tells member states a third of relief funding has arrived
+- Reuters reporting from Havana → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+- Stored water and dengue → 2026-09-22 / Dengue estimated at seven times the expected level
+- December figures → 2026-12-21 / UN describes the scale of need a week before the strike
+
+## 2026-09-18 Afternoon — A transmission failure sets off another national blackout
+
+Grid operator · reporting · Civilian · septgrid
+
+A transmission-line failure on September 18 led to the disconnection of the national grid. EFE reported more than nine million people without power. By dusk, supply had returned to 5% of Havana customers. [EFE via El Informador](https://www.informador.mx/internacional/cuba-registra-un-nuevo-apagon-nacional-es-el-octavo-de-2026-20260918-0127.html) · [CBS News](https://www.cbsnews.com/news/cuba-power-grid-collapse-trump-administration-energy-blockade/)
+
+Mercedes Rodriguez, 60, told AP that “no one can stand these constant blackouts.” [CBS News](https://www.cbsnews.com/news/cuba-power-grid-collapse-trump-administration-energy-blockade/)
+
+EFE and OnCuba call this the eighth national blackout of 2026. ACAPS counts seven, and CBS says at least six. Whether outlets include August 3 is one likely reason. EFE’s report also uses the word “partial” once while describing a total disconnection. [EFE via El Informador](https://www.informador.mx/internacional/cuba-registra-un-nuevo-apagon-nacional-es-el-octavo-de-2026-20260918-0127.html) · [OnCubaNews with EFE](https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/) · [ACAPS](https://www.acaps.org/en/countries/cuba) · [CBS News](https://www.cbsnews.com/news/cuba-power-grid-collapse-trump-administration-energy-blockade/)
+
+- August failures → 2026-08-02 / The grid fails again, then falters during recovery
+- July failures → 2026-07-14 / The grid collapses for the third time in eight days
+- Water and illness in Havana → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+
+## 2026-09-22 Reporting — Dengue estimated at seven times the expected level
+
+Outside estimate · Civilian · dengue
+
+The Global Dengue Observatory estimated 7,133 cases in Cuba by mid-September, about 7.4 times the expected level. It put August at 3,214 cases, up from 2,173 in July. [Martí Noticias](https://www.martinoticias.com/a/cuba-acumula-en-2026-m%C3%A1s-de-7-veces-los-casos-de-dengue-esperados-esta-temporada-revela-informe/480363.html)
+
+Cuba’s health ministry acknowledged an increase on September 26 but had published no updated national total for 2026. Coverage links the rise to uncollected rubbish, water stored at home and limited fumigation. [Infobae](https://www.infobae.com/cuba/2026/10/06/los-apagones-y-la-basura-acumulada-favorecen-el-repunte-del-dengue-en-cuba/) · [Martí Noticias](https://www.martinoticias.com/a/cuba-acumula-en-2026-m%C3%A1s-de-7-veces-los-casos-de-dengue-esperados-esta-temporada-revela-informe/480363.html)
+
+Both reports rely on the same estimate, so they do not confirm each other. The first gives the August increase as 32%; its own figures imply about 48%. [Martí Noticias](https://www.martinoticias.com/a/cuba-acumula-en-2026-m%C3%A1s-de-7-veces-los-casos-de-dengue-esperados-esta-temporada-revela-informe/480363.html) · [Infobae](https://www.infobae.com/cuba/2026/10/06/los-apagones-y-la-basura-acumulada-favorecen-el-repunte-del-dengue-en-cuba/)
+
+- Rubbish collection in February → 2026-02-17 / Fuel shortages interrupt refuse collection
+- Water shortages → 2026-09-15 / UN links power cuts to water shortages and vaccination risks
+- Illness in Havana → 2026-09-30 / Havana’s water system deteriorates amid power cuts
 
 ## 2026-09-30 Reporting — Havana’s water system deteriorates amid power cuts
 
@@ -234,6 +476,8 @@ A U.S. embassy alert earlier in September also reported an increase in intestina
 - Earlier sanitation disruption → 2026-02-17 / Fuel shortages interrupt refuse collection
 - Partial fuel-market opening → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
 - Health system in November → 2026-11-24 / WHO warns of severe pressures on Cuban health care
+- National water figures → 2026-09-15 / UN links power cuts to water shortages and vaccination risks
+- Dengue estimates → 2026-09-22 / Dengue estimated at seven times the expected level
 
 ## 2026-10-19  — World Food Programme describes costly relief operations
 
@@ -246,6 +490,8 @@ She described additional funding needs for food aid and logistical support acros
 - March relief plan → 2026-03-25 / UN expands humanitarian operations for the energy crisis
 - Private deliveries → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
 - International response → 2026-10-28 / Cuba challenges the fuel blockade at the United Nations
+- U.S. aid through the Church → 2026-07-21 / First shipment of a U.S. aid package reaches Havana
+- December update → 2026-12-21 / UN describes the scale of need a week before the strike
 
 ## 2026-10-28  — Cuba challenges the fuel blockade at the United Nations
 
@@ -258,6 +504,20 @@ The General Assembly adopted A/RES/81/7 calling for an end to the longstanding U
 - January fuel restrictions → 2026-01-29 / Oil suppliers face a tariff threat
 - Humanitarian testimony → 2026-10-19 / World Food Programme describes costly relief operations
 - Cuba’s diplomatic response in December → 2026-12-28 / Cuba breaks diplomatic ties
+
+## 2026-10-30  — Residents block a Havana avenue as protests continue
+
+Monitoring groups · Civilian · octprotest
+
+Residents blocked Havana’s Avenida de Boyeros with rubbish containers on October 30. Pot-banging protests were also reported in Cabañas, west of the capital, on October 9 and 14. [Martí Noticias](https://www.martinoticias.com/a/apagones-inseguridad-y-represi%C3%B3n-marcan-las-denuncias-en-cuba-durante-octubre/483297.html) · [ADN Cuba](https://adncuba.com/tendencias/cacerolazos-y-protestas-el-descontento-que-el-regimen-no-logro-contener-en-2026/)
+
+Cubalex counted 48 public protests in October, up from 35 in September but far below June. The Observatorio Cubano de Conflictos counted 24 in-person protests and said a fall in overall complaints did not mean conditions had improved. [Cubalex](https://cubalex.org/informe/cuba-en-cifras-corte-mensual-de-represion-octubre-2026/) · [Martí Noticias](https://www.martinoticias.com/a/apagones-inseguridad-y-represi%C3%B3n-marcan-las-denuncias-en-cuba-durante-octubre/483297.html)
+
+Official figures cited in the coverage put about 2.5 million people under water interruptions, with 88% attributed to electrical problems. [Martí Noticias](https://www.martinoticias.com/a/apagones-inseguridad-y-represi%C3%B3n-marcan-las-denuncias-en-cuba-durante-octubre/483297.html)
+
+- June peak → 2026-06-30 / Protests reach a 2026 high in June
+- September blackout → 2026-09-18 / A transmission failure sets off another national blackout
+- UN debate two days earlier → 2026-10-28 / Cuba challenges the fuel blockade at the United Nations
 
 ## 2026-11-12  — Trump puts force on the table
 
@@ -281,6 +541,20 @@ He also reported that infant mortality had already increased to 9.9 per thousand
 - Water and electricity failures → 2026-09-30 / Havana’s water system deteriorates amid power cuts
 - UN emergency response → 2026-03-25 / UN expands humanitarian operations for the energy crisis
 - December assessment → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
+- Hospitals in May → 2026-05-15 / UN and WHO describe hospitals suspending operations
+- Medicine production → 2026-12-17 / State drugmaker says it has stopped making antidepressants
+
+## 2026-11-28 Reporting — Cuba narrows its ration book to people classed as vulnerable
+
+Government measure · reporting · Civilian · rationbook
+
+Ration-book support is being limited to 883,000 people, about 9% of the population, according to Labor Ministry figures. The system had provided near-universal subsidized goods since 1962. The minister announced the change in late October. [Infobae](https://www.infobae.com/cuba/2026/11/28/cuba-limita-la-libreta-de-abastecimiento-a-883000-personas-consideradas-vulnerables-en-2026/)
+
+Sociologist Mayra Espina estimated that more than 1.3 million people are economically vulnerable. Economist Omar Everleny said the ration book had already effectively disappeared. Reform had been proposed since 2011, so the change cannot be attributed to the 2026 fuel shortage alone. [Infobae](https://www.infobae.com/cuba/2026/11/28/cuba-limita-la-libreta-de-abastecimiento-a-883000-personas-consideradas-vulnerables-en-2026/)
+
+- August meal survey → 2026-08-28 / Survey finds most respondents have skipped meals
+- Food production in December → 2026-12-19 / Fuel restrictions deepen the collapse in food production
+- WHO visit the same week → 2026-11-24 / WHO warns of severe pressures on Cuban health care
 
 ## 2026-12-17  — Cuban prime minister describes the year’s fuel shortage
 
@@ -294,6 +568,18 @@ These figures are the Cuban government’s estimates. A later U.S. Senate letter
 - Private attempts to import fuel → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
 - Medical consequences → 2026-11-24 / WHO warns of severe pressures on Cuban health care
 - Food supply consequences → 2026-12-19 / Fuel restrictions deepen the collapse in food production
+
+## 2026-12-17  — State drugmaker says it has stopped making antidepressants
+
+Company account · reporting · Civilian · medicines
+
+About 80% of the 395 medicines supplied by the state company BioCubaFarma had been unavailable since May, Reuters reported from company data. Deputy director Luis Alarcón said it was making no antidepressants. [Reuters via WHBL](https://whbl.com/2026/12/17/cubans-rattled-by-stress-face-growing-mental-health-crisis/)
+
+A 2026 study of 415 adults found unusually high levels of depression, anxiety and hopelessness. The number of practicing psychiatrists had already fallen by a quarter between 2015 and 2025, before this year’s fuel restrictions. [Reuters via WHBL](https://whbl.com/2026/12/17/cubans-rattled-by-stress-face-growing-mental-health-crisis/)
+
+- Hospitals in May → 2026-05-15 / UN and WHO describe hospitals suspending operations
+- WHO warning in November → 2026-11-24 / WHO warns of severe pressures on Cuban health care
+- Fuel deficit reported the same day → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
 
 ## 2026-12-19  — Díaz-Canel warns against invasion
 
@@ -317,6 +603,23 @@ The United States State Department attributed shortages to government mismanagem
 - Government’s fuel assessment → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
 - Medical impacts → 2026-11-24 / WHO warns of severe pressures on Cuban health care
 - U.S. legislative scrutiny → 2026-12-22 / U.S. senator requests an assessment of civilian harm
+- August meal survey → 2026-08-28 / Survey finds most respondents have skipped meals
+- Ration book narrowed → 2026-11-28 / Cuba narrows its ration book to people classed as vulnerable
+
+## 2026-12-21 Reporting — UN describes the scale of need a week before the strike
+
+UN account · Civilian · yearend
+
+The UN resident coordinator’s office said 76% of essential medicines were unavailable and more than 2.3 million people faced water disruptions lasting over two weeks. Nearly one million were receiving food aid. [UN Development Coordination Office](https://un-dco.org/stories/inside-cubas-deepening-crisis-how-un-keeping-essential-services-alive)
+
+About 60% of the $94 million requested had been allocated and 1.7 million people reached, from an estimated 4.2 million in need. [UN Development Coordination Office](https://un-dco.org/stories/inside-cubas-deepening-crisis-how-un-keeping-essential-services-alive)
+
+Coordinator Pablo Ruiz Hiebra expected the economy to shrink by more than 10% in 2026. He said the need for help clearly predated this year, while the January fuel restrictions had drastically worsened it. [Infobae](https://www.infobae.com/cuba/2026/12/16/onu-preve-que-la-economia-cubana-caera-mas-del-10-durante-2026/) · [UN Development Coordination Office](https://un-dco.org/stories/inside-cubas-deepening-crisis-how-un-keeping-essential-services-alive)
+
+- Funding in June → 2026-06-04 / UN tells member states a third of relief funding has arrived
+- August water figures → 2026-09-15 / UN links power cuts to water shortages and vaccination risks
+- Food production → 2026-12-19 / Fuel restrictions deepen the collapse in food production
+- The strike a week later → 2026-12-28 / Explosions wake the neighborhood
 
 ## 2026-12-22  — Trump names a possible trigger
 
@@ -756,6 +1059,78 @@ Condemned the strike and urged diplomacy and restraint by both sides. [United Na
 80. ABC News · [Trump administration’s purported Cuba drone photos fuel skepticism](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557) — 28 December · interviews with defense officials about the photographed hardware and limits of inference (dronephoto)
 
 81. El País · [Los mapas y gráficos clave del ataque de EE UU contra los presuntos drones en Cuba](https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html) — 28 December · reports February IISS inventory did not list the alleged drone systems; secondary account (iissmap)
+
+82. OnCubaNews with EFE · [Octavo apagón nacional en Cuba en 2026: otra caída del SEN](https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/) — 18 September · dated list of the year’s national and partial grid failures (oncubagrid)
+
+83. Martí Noticias · [Cuba sufre sexto apagón nacional del año tras colapso total del sistema eléctrico](https://www.martinoticias.com/a/cuba-sufre-sexto-apag%C3%B3n-nacional-del-a%C3%B1o-tras-colapso-total-del-sistema-el%C3%A9ctrico/473519.html) — 3 August · U.S. government-funded outlet; dates and causes of earlier failures, citing the state utility (martigrid)
+
+84. Associated Press via WLRN · [Aid vessel arrives in Havana as Cuba’s economic and energy crises deepen](https://www.wlrn.org/americas/2026-03-24/aid-vessel-arrives-in-havana-as-cubas-economic-and-energy-crises-deepen) — 24 March · on-site report of the first convoy ship (convoyap)
+
+85. UN News · [Cuba energy crisis: Humanitarian needs remain despite fuel supplies](https://news.un.org/en/story/2026/04/1167254) — 6 April · briefing by the UN resident coordinator in Cuba (unapril)
+
+86. Reuters via Yahoo News · [Protests flare across Havana as power cuts deepen amid US blockade](https://www.yahoo.com/news/articles/cuba-run-diesel-fuel-oil-005822381.html) — 13–14 May · on-the-ground reporting and the energy minister’s statement (maydiesel)
+
+87. France 24 with AFP · [Cuba says oil reserves have ‘run out’ as blackouts, fuel shortages spark protests](https://www.france24.com/en/americas/20260514-cuba-oil-reserves-have-run-out-blackouts-fuel-shortages-spark-protests) — 14 May · minister’s statement, outage data and the U.S. aid offer (mayafp)
+
+88. UN News · [Blackouts and shortages disrupt healthcare across Cuba](https://news.un.org/en/story/2026/05/1167524) — 15 May · OCHA and WHO officials after a three-day visit (unmay)
+
+89. Infobae · [Los apagones asfixian a los cubanos y hubo nuevos cacerolazos en la calles de La Habana](https://www.infobae.com/america/america-latina/2026/06/01/los-apagones-asfixian-a-los-cubanos-y-hubo-nuevos-cacerolazos-en-la-calles-de-la-habana/) — 1 June · resident accounts of the May 30–31 protests (mayinfobae)
+
+90. UN Transcripts · OCHA · [Member States briefing on the situation in Cuba](https://transcripts.un.org/en/asset/k1k/k1kwb8umzw) — 4 June · machine-generated transcript, not an official record; the page omits the year, which its contents place in 2026 (unjune)
+
+91. UPI · [Energy crisis disrupts Cuba’s education system](https://www.upi.com/Top_News/World-News/2026/06/01/latam-cuba-energy-crisis-educational-system/6251780339940/) — 1 June · closure announcement and UNESCO warning (schoolupi)
+
+92. The New York Times via The Philadelphia Inquirer · [U.S. oil blockade means children in Cuba are missing school](https://www.inquirer.com/news/nation-world/cuba-schools-closed-us-oil-embargo-20260622.html) — 22 June · interviews, UNESCO account and the U.S. State Department’s response (schoolnyt)
+
+93. EFE via Swissinfo · [El curso escolar en Cuba comenzará en septiembre, tras un cierre adelantado por la crisis](https://www.swissinfo.ch/spa/el-curso-escolar-en-cuba-comenzar%C3%A1-en-septiembre,-tras-un-cierre-adelantado-por-la-crisis/91930132) — 20 August · reasons given for the June closure (schoolefe)
+
+94. ADN Cuba · [Cacerolazos y protestas: el descontento que el régimen no logró contener en 2026](https://adncuba.com/tendencias/cacerolazos-y-protestas-el-descontento-que-el-regimen-no-logro-contener-en-2026/) — 24 December · independent outlet critical of the government; reports monthly counts by the rights group Cubalex (cubalexyear)
+
+95. Infobae · [Cuba registró 1.185 protestas, denuncias y expresiones críticas contra el régimen en agosto](https://www.infobae.com/cuba/2026/09/02/cuba-registro-1185-protestas-denuncias-y-expresiones-criticas-contra-el-regimen-en-agosto/) — 2 September · counts by the Observatorio Cubano de Conflictos; some percentages in the article do not match its totals (occaugust)
+
+96. Infobae · [Cuba registró en 2026 el mayor ciclo de protestas de su historia: apagones, arrestos y represión en las cárceles](https://www.infobae.com/cuba/2026/12/21/cuba-registro-en-2026-el-mayor-ciclo-de-protestas-de-su-historia-apagones-arrestos-y-represion-en-las-carceles/) — 21 December · interview with a regional lead at the conflict monitor ACLED (acled)
+
+97. Associated Press via WTOP · [Islandwide blackout hits Cuba as its fuel reserve dwindles and aging grid crumbles](https://wtop.com/world/2026/07/island-wide-blackout-hits-cuba-as-its-fuel-reserve-dwindles/) — 6 July · residents’ accounts, utility and ministry statements (julyap)
+
+98. Al Jazeera · [Cuba’s power grid collapses again, triggering third blackout in 10 days](https://www.aljazeera.com/news/2026/7/14/cubas-power-grid-collapses-again-triggering-third-blackout-in-10-days) — 14 July · with AFP and Reuters (julyaj)
+
+99. UPI · [U.S. monitors Catholic Church distribution of aid in Cuba](https://www.upi.com/Top_News/World-News/2026/07/23/latam-cuba-us-humanitarian-aid/8191784830774/) — 23 July · U.S. Embassy and State Department account, with Cuban response (aidupi)
+
+100. CiberCuba · [Fifth humanitarian aid flight from the U.S. arrives in Havana with food and hygiene items for vulnerable families](https://en.cibercuba.com/noticias/2026-12-03-u1-e208574-s27061-nid347251-quinto-vuelo-ayuda-humanitaria-eeuu-llega-habana) — 2 December · based on a Cáritas Habana post (aidfifth)
+
+101. Al Jazeera · [Cuba’s power grid collapses again despite restoration efforts](https://www.aljazeera.com/news/2026/8/3/grid-failure-plunges-cuba-into-nationwide-blackout) — 3 August · reports a further failure hours after power began returning (augaj)
+
+102. Infobae · [Ocho de cada diez cubanos se salta comidas diarias por la crisis](https://www.infobae.com/cuba/2026/08/28/ocho-de-cada-diez-cubanos-se-salta-comidas-diarias-por-la-crisis/) — 28 August · survey by the Observatorio Cubano de Derechos Humanos, a rights group critical of the government (hungerocdh)
+
+103. Associated Press via KSAT · [Schools reopen across Cuba as fuel, water and power shortages persist](https://www.ksat.com/business/2026/09/01/schools-reopen-across-cuba-as-fuel-water-and-power-shortages-persist/) — 1 September · on-site report of the first day of classes (schoolap)
+
+104. EFE via Swissinfo · [Cuba comenzará el curso escolar con falta de profesores y “dificultades tremendas”](https://www.swissinfo.ch/spa/cuba-comenzar%C3%A1-el-curso-escolar-con-falta-de-profesores-y-dificultades-tremendas/91966677) — 27 August · education minister’s press conference (schoolstaff)
+
+105. Infobae · [La ONU alerta que los apagones en Cuba ponen en riesgo la vacunación de 70,000 niños](https://www.infobae.com/cuba/2026/09/15/la-onu-alerta-que-los-apagones-en-cuba-ponen-en-riesgo-la-vacunacion-de-70000-ninos/) — 15 September · secondary account of an OCHA report (vaccines)
+
+106. OCHA · [Cuba: United Nations Plan of Action Monthly Monitoring (August 2026)](https://www.unocha.org/publications/report/cuba/cuba-united-nations-plan-action-monthly-monitoring-august-2026) — Primary report · page blocked during this research; the April comparison was read only in indexed text (ochaaugust)
+
+107. EFE via El Informador · [Cuba registra un nuevo apagón nacional; es el octavo de 2026](https://www.informador.mx/internacional/cuba-registra-un-nuevo-apagon-nacional-es-el-octavo-de-2026-20260918-0127.html) — 18 September · ministry and state utility statements (sepefe)
+
+108. CBS News · [Cuba’s power grid collapses again, leaving millions without electricity for at least 6th time this year](https://www.cbsnews.com/news/cuba-power-grid-collapse-trump-administration-energy-blockade/) — 19 September · residents’ accounts and restoration figures (sepcbs)
+
+109. ACAPS · [Cuba · country analysis](https://www.acaps.org/en/countries/cuba) — Humanitarian analysis group; 23 September entry counts seven national blackouts (acaps)
+
+110. Martí Noticias · [Cuba acumula en 2026 más de 7 veces los casos de dengue esperados esta temporada, revela informe](https://www.martinoticias.com/a/cuba-acumula-en-2026-m%C3%A1s-de-7-veces-los-casos-de-dengue-esperados-esta-temporada-revela-informe/480363.html) — 22 September · U.S. government-funded outlet reporting Global Dengue Observatory estimates (denguemarti)
+
+111. Infobae · [Los apagones y la basura acumulada favorecen el repunte del dengue en Cuba](https://www.infobae.com/cuba/2026/10/06/los-apagones-y-la-basura-acumulada-favorecen-el-repunte-del-dengue-en-cuba/) — 6 October · repeats the same estimates; includes the health ministry’s acknowledgment and interviews from Radio Martí (dengueinfobae)
+
+112. Cubalex · [Cuba en cifras. Corte mensual de represión | Octubre 2026](https://cubalex.org/informe/cuba-en-cifras-corte-mensual-de-represion-octubre-2026/) — 6 November · the rights group’s own monitoring and method (cubalexoct)
+
+113. Martí Noticias · [Apagones, inseguridad y represión marcan las denuncias en Cuba durante octubre](https://www.martinoticias.com/a/apagones-inseguridad-y-represi%C3%B3n-marcan-las-denuncias-en-cuba-durante-octubre/483297.html) — 2 November · U.S. government-funded outlet reporting the Observatorio Cubano de Conflictos count (occoct)
+
+114. Infobae · [Cuba limita la Libreta de Abastecimiento a 883,000 personas consideradas vulnerables en 2026](https://www.infobae.com/cuba/2026/11/28/cuba-limita-la-libreta-de-abastecimiento-a-883000-personas-consideradas-vulnerables-en-2026/) — 28 November · draws on reporting by the news agency IPS (rationbook)
+
+115. Reuters via WHBL · [Cubans, rattled by stress, face growing mental health crisis](https://whbl.com/2026/12/17/cubans-rattled-by-stress-face-growing-mental-health-crisis/) — 17 December · interviews, state manufacturer’s figures and a 2026 study (medicines)
+
+116. UN Development Coordination Office · [Inside Cuba’s Deepening Crisis: How the UN is Keeping Essential Services Alive](https://un-dco.org/stories/inside-cubas-deepening-crisis-how-un-keeping-essential-services-alive) — 21 December · primary account by the UN resident coordinator’s office (undecember)
+
+117. Infobae · [ONU prevé que la economía cubana caerá más del 10 % durante 2026](https://www.infobae.com/cuba/2026/12/16/onu-preve-que-la-economia-cubana-caera-mas-del-10-durante-2026/) — 16 December · resident coordinator’s briefing the previous day (ungdp)
 
 ## Media ledger
 

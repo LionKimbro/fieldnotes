@@ -484,5 +484,221 @@ const S = {
     "Los mapas y gráficos clave del ataque de EE UU contra los presuntos drones en Cuba",
     "28 December · reports February IISS inventory did not list the alleged drone systems; secondary account",
     "https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html"
+  ],
+  "oncubagrid": [
+    "OnCubaNews with EFE",
+    "Octavo apagón nacional en Cuba en 2026: otra caída del SEN",
+    "18 September · dated list of the year’s national and partial grid failures",
+    "https://oncubanews.com/cuba/octavo-apagon-nacional-en-cuba-en-2026-otra-caida-del-sen/"
+  ],
+  "martigrid": [
+    "Martí Noticias",
+    "Cuba sufre sexto apagón nacional del año tras colapso total del sistema eléctrico",
+    "3 August · U.S. government-funded outlet; dates and causes of earlier failures, citing the state utility",
+    "https://www.martinoticias.com/a/cuba-sufre-sexto-apag%C3%B3n-nacional-del-a%C3%B1o-tras-colapso-total-del-sistema-el%C3%A9ctrico/473519.html"
+  ],
+  "convoyap": [
+    "Associated Press via WLRN",
+    "Aid vessel arrives in Havana as Cuba’s economic and energy crises deepen",
+    "24 March · on-site report of the first convoy ship",
+    "https://www.wlrn.org/americas/2026-03-24/aid-vessel-arrives-in-havana-as-cubas-economic-and-energy-crises-deepen"
+  ],
+  "unapril": [
+    "UN News",
+    "Cuba energy crisis: Humanitarian needs remain despite fuel supplies",
+    "6 April · briefing by the UN resident coordinator in Cuba",
+    "https://news.un.org/en/story/2026/04/1167254"
+  ],
+  "maydiesel": [
+    "Reuters via Yahoo News",
+    "Protests flare across Havana as power cuts deepen amid US blockade",
+    "13–14 May · on-the-ground reporting and the energy minister’s statement",
+    "https://www.yahoo.com/news/articles/cuba-run-diesel-fuel-oil-005822381.html"
+  ],
+  "mayafp": [
+    "France 24 with AFP",
+    "Cuba says oil reserves have ‘run out’ as blackouts, fuel shortages spark protests",
+    "14 May · minister’s statement, outage data and the U.S. aid offer",
+    "https://www.france24.com/en/americas/20260514-cuba-oil-reserves-have-run-out-blackouts-fuel-shortages-spark-protests"
+  ],
+  "unmay": [
+    "UN News",
+    "Blackouts and shortages disrupt healthcare across Cuba",
+    "15 May · OCHA and WHO officials after a three-day visit",
+    "https://news.un.org/en/story/2026/05/1167524"
+  ],
+  "mayinfobae": [
+    "Infobae",
+    "Los apagones asfixian a los cubanos y hubo nuevos cacerolazos en la calles de La Habana",
+    "1 June · resident accounts of the May 30–31 protests",
+    "https://www.infobae.com/america/america-latina/2026/06/01/los-apagones-asfixian-a-los-cubanos-y-hubo-nuevos-cacerolazos-en-la-calles-de-la-habana/"
+  ],
+  "unjune": [
+    "UN Transcripts · OCHA",
+    "Member States briefing on the situation in Cuba",
+    "4 June · machine-generated transcript, not an official record; the page omits the year, which its contents place in 2026",
+    "https://transcripts.un.org/en/asset/k1k/k1kwb8umzw"
+  ],
+  "schoolupi": [
+    "UPI",
+    "Energy crisis disrupts Cuba’s education system",
+    "1 June · closure announcement and UNESCO warning",
+    "https://www.upi.com/Top_News/World-News/2026/06/01/latam-cuba-energy-crisis-educational-system/6251780339940/"
+  ],
+  "schoolnyt": [
+    "The New York Times via The Philadelphia Inquirer",
+    "U.S. oil blockade means children in Cuba are missing school",
+    "22 June · interviews, UNESCO account and the U.S. State Department’s response",
+    "https://www.inquirer.com/news/nation-world/cuba-schools-closed-us-oil-embargo-20260622.html"
+  ],
+  "schoolefe": [
+    "EFE via Swissinfo",
+    "El curso escolar en Cuba comenzará en septiembre, tras un cierre adelantado por la crisis",
+    "20 August · reasons given for the June closure",
+    "https://www.swissinfo.ch/spa/el-curso-escolar-en-cuba-comenzar%C3%A1-en-septiembre,-tras-un-cierre-adelantado-por-la-crisis/91930132"
+  ],
+  "cubalexyear": [
+    "ADN Cuba",
+    "Cacerolazos y protestas: el descontento que el régimen no logró contener en 2026",
+    "24 December · independent outlet critical of the government; reports monthly counts by the rights group Cubalex",
+    "https://adncuba.com/tendencias/cacerolazos-y-protestas-el-descontento-que-el-regimen-no-logro-contener-en-2026/"
+  ],
+  "occaugust": [
+    "Infobae",
+    "Cuba registró 1.185 protestas, denuncias y expresiones críticas contra el régimen en agosto",
+    "2 September · counts by the Observatorio Cubano de Conflictos; some percentages in the article do not match its totals",
+    "https://www.infobae.com/cuba/2026/09/02/cuba-registro-1185-protestas-denuncias-y-expresiones-criticas-contra-el-regimen-en-agosto/"
+  ],
+  "acled": [
+    "Infobae",
+    "Cuba registró en 2026 el mayor ciclo de protestas de su historia: apagones, arrestos y represión en las cárceles",
+    "21 December · interview with a regional lead at the conflict monitor ACLED",
+    "https://www.infobae.com/cuba/2026/12/21/cuba-registro-en-2026-el-mayor-ciclo-de-protestas-de-su-historia-apagones-arrestos-y-represion-en-las-carceles/"
+  ],
+  "julyap": [
+    "Associated Press via WTOP",
+    "Islandwide blackout hits Cuba as its fuel reserve dwindles and aging grid crumbles",
+    "6 July · residents’ accounts, utility and ministry statements",
+    "https://wtop.com/world/2026/07/island-wide-blackout-hits-cuba-as-its-fuel-reserve-dwindles/"
+  ],
+  "julyaj": [
+    "Al Jazeera",
+    "Cuba’s power grid collapses again, triggering third blackout in 10 days",
+    "14 July · with AFP and Reuters",
+    "https://www.aljazeera.com/news/2026/7/14/cubas-power-grid-collapses-again-triggering-third-blackout-in-10-days"
+  ],
+  "aidupi": [
+    "UPI",
+    "U.S. monitors Catholic Church distribution of aid in Cuba",
+    "23 July · U.S. Embassy and State Department account, with Cuban response",
+    "https://www.upi.com/Top_News/World-News/2026/07/23/latam-cuba-us-humanitarian-aid/8191784830774/"
+  ],
+  "aidfifth": [
+    "CiberCuba",
+    "Fifth humanitarian aid flight from the U.S. arrives in Havana with food and hygiene items for vulnerable families",
+    "2 December · based on a Cáritas Habana post",
+    "https://en.cibercuba.com/noticias/2026-12-03-u1-e208574-s27061-nid347251-quinto-vuelo-ayuda-humanitaria-eeuu-llega-habana"
+  ],
+  "augaj": [
+    "Al Jazeera",
+    "Cuba’s power grid collapses again despite restoration efforts",
+    "3 August · reports a further failure hours after power began returning",
+    "https://www.aljazeera.com/news/2026/8/3/grid-failure-plunges-cuba-into-nationwide-blackout"
+  ],
+  "hungerocdh": [
+    "Infobae",
+    "Ocho de cada diez cubanos se salta comidas diarias por la crisis",
+    "28 August · survey by the Observatorio Cubano de Derechos Humanos, a rights group critical of the government",
+    "https://www.infobae.com/cuba/2026/08/28/ocho-de-cada-diez-cubanos-se-salta-comidas-diarias-por-la-crisis/"
+  ],
+  "schoolap": [
+    "Associated Press via KSAT",
+    "Schools reopen across Cuba as fuel, water and power shortages persist",
+    "1 September · on-site report of the first day of classes",
+    "https://www.ksat.com/business/2026/09/01/schools-reopen-across-cuba-as-fuel-water-and-power-shortages-persist/"
+  ],
+  "schoolstaff": [
+    "EFE via Swissinfo",
+    "Cuba comenzará el curso escolar con falta de profesores y “dificultades tremendas”",
+    "27 August · education minister’s press conference",
+    "https://www.swissinfo.ch/spa/cuba-comenzar%C3%A1-el-curso-escolar-con-falta-de-profesores-y-dificultades-tremendas/91966677"
+  ],
+  "vaccines": [
+    "Infobae",
+    "La ONU alerta que los apagones en Cuba ponen en riesgo la vacunación de 70,000 niños",
+    "15 September · secondary account of an OCHA report",
+    "https://www.infobae.com/cuba/2026/09/15/la-onu-alerta-que-los-apagones-en-cuba-ponen-en-riesgo-la-vacunacion-de-70000-ninos/"
+  ],
+  "ochaaugust": [
+    "OCHA",
+    "Cuba: United Nations Plan of Action Monthly Monitoring (August 2026)",
+    "Primary report · page blocked during this research; the April comparison was read only in indexed text",
+    "https://www.unocha.org/publications/report/cuba/cuba-united-nations-plan-action-monthly-monitoring-august-2026"
+  ],
+  "sepefe": [
+    "EFE via El Informador",
+    "Cuba registra un nuevo apagón nacional; es el octavo de 2026",
+    "18 September · ministry and state utility statements",
+    "https://www.informador.mx/internacional/cuba-registra-un-nuevo-apagon-nacional-es-el-octavo-de-2026-20260918-0127.html"
+  ],
+  "sepcbs": [
+    "CBS News",
+    "Cuba’s power grid collapses again, leaving millions without electricity for at least 6th time this year",
+    "19 September · residents’ accounts and restoration figures",
+    "https://www.cbsnews.com/news/cuba-power-grid-collapse-trump-administration-energy-blockade/"
+  ],
+  "acaps": [
+    "ACAPS",
+    "Cuba · country analysis",
+    "Humanitarian analysis group; 23 September entry counts seven national blackouts",
+    "https://www.acaps.org/en/countries/cuba"
+  ],
+  "denguemarti": [
+    "Martí Noticias",
+    "Cuba acumula en 2026 más de 7 veces los casos de dengue esperados esta temporada, revela informe",
+    "22 September · U.S. government-funded outlet reporting Global Dengue Observatory estimates",
+    "https://www.martinoticias.com/a/cuba-acumula-en-2026-m%C3%A1s-de-7-veces-los-casos-de-dengue-esperados-esta-temporada-revela-informe/480363.html"
+  ],
+  "dengueinfobae": [
+    "Infobae",
+    "Los apagones y la basura acumulada favorecen el repunte del dengue en Cuba",
+    "6 October · repeats the same estimates; includes the health ministry’s acknowledgment and interviews from Radio Martí",
+    "https://www.infobae.com/cuba/2026/10/06/los-apagones-y-la-basura-acumulada-favorecen-el-repunte-del-dengue-en-cuba/"
+  ],
+  "cubalexoct": [
+    "Cubalex",
+    "Cuba en cifras. Corte mensual de represión | Octubre 2026",
+    "6 November · the rights group’s own monitoring and method",
+    "https://cubalex.org/informe/cuba-en-cifras-corte-mensual-de-represion-octubre-2026/"
+  ],
+  "occoct": [
+    "Martí Noticias",
+    "Apagones, inseguridad y represión marcan las denuncias en Cuba durante octubre",
+    "2 November · U.S. government-funded outlet reporting the Observatorio Cubano de Conflictos count",
+    "https://www.martinoticias.com/a/apagones-inseguridad-y-represi%C3%B3n-marcan-las-denuncias-en-cuba-durante-octubre/483297.html"
+  ],
+  "rationbook": [
+    "Infobae",
+    "Cuba limita la Libreta de Abastecimiento a 883,000 personas consideradas vulnerables en 2026",
+    "28 November · draws on reporting by the news agency IPS",
+    "https://www.infobae.com/cuba/2026/11/28/cuba-limita-la-libreta-de-abastecimiento-a-883000-personas-consideradas-vulnerables-en-2026/"
+  ],
+  "medicines": [
+    "Reuters via WHBL",
+    "Cubans, rattled by stress, face growing mental health crisis",
+    "17 December · interviews, state manufacturer’s figures and a 2026 study",
+    "https://whbl.com/2026/12/17/cubans-rattled-by-stress-face-growing-mental-health-crisis/"
+  ],
+  "undecember": [
+    "UN Development Coordination Office",
+    "Inside Cuba’s Deepening Crisis: How the UN is Keeping Essential Services Alive",
+    "21 December · primary account by the UN resident coordinator’s office",
+    "https://un-dco.org/stories/inside-cubas-deepening-crisis-how-un-keeping-essential-services-alive"
+  ],
+  "ungdp": [
+    "Infobae",
+    "ONU prevé que la economía cubana caerá más del 10 % durante 2026",
+    "16 December · resident coordinator’s briefing the previous day",
+    "https://www.infobae.com/cuba/2026/12/16/onu-preve-que-la-economia-cubana-caera-mas-del-10-durante-2026/"
   ]
 };

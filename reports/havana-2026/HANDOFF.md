@@ -12,13 +12,33 @@ The opening view centers on the impact. Arrow keys step through the story or the
 
 ## Research expansion · December 29
 
-The edition now contains 46 events and 81 registered source links. The original source keys and event fragments are preserved. The updated briefing links to the fuel restrictions, humanitarian response, historical drone evidence, assessment of the U.S. photographs and Cuban response. The fuel chronology includes import restrictions and exceptions, economic measures, sanitation, public protests, water, health care and agriculture. The reported volume of U.S. private-sector fuel imports changed over time and has been subject to revised trade data; Cuban official estimates are attributed to the government.
+That expansion brought the edition to 46 events and 81 registered source links. The original source keys and event fragments are preserved. The updated briefing links to the fuel restrictions, humanitarian response, historical drone evidence, assessment of the U.S. photographs and Cuban response. The fuel chronology includes import restrictions and exceptions, economic measures, sanitation, public protests, water, health care and agriculture. The reported volume of U.S. private-sector fuel imports changed over time and has been subject to revised trade data; Cuban official estimates are attributed to the government.
 
 Original Cuban material includes the Granma interview with Díaz-Canel, the Cuban government's December 28 declaration, the Cuban president’s public video, Cuban state television reporting and the foreign minister's statement lodged with the UN. Some original pages were inaccessible during this research; where available the matching Spanish-language reproduction or independent report is cited alongside the original link. The provided BBC and New York Times source pages were inaccessible directly. The BBC headline and summary were indexed, and the festival announcement and AP account confirm the event. UNAM reproduces an excerpt of the February 20 New York Times report. These access limits are recorded in the source entries. The generated ledger includes the original URLs and accessible supporting sources.
 
 On drones, elTOQUE's May 22 analysis and La Nación's December reporting discuss the 2025 official photograph of a drone for firefighting and apparent military adaptation shown in Cuban television footage. This documents earlier drone technology without verifying the 300-plus inventory, imported long-range attack systems, the contents at the struck warehouses, or an imminent attack. The published images cited by El País, AP and ABC News come from the same U.S. disclosure and are interpreted with that dependency in mind. No strike photographs have been copied into the report.
 
 Approximate city pins for Morón, Matanzas and Haina support the new geography. The new entries link to verified Wikipedia pages; Grokipedia articles could not be verified during this pass. Coordinates use city context from [Morón](https://www.geodatos.net/coordenadas/cuba/moron), [Matanzas](https://ungegn.un.org/dashboard/cities/details?id=3015) and [Haina](https://www.geonames.org/11154697/bajos-de-haina.html). The map continues to use archive photographs for illustration.
+
+## Civilian track expansion · December 29
+
+A gap between March 25 and September 30 on the Civilian track reflected the first research passes, not a lack of reporting. English and Spanish searches added 21 civilian entries and 36 sources, for 67 events and 117 sources. All added material was published before the existing 13:11 UTC cutoff, which is unchanged.
+
+The user asked that ambiguity be stated in the entries and not block publication, and that highly specious material be left out. Points to preserve:
+
+- National blackouts: OnCuba and EFE count eight by September 18 (March 16 and 21; July 6, 10 and 14; August 2 and 3; September 18). ACAPS counts seven and CBS at least six. The August 3 failure is the main dispute. Al Jazeera and OnCuba report it; Martí does not. March 4, a mid-May eastern outage, August 1 and August 27 were partial.
+- Protests: Cubalex and the Observatorio Cubano de Conflictos measure different things. Never add or compare their totals directly. ACLED describes a decline from August; Cubalex shows a small rise from September to October.
+- Water: UN and official figures range from 2.3 to 3.5 million and use different definitions and dates.
+- Surgery backlog: the number of children stayed at 11,000 between April and May, and no counting method was given.
+- Dengue: both reports use one outside estimate. One reports a 32% August increase that its own numbers put near 48%.
+- protestcount is dated June 30 because it is a monthly total. schoolclose is dated June 15, the start of a gradual closure. Entries marked Reporting use the publication date.
+- The clock times reported for blackouts are omitted from the timed axis, which is reserved for the strike sequence.
+
+Access limits: OCHA's August monitoring report, the ReliefWeb situation report, The New Humanitarian, Diario de Cuba, CubaNet and Periódico Cubano blocked access. Only the OCHA report is cited, for indexed text, and its source entry says so. The June 4 UN briefing is an automatic transcript. Several outlets are partisan or state-funded and are labeled in sources.js: Martí Noticias (U.S. government-funded), ADN Cuba, Cubalex and the Cuban observatories.
+
+Left out as unverified or too weakly sourced: detainee totals for the May protests, individual dengue deaths, claims that hospitals evacuated intensive care units, convoy tonnage, and a 900,000-person food emergency figure whose source page could not be opened.
+
+No arrows were added to directLinks. The new entries use related links only, since the reporting describes several overlapping causes. Next leads: primary OCHA monthly reports, original UNE notices for each blackout, Cuban health ministry data and more reporting from outside Havana.
 
 ## Timeline revision · December 29
 
