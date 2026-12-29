@@ -765,6 +765,8 @@ U.S. account · Military · release
 
 Four U.S. Air Force F-35A fighters released Small Diameter Bombs at 01:48 Eastern, according to Air & Space Forces. Trump put the total at 32 bombs. [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/) · [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/)
 
+The bomb was the GBU-39, a GPS-guided glide bomb in the 250-pound class. The Air Force gives its range as more than 46 miles and says its small size reduces the likelihood of collateral damage. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [U.S. Air Force](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104573/gbu-39b-small-diameter-bomb-weapon-system/)
+
 U.S. officials told CBS the fighters struck from outside Cuban airspace. Reuters reports U.S. departure bases but no names. Takeoff times and the route remain unknown. [CBS News](https://www.cbsnews.com/news/cuba-us-military-strikes/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
 - Authorization → 2026-12-28 / Trump gives the execution order
@@ -776,7 +778,9 @@ Corroborated · Military · impact
 
 U.S. bombs hit the Casablanca side of Havana Bay. AP journalists saw debris; EFE observed law enforcement and emergency vehicles near the shipyard. Cuban reporting and open-source geolocation cited by elTOQUE identify the facility as the Granma Military Industrial Enterprise. [RTVE](https://amp.rtve.es/noticias/20261228/ataque-eeuu-cuba-mapas-imagenes/17376819.shtml) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5) · [EFE](https://efe.com/mundo/2026-12-28/trump-estados-unidos-ataque-precision-cuba/) · [elTOQUE](https://eltoque.com/minuto-a-minuto/ataque-de-estados-unidos-a-cuba-ultimas-noticias-en-vivo/dw8cxepy) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
 
-The Cuban government acknowledged damage to a military enterprise, one injury and a fire. The U.S. says four F-35As struck four warehouse units. The contents at the time of impact and full extent of the damage remain unverified. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
+The Cuban government acknowledged damage to a military enterprise, one injury and a fire. No deaths have been reported. The U.S. says four F-35As armed with GBU-39 bombs struck four warehouse units. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [Periódico Cubano](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say)
+
+The Washington Post counted one building destroyed and at least seven others damaged, according to CiberCuba. The New York Times also counted at least eight damaged or destroyed. Satellite images show the roofs beside the destroyed building still in place. What the buildings held when they were hit remains unverified. [CiberCuba](https://www.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349447-imagenes-satelitales-revelan-al-menos-ocho-edificios) · [The New York Times via The Seattle Times](https://www.seattletimes.com/nation-world/satellite-images-show-at-least-8-buildings-in-cuba-facility-were-damaged-or-destroyed/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
 - The same plant in April → 2026-04-13 / Cuba’s president tours the shipyard later struck by U.S. bombs
 - Nine minutes earlier → 2026-12-28 / Four F-35As release glide bombs
@@ -791,7 +795,11 @@ Eyewitnesses · Civilian · damage
 
 Teacher Niurbis Maura de la Cruz told AP about waking to explosions. Some residents reported shattered windows. Authorities kept people away from the damaged shipyard. [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
 
-Cuba’s government reported one injury and said firefighters had extinguished a fire caused by the explosions. IPS Cuba published local photographs of the damaged site and described diminished activity in the city, with reports of police surveillance and threats against opponents. A final independent casualty count was unavailable. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [IPS Cuba](https://www.ipscuba.net/multimedia/galeria-24-horas-tras-el-ataque-militar-de-estados-unidos-a-cuba/)
+Cuba’s government reported one injury and said firefighters had extinguished a fire caused by the explosions. IPS Cuba published local photographs of the damaged site and described diminished activity in the city, with reports of police surveillance and threats against opponents. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [IPS Cuba](https://www.ipscuba.net/multimedia/galeria-24-horas-tras-el-ataque-militar-de-estados-unidos-a-cuba/)
+
+The one reported injury was to a guard at the plant, who was treated in hospital for a small fragment wound to the thigh, according to Cuban state media. No deaths have been reported. We found no independent casualty count. [Periódico Cubano](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/)
+
+Gen. Dan Caine said bad weather and advance notice to the Cubans kept casualties low. Cuba’s UN ambassador disputed that the two governments had communicated around the attack. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac)
 
 - Reported strike area → 2026-12-28 / Bombs strike the naval shipyard
 - Wider disruption → 2026-12-28 / Air travel across the region is disrupted
@@ -1215,6 +1223,14 @@ Condemned the strike and urged diplomacy and restraint by both sides. [United Na
 129. The Jerusalem Post · [Cuba weighing attacks on US soil, Caribbean assets with drones from Russia, Iran - report](https://www.jpost.com/international/article-896488) — 17 May · summary of the Axios story · the link given in the State Department report (jpostaxios)
 
 130. Ukrainska Pravda via Yahoo News · [CNN: Cuban-made drones are rudimentary, amateur-level systems](https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html) — 28 December, 23:06 UTC · secondary account of CNN reporting based on anonymous sources; CNN’s original could not be opened (cnndrones)
+
+131. U.S. Air Force · [GBU-39B Small Diameter Bomb Weapon System](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104573/gbu-39b-small-diameter-bomb-weapon-system/) — Official fact sheet · range, guidance and purpose (gbusheet)
+
+132. CiberCuba · [Imágenes satelitales revelan al menos ocho edificios dañados en el puerto de La Habana tras el ataque de EE.UU.](https://www.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349447-imagenes-satelitales-revelan-al-menos-ocho-edificios) — 29 December · Cuban exile outlet · before-and-after satellite images and the Washington Post’s building count (damagecount)
+
+133. The New York Times via The Seattle Times · [Satellite images show at least 8 buildings in Cuba facility were damaged or destroyed](https://www.seattletimes.com/nation-world/satellite-images-show-at-least-8-buildings-in-cuba-facility-were-damaged-or-destroyed/) — 28 December · satellite image analysis · only the opening was accessible (damagenyt)
+
+134. Periódico Cubano · [Identifican a la persona que resultó herida durante el bombardeo en La Habana](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/) — 29 December · outlet critical of the Cuban government · relays Cuban state television’s hospital interview (injury)
 
 ## Media ledger
 

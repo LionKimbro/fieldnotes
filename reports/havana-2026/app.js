@@ -50,7 +50,7 @@ function focus(){
  let k=ev.image
  let time=stamp(ev,true)
  const seen=new Set(),content=ev.title+' '+ev.copy.join(' ')
- $('#focus').innerHTML='<div class="fade"><div class="meta"><span>'+time+'</span><span class="tag '+(/claim|question|assessment|Interpretation/i.test(ev.status)?'caution':'')+'">'+ev.status+'</span></div><h2>'+ev.title+'</h2><button class="photo '+(people[k]?'portrait':'')+'" data-photo="'+k+'"><img src="assets/'+k+'.webp" alt="'+photos[k][0]+'"><span class="caption">Archive · '+photos[k][0]+'<span>⤢</span></span></button>'+ev.copy.map(t=>'<p>'+cite(lifeLinks(t,seen))+'</p>').join('')+aircraftReading(content,k)+eventGeography(ev,content)+otherReading(content)+'</div>'
+ $('#focus').innerHTML='<div class="fade"><div class="meta"><span>'+time+'</span><span class="tag '+(/claim|question|assessment|Interpretation/i.test(ev.status)?'caution':'')+'">'+ev.status+'</span></div><h2>'+ev.title+'</h2><button class="photo '+(people[k]?'portrait':'')+'" data-photo="'+k+'"><img src="assets/'+k+'.webp" alt="'+photos[k][0]+'"><span class="caption">Archive · '+photos[k][0]+'<span>⤢</span></span></button>'+ev.copy.map(t=>'<p>'+cite(lifeLinks(t,seen))+'</p>').join('')+aircraftReading(content,k)+bombReading(content)+eventGeography(ev,content)+otherReading(content)+'</div>'
  $('#context').innerHTML='<div><h3>Connected events</h3>'+Object.entries(ev.links).map(([key,val])=>row(byId(key),val)).join('')+'</div><div><h3>'+(ev.people.length?'People involved':'Places')+'</h3>'+(ev.people.length?ev.people.map(face):ev.places.map(locationButton)).join('')+'</div>'
 }
 function stop(){clearInterval(timer);timer=null;$('#play').innerHTML='▶';$('#play').setAttribute('aria-label','Play timeline')}

@@ -778,5 +778,29 @@ const S = {
     "CNN: Cuban-made drones are rudimentary, amateur-level systems",
     "28 December, 23:06 UTC · secondary account of CNN reporting based on anonymous sources; CNN’s original could not be opened",
     "https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html"
+  ],
+  "gbusheet": [
+    "U.S. Air Force",
+    "GBU-39B Small Diameter Bomb Weapon System",
+    "Official fact sheet · range, guidance and purpose",
+    "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104573/gbu-39b-small-diameter-bomb-weapon-system/"
+  ],
+  "damagecount": [
+    "CiberCuba",
+    "Imágenes satelitales revelan al menos ocho edificios dañados en el puerto de La Habana tras el ataque de EE.UU.",
+    "29 December · Cuban exile outlet · before-and-after satellite images and the Washington Post’s building count",
+    "https://www.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349447-imagenes-satelitales-revelan-al-menos-ocho-edificios"
+  ],
+  "damagenyt": [
+    "The New York Times via The Seattle Times",
+    "Satellite images show at least 8 buildings in Cuba facility were damaged or destroyed",
+    "28 December · satellite image analysis · only the opening was accessible",
+    "https://www.seattletimes.com/nation-world/satellite-images-show-at-least-8-buildings-in-cuba-facility-were-damaged-or-destroyed/"
+  ],
+  "injury": [
+    "Periódico Cubano",
+    "Identifican a la persona que resultó herida durante el bombardeo en La Habana",
+    "29 December · outlet critical of the Cuban government · relays Cuban state television’s hospital interview",
+    "https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/"
   ]
 };

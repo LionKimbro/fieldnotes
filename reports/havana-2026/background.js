@@ -5,6 +5,7 @@ const reading = {
   'F-35A': ['Lockheed_Martin_F-35_Lightning_II'],
   'A-10': ['Fairchild_Republic_A-10_Thunderbolt_II'],
   'F-15E': ['McDonnell_Douglas_F-15E_Strike_Eagle'],
+  'GBU-39': ['GBU-39_Small_Diameter_Bomb'],
   trump: ['Donald_Trump'],
   rubio: ['Marco_Rubio'],
   caine: ['Dan_Caine','Daniel_Caine'],
@@ -20,6 +21,7 @@ const reading = {
   'Trey Yingst': ['Trey_Yingst']
 }
 const aircraft=['KC-135','KC-46','F-35A','A-10','F-15E']
+const bombs=['GBU-39']
 const aircraftPhotos={jet:'F-35A',tanker:'KC-46'}
 function readingLinks(key, full=false,index=reading){
   const [wiki,grok=wiki]=index[key]
@@ -90,6 +92,8 @@ function placeGuide(keys,allowMap=true){
   return '<div class="reading geography"><span class="small">Location guide</span>'+subjects.join('')+'</div>'
 }
 function eventGeography(e,content){
+  // Newspaper names are not places in the story.
+  content=content.replace(/Washington Post|New York Times/g,'')
   const keys=[...(eventSites[e.id]||[]),...e.places]
   for(const [k,[name]] of Object.entries(locations)){
     if(content.includes(name))keys.push(k)
@@ -102,12 +106,17 @@ function eventGeography(e,content){
   return placeGuide(keys)
 }
 function aircraftReading(content,photo){
-  const keys=aircraft.filter(k=>content.includes(k)||aircraftPhotos[photo]===k)
+  return equipmentGuide('Aircraft guide',aircraft.filter(k=>content.includes(k)||aircraftPhotos[photo]===k))
+}
+function bombReading(content){
+  return equipmentGuide('Bomb guide',bombs.filter(k=>content.includes(k)))
+}
+function equipmentGuide(title,keys){
   if(!keys.length)return ''
-  return '<div class="reading"><span class="small">Aircraft guide</span>'+keys.map(k=>'<span class="subject">'+k+readingLinks(k,keys.length===1)+'</span>').join('')+'</div>'
+  return '<div class="reading"><span class="small">'+title+'</span>'+keys.map(k=>'<span class="subject">'+k+readingLinks(k,keys.length===1)+'</span>').join('')+'</div>'
 }
 function otherReading(content){
-  const keys=Object.keys(reading).filter(k=>!people[k]&&!aircraft.includes(k)&&content.includes(k))
+  const keys=Object.keys(reading).filter(k=>!people[k]&&!aircraft.includes(k)&&!bombs.includes(k)&&content.includes(k))
   if(!keys.length)return ''
   return '<div class="reading"><span class="small">Background</span>'+keys.map(k=>'<span class="subject">'+k+readingLinks(k)+'</span>').join('')+'</div>'
 }

@@ -34,6 +34,12 @@ Three entries were added: shipyard (April 13), droneorigins and seadrones. The r
 
 Next leads: elTOQUE's original drone article, the CNN original, the Washington Post identification of the orange aircraft, and Granma's 2018 coverage of the shipyard.
 
+## Bomb guide and strike damage · December 29
+
+bombReading in background.js adds a Bomb guide to any entry whose text names a bomb in the bombs list, currently GBU-39 (release and impact). To add another, extend reading and bombs.
+
+The building count comes from the Washington Post through CiberCuba and from the opening of a New York Times story. The single injury rests on Cuban government and state media accounts. The guard's name is omitted because it adds nothing for readers. Caine's claim of advance notice to Cuba is disputed. The exact GBU-39 variant has not been disclosed.
+
 ## Topic selectors · December 29
 
 The buttons beside the time ranges highlight one topic across all tracks. Hover or keyboard focus previews, click commits, and a second click releases. Only one topic can be committed. Non-matching events fade and stay clickable. Nothing is filtered or moved. The Tracks buttons still filter.
