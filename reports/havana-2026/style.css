@@ -40,3 +40,26 @@ button.place.big:hover{color:#ffdacc;text-decoration:underline}
 .row[aria-current=location]{color:var(--red)}
 .row[aria-current=location] b:before{content:"";display:inline-block;width:7px;height:7px;background:var(--red);margin-right:8px;border-radius:50%}
 .shipyard-note{margin-top:8px;font-weight:600;font-size:13px;text-decoration:underline;text-underline-offset:3px}
+/* The range map on "Evidence tested". It stays on screen beside the long text. */
+.feature.ranges{overflow:clip}
+.ranges #map{position:sticky;top:0;align-self:start;width:100%;min-height:0;aspect-ratio:1/1.04;max-height:min(100vh,820px)}
+.ranges :is(.pin.hot,.spot):before,.ranges .spot:after{display:none}
+.range-label,.range-place,.range-note{position:absolute;color:#f4f7f5;font-size:12px;line-height:1.3}
+.range-label{transform:translateY(-50%);white-space:nowrap;text-shadow:0 0 3px #0d2533,0 0 6px #0d2533,0 0 9px #0d2533}
+.range-label b{display:block;font-size:13px;color:#ffd693}
+.range-place{transform:translate(-50%,-50%);pointer-events:auto;background:#ffeadf;color:#7d2918;font-weight:700;padding:4px 8px;border-radius:4px;z-index:3}
+.range-note{z-index:4;width:272px;padding:9px 12px;background:#0d2331f0;border:1px solid #ffffff4d;border-left:3px solid #ffc46b;border-radius:5px;line-height:1.4}
+.range-note b{display:block;color:#ffd693;font-size:11px;letter-spacing:.7px;text-transform:uppercase}
+.range-note.launch{right:18px;top:142px;width:228px}
+.range-note.caveat{left:18px;bottom:18px;width:236px;border-left-color:#ffffff4d;font-size:11px}
+.ranges #map{container-type:inline-size}
+@media(max-width:1080px){.ranges #map{aspect-ratio:auto;height:620px;max-height:none}}
+@media(max-width:800px){.ranges #map{position:relative;height:auto;aspect-ratio:1/1.08}}
+@media(max-width:640px){.ranges #map{aspect-ratio:auto;height:610px}}
+@container(max-width:760px){.range-note{width:216px;font-size:11px;padding:7px 9px}.range-note.launch{width:176px}.range-note.caveat{width:200px}}
+@container(max-width:559px){
+ .range-label{font-size:10px}.range-label b{font-size:11px}.range-place{font-size:10px;padding:3px 6px}
+ .range-note{font-size:10.5px;width:calc(50% - 12px)}
+ .range-note.launch{left:8px;right:auto;top:auto;bottom:100px;width:calc(50% - 12px)}
+ .range-note.caveat{left:8px;right:8px;bottom:24px;width:auto}
+}

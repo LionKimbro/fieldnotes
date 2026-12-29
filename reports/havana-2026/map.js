@@ -16,14 +16,59 @@ const locations={
 const globe=topojson.feature(world,world.objects.countries)
 const bay=new Image();bay.src='assets/bay.webp'
 let mode='bay',zoom=1,dx=0,dy=0,anchor='hav',site='hav',highlights=['hav']
+// One entry replaces the regional map with a close view of estimated drone ranges.
+let exhibit=''
 const carto=$('#carto'), canvas=$('#plot'), ctx=canvas.getContext('2d')
 function geoXY(lon,lat){
  return [((lon+180)/360*16384-4442)*800,((1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)*8192-7107)*800]
 }
 function mapAt(next,places='hav'){
  highlights=Array.isArray(places)?places:[places]
+ $('.feature').classList.toggle('ranges',!!exhibit)
  mode=next;anchor=highlights[0];zoom=1;dx=dy=0;draw()
  carto.animate([{opacity:.55,transform:'scale(.98)'},{opacity:1,transform:'none'}],{duration:300})
+}
+const MILE=1609.344
+const rangeOrigin=[-82.3345,23.144] // The shipyard, within a mile or so of the Havana pin.
+const rangeRings=[[20,'20 miles','Hann, for the Skywalker X8',[]],[62,'Up to 62 miles','Bendett’s upper estimate',[7,5]]]
+// Labels sit in open water and point back with thin lines, clear of the pins.
+function drawRanges(p,path,label,W,H){
+ const small=W<560
+ const line=(points,color='#dfe9eccc',dash=[],width=1)=>{
+  ctx.beginPath();points.forEach((q,i)=>i?ctx.lineTo(...q):ctx.moveTo(...q))
+  ctx.setLineDash(dash);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();ctx.setLineDash([])
+ }
+ const ring=miles=>d3.geoCircle().center(rangeOrigin).radius(miles*MILE/6371000*180/Math.PI)()
+ for(const [miles,,,dash] of rangeRings){
+  ctx.beginPath();path(ring(miles));ctx.setLineDash(dash)
+  ctx.strokeStyle='#ffc46b';ctx.lineWidth=1.8;ctx.stroke();ctx.setLineDash([])
+ }
+ // A point on a ring at a compass bearing.
+ const edge=(miles,bearing)=>{
+  const [x,y]=p(rangeOrigin),r=y-p(d3.geoCircle().center(rangeOrigin).radius(miles*MILE/6371000*180/Math.PI)().coordinates[0].reduce((a,b)=>b[1]>a[1]?b:a))[1],t=bearing*Math.PI/180
+  return [x+r*Math.sin(t),y-r*Math.cos(t)]
+ }
+ const key=p(locations.keys.slice(1,3)),home=p(rangeOrigin)
+ line([home,key],'#ffffffd9',[2,4],1.5)
+ const text=(at,title,note,cls='')=>label('range-label '+cls,at[0],at[1],'<b>'+title+'</b>'+(note?'<span>'+note+'</span>':''))
+ const [near,far]=rangeRings
+ const nearAt=p([-84.15,small?25.75:25.02]),farAt=p([-84.15,small?20.75:20.95]),keyAt=p([-80.35,23.75])
+ if(zoom===1)nearAt[1]=Math.max(76,nearAt[1]) // Stay below the map tabs.
+ line([[nearAt[0]+(small?62:120),nearAt[1]+16],edge(20,350)])
+ line([[farAt[0]+30,farAt[1]-16],edge(62,small?218:225)])
+ const third=home.map((v,i)=>v+(key[i]-v)*.76)
+ line([third,[keyAt[0]-4,keyAt[1]]])
+ text(nearAt,near[1],near[2]);text(farAt,far[1],far[2]);text(keyAt,'About 103 miles','Havana to Key West')
+ const homeAt=p([-81.95,21.78])
+ line([[homeAt[0],homeAt[1]-10],[home[0]+2,home[1]+10]])
+ label('range-place',homeAt[0],homeAt[1],'Havana','data-location="hav" title="Browse Havana"')
+ const base=p(locations.gtmo.slice(1,3)),box=small?{right:8,top:base[1]+26}:{right:W-base[0]+26,top:base[1]+44}
+ const inside=base[0]>0&&base[0]<W&&base[1]>0&&base[1]<H-60
+ if(inside)line([[base[0]-3,base[1]+8],small?[base[0]-6,box.top]:[W-box.right,box.top+1]])
+ const note=(cls,style,body)=>'<div class="range-note '+cls+'" style="'+style+'">'+body+'</div>'
+ return note('launch','','<b>Note</b> Drones could launch from elsewhere on the coast, or from boats, which would extend their reach.')+
+  (inside?note('base','right:'+box.right+'px;top:'+box.top+'px','<b>Guantánamo Bay</b> About 500 miles from Havana, but on the island itself. A drone launched nearby could reach the U.S. base. Several analysts called it a more realistic target than Florida.'):'')+
+  note('caveat','','Estimates for the small drones in the released photos. The rings are not flight paths or known launch sites. Carrying explosives would shorten the range.')
 }
 function draw(){
  const W=canvas.clientWidth,H=canvas.clientHeight
@@ -31,6 +76,7 @@ function draw(){
  const r=Math.min(2,window.devicePixelRatio||1)
  canvas.width=W*r;canvas.height=H*r;ctx.scale(r,r)
  let html='',credit='',scale=0
+ const ranges=exhibit==='ranges'&&mode==='region'
  function label(cls,x,y,title,attr=''){
  const kind=attr.includes('data-location=')?'button':'div'
  html+='<'+kind+' class="'+cls+'" style="left:'+x+'px;top:'+y+'px" '+attr+'>'+title+'</'+kind+'>'
@@ -56,7 +102,8 @@ function draw(){
  let broad=highlights.some(k=>['dc','ny','caracas'].includes(k))
  const inset=H<350?45:0
  p.center(broad?[-76,26]:[-79.9,23.4]).scale(Math.min(W/(broad?47:23),(H-inset)/(broad?45:15))*57.3*zoom)
- if(zoom>1.4)p.center(center)
+ if(ranges)p.center([-79.25,W<560?21.1:22.2]).scale(W/10.1*57.3*zoom)
+ if(zoom>1.4)p.center(ranges?[-82,23.6]:center)
  scale=6371000*Math.cos(center[1]*Math.PI/180)/p.scale()
  }else p.fitExtent([[12,34],[W-12,H-15]],{type:'Sphere'}).scale(p.scale()*zoom)
  p.translate([W/2+dx,H/2+dy+(!global&&H<350?16:0)])
@@ -67,8 +114,9 @@ function draw(){
  ctx.beginPath();path(f);ctx.fillStyle='#405d67';ctx.fill();ctx.strokeStyle='#789098';ctx.lineWidth=.55;ctx.stroke()
  }
  ctx.beginPath();path(cuba);ctx.fillStyle='#91ada7';ctx.fill();ctx.strokeStyle='#c1d2c9';ctx.stroke()
+ if(ranges){const notes=drawRanges(p,path,label,W,H);html+=notes}
  const spread=global&&zoom<2
- const candidates=spread?['hav','dc','caracas','tehran']:Object.keys(locations)
+ const candidates=ranges?['keys','gtmo',...(W<560?[]:['moron'])]:spread?['hav','dc','caracas','tehran']:Object.keys(locations)
  const distance=(a,b)=>{
    const [x,y]=p(locations[a].slice(1,3)),[u,v]=p(locations[b].slice(1,3))
    return Math.hypot(x-u,y-v)
@@ -84,6 +132,7 @@ function draw(){
  let side=['dc','fl','hav','keys','caracas'].includes(key)?' west':''
  if(x<80)side=''
  if(x>W-130)side=' west'
+ if(ranges&&key==='keys')side=''
  if(key==='fl'&&mode==='region'&&W>570)side=' up'
  const fits=s=>!taken.some(([xx,yy,d])=>Math.abs(y-yy)<26&&Math.abs(x-xx)<110&&d===s)
  if(hot&&!fits(side))side=side===' west'?'':' west'
@@ -93,7 +142,7 @@ function draw(){
  const nearest=Math.min(...items.filter(k=>k!==key).map(k=>distance(key,k)))
  const hit=Math.max(12,Math.min(32,nearest-1))
  const compact=hot&&highlights.some(k=>k!==key&&distance(key,k)<38)
- label('pin'+side+(hot?' hot':'')+(compact?' compact':''),x,y,'<i aria-hidden="true" style="width:'+hit+'px;height:'+hit+'px"></i>'+(canFit?'<span>'+name+'</span>':''),'data-location="'+key+'" title="Browse '+name+'" aria-label="'+name+'"')
+ label('pin'+side+(hot?' hot':'')+(compact?' compact':''),x,y,'<i aria-hidden="true" style="width:'+hit+'px;height:'+hit+'px"></i>'+(canFit&&!(ranges&&key==='hav')?'<span>'+name+'</span>':''),'data-location="'+key+'" title="Browse '+name+'" aria-label="'+name+'"')
  }
  credit='<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · Places indicate context, not routes'
  }
@@ -102,8 +151,9 @@ function draw(){
  $('#inset').hidden=mode!=='bay'
  $('#maptabs').innerHTML=['bay','region','world'].map((m,i)=>'<button data-map="'+m+'" class="'+(m===mode?'active':'')+'">'+['Havana Bay','Region','World'][i]+'</button>').join('')
  $('#scalebar').hidden=!scale
- if(scale){let d=[50,100,200,500,1000,2000,5000,10000,20000,50000,100000,200000,500000,1000000].filter(v=>v<scale*110).pop()||50
- $('#scalebar').style.width=d/scale+'px';$('#scalebar').innerHTML='<span>'+(d>=1000?d/1000+' km':d+' m')+'</span>'}
+ if(scale){const unit=ranges?MILE:1000;let d=[50,100,200,500,1000,2000,5000,10000,20000,50000,100000,200000,500000,1000000].filter(v=>v<scale*110).pop()||50
+ if(ranges)d=[1,2,5,10,20,50,100].map(v=>v*MILE).filter(v=>v<scale*110).pop()||MILE
+ $('#scalebar').style.width=d/scale+'px';$('#scalebar').innerHTML='<span>'+(ranges?Math.round(d/unit)+' mi':d>=1000?d/1000+' km':d+' m')+'</span>'}
 }
 function zoomBy(f){
  if(!f){mapAt(mode,highlights);return}

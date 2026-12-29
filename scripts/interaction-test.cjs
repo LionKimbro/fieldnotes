@@ -93,6 +93,30 @@ const {chromium}=require('../.work/node_modules/playwright-core')
       await p.evaluate(()=>jump('congress'))
       assert.deepEqual(await hotPins(),['dc'])
     }
+    // The range map: true-scale rings, clear labels, no pulsing halo, and only on its entry.
+    for(const [width,height] of [[1570,1000],[1366,768],[1000,800],[900,900],[700,900],[390,844],[360,740]]){
+      await p.setViewportSize({width,height})
+      await p.evaluate(()=>jump('evidence'))
+      await p.waitForTimeout(350)
+      const seen=await p.evaluate(()=>{
+        const map=$('#map').getBoundingClientRect(),problems=[]
+        const parts=all('#labels .range-label,#labels .range-place,#labels .range-note,#labels .pin span,#maptabs,.zoom,#credit').filter(e=>e.offsetWidth).map(e=>[e.textContent.slice(0,24),e.getBoundingClientRect()])
+        parts.forEach(([n,a],i)=>{
+          if(a.left<map.left||a.right>map.right+1||a.top<map.top||a.bottom>map.bottom+1)problems.push('Outside: '+n)
+          for(const [m,b] of parts.slice(0,i))if(a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top)problems.push(n+' / '+m)
+        })
+        const halo=getComputedStyle($('#labels .pin.hot'),':before').display
+        const miles=(a,b)=>d3.geoDistance(a,b)*6371000/MILE
+        return {problems,halo,text:$('#labels').textContent,key:Math.round(miles(rangeOrigin,locations.keys.slice(1,3))),base:Math.round(miles(rangeOrigin,locations.gtmo.slice(1,3)))}
+      })
+      assert.deepEqual(seen.problems,[],'range map at '+width)
+      assert.equal(seen.halo,'none')
+      for(const words of ['20 miles','Up to 62 miles','About 103 miles','or from boats','more realistic target','not flight paths'])assert.ok(seen.text.includes(words),words)
+      assert.ok(Math.abs(seen.key-103)<=1&&Math.abs(seen.base-500)<20,JSON.stringify([seen.key,seen.base]))
+      assert.equal(await p.evaluate(()=>document.body.scrollWidth<=innerWidth),true)
+    }
+    await p.evaluate(()=>jump('congress'))
+    assert.equal(await p.locator('.range-label,.range-note,.feature.ranges').count(),0)
     await p.setViewportSize({width:1400,height:940})
     console.log('Passed multi-place event highlighting, map tabs, zoom/reset, atlas and back navigation.')
     for(const [event,k] of [['break','gtmo'],['break','hav'],['un','ny'],['un','dc'],['un','keys'],['un','fl'],['un','caracas'],['un','palm'],['report','tehran']]){

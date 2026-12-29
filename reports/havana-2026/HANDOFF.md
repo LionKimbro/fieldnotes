@@ -34,6 +34,10 @@ Three entries were added: shipyard (April 13), droneorigins and seadrones. The r
 
 Next leads: elTOQUE's original drone article, the CNN original, the Washington Post identification of the orange aircraft, and Granma's 2018 coverage of the shipyard.
 
+## Drone range map · December 29
+
+The evidence entry has its own regional map. jump() sets exhibit to 'ranges'; atlas() clears it. drawRanges() in map.js draws true-scale rings of 20 miles (Hann, Skywalker X8) and 62 miles (Bendett) around the shipyard, with outline only and no shading, plus a line to Key West and three notes. The usual pulsing halo is hidden there because it looks like a range ring. "About 103 miles" and "about 500 miles" are great-circle measurements made here, not sourced figures; the familiar 90 miles is from the nearest part of Cuba. The interaction test checks label collisions at seven widths.
+
 ## Photographs and same-day groups · December 29
 
 Photos must match their entry. New ones are public domain or CC0 only; no AP, Reuters, AFP or other paid material. The generic Havana waterfront, Palace of the Revolution and Caracas photos were removed. An entry with no fitting photo has an empty image field and shows none, which currently includes most civilian entries. photos.js holds the caption, credit, license, a note on what the photo does and does not show, and a focal point.

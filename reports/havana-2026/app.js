@@ -68,6 +68,7 @@ function jump(id,manual=true){
  revealEvent(ev)
  nav();focus();rail();followSelection()
  for(const b of all('#members [data-go]'))b.classList.toggle('current',b.dataset.go===ev.id)
+ exhibit=id==='evidence'?'ranges':''
  mapAt(['impact','release','order','damage'].includes(id)?'bay':ev.pins.includes('tehran')?'world':'region',ev.pins)
  history.replaceState(null,'','#'+id)
 }
@@ -82,6 +83,7 @@ function locationButton(k){
  return '<button class="row" data-location="'+k+'"'+(active?' aria-current="location"':'')+'><b>'+locations[k][0]+'</b><span>'+events.filter(e=>e.places.includes(k)).length+' events →</span></button>'
 }
 function atlas(k){
+ exhibit=''
  stop();traceEvent(null);view='World map';nav();site=k
  let [n,x,y,s]=locations[k]
  let rows=events.filter(e=>e.places.includes(k))
