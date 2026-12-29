@@ -1,5 +1,7 @@
 # Fieldnotes · Havana, first edition
 
+This edition now lives in `reports/havana-2026/`. Run the export and browser tests from the repository root. The older map and photo acquisition scripts were written for the former root layout and need their paths updated before reuse. The site build is described in the root README.
+
 Open [index.html](index.html) directly in a modern browser. No install, network connection, remote map service or server is required to explore. External sources open online. This is a frozen edition. The reporting cutoff is 2026-12-29 10:41 UTC. It covers June 2025 through December 29, 2026. The commissioning request was for a roughly fifteen-minute first pass with room to extend.
 
 ## Start here next time

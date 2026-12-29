@@ -4,7 +4,7 @@ try{
 const p=await b.newPage({viewport:{width:1420,height:960},reducedMotion:'reduce'})
 p.on('pageerror',e=>console.error('PAGE ERROR',e))
 p.setDefaultTimeout(2600)
-await p.goto(pathToFileURL(process.cwd()+'/index.html').href)
+await p.goto(pathToFileURL(process.cwd()+'/reports/havana-2026/index.html').href)
 await p.waitForTimeout(400)
 const shot=name=>p.screenshot({path:'.work/'+name+'.jpg',quality:85})
 await shot('desktop')

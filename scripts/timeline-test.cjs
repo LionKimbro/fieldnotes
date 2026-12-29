@@ -9,7 +9,7 @@ const {chromium} = require('../.work/node_modules/playwright-core')
   const errors=[]
   p.on('pageerror',e=>errors.push(e.message))
   p.setDefaultTimeout(4000)
-  await p.goto(pathToFileURL(process.cwd()+'/index.html').href)
+  await p.goto(pathToFileURL(process.cwd()+'/reports/havana-2026/index.html').href)
   await p.waitForSelector('#rail .chosen')
   await p.evaluate(()=>document.fonts.ready)
   const shot=async name=>p.locator('#timeline').screenshot({path:'.work/check-'+name+'.png'})

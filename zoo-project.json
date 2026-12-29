@@ -1,9 +1,9 @@
 {
   "zookeep-project-guid": "baf9b7f4-bfdf-4645-a92e-170a4255497a",
-  "name": "in-depth-reporting",
+  "name": "fieldnotes",
   "repo-type": "basic-2026",
   "repository": {
-    "name": "in-depth-reporting",
+    "name": "fieldnotes",
     "visibility": "public"
   }
 }

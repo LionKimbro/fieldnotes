@@ -8,7 +8,7 @@ const {chromium}=require('../.work/node_modules/playwright-core')
     p.setDefaultTimeout(4000)
     const errors=[]
     p.on('pageerror',error=>errors.push(error.message))
-    const url=pathToFileURL(process.cwd()+'/index.html').href
+    const url=pathToFileURL(process.cwd()+'/reports/havana-2026/index.html').href
     await p.goto(url+'#impact')
     await p.evaluate(()=>document.fonts.ready)
     const item=id=>p.locator('#rail [data-go="'+id+'"]')

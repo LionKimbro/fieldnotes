@@ -1,0 +1,9 @@
+[
+  {
+    "slug": "havana-2026",
+    "title": "The U.S. strike on Havana",
+    "description": "A timeline, map, and evidence guide to the reported December 2026 strike and its background.",
+    "date": "29 December 2026",
+    "files": ["index.html", "style.css", "timeline.css", "app.js", "events.js", "sources.js", "photos.js", "map.js", "background.js", "timeline.js", "assets"]
+  }
+]

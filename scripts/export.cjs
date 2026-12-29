@@ -1,5 +1,6 @@
 // Run from repo root with Node. The report itself needs no server or dependencies.
-const fs=require('node:fs'),vm=require('node:vm')
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path')
+process.chdir(path.join(__dirname,'../reports/havana-2026'))
 const {events,people,S,photos,photoURLs}=vm.runInNewContext(['sources','events','photos'].map(n=>fs.readFileSync(n+'.js','utf8')).join('\n')+'\n;({events,people,S,photos,photoURLs})')
 function cited(t){
  return t.replace(/\[([a-z ]+)\]/g,(_,keys)=>' '+keys.split(' ').map(k=>'['+S[k][0]+']('+S[k][3]+')').join(' · '))
