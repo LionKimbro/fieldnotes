@@ -802,5 +802,17 @@ const S = {
     "Identifican a la persona que resultó herida durante el bombardeo en La Habana",
     "29 December · outlet critical of the Cuban government · relays Cuban state television’s hospital interview",
     "https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/"
+  ],
+  "ultimatum": [
+    "Reuters via KSL",
+    "Cuba defiant after Trump says island to receive no more Venezuelan oil or money",
+    "January 2026 · quotes Trump’s January 11 post and the Cuban replies, with shipping data",
+    "https://static.ksl.com/article/51431498/cuba-defiant-after-trump-says-island-to-receive-no-more-venezuelan-oil-or-money"
+  ],
+  "tariffoil": [
+    "Al Jazeera",
+    "Trump threatens tariffs on countries supplying Cuba with much-needed oil",
+    "30 January · the order, the Venezuelan cutoff and supplier shares from the Financial Times",
+    "https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil"
   ]
 };

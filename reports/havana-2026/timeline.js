@@ -18,7 +18,7 @@ const lanes=['Policy','Diplomacy','Military','Civilian']
 // These are directed steps, operational support and documented responses.
 // Context links can go both ways, so never use them to infer cause and effect.
 const directLinks=[
-  ['energy','ration'],['energy','humanitarian'],['energy','embargovote'],
+  ['caracas','ultimatum'],['ultimatum','energy'],['energy','ration'],['energy','humanitarian'],['energy','embargovote'],
   ['support','release'],['order','release'],['release','impact'],
   ...['damage','break','un','flights','congress','case','motives'].map(id=>['impact',id]),
   ['case','evidence'],['release','return']
@@ -367,8 +367,9 @@ function drawTimeline(){
     const left=mid-wide/2
     const box={l:left,r:left+wide,y,mid}
     if(!multi)positions[e.id]=box
-    else if(list.every(exact)){
-      // One target for the grouped strike. Suppress internal arrows until expanded.
+    else if(list.every(exact)||list.every(v=>v.date<'2026-12-28')){
+      // One target for the whole group. Suppress internal arrows until expanded.
+      // Mixed strike-day groups stay unlinked, or their arrows would imply an order.
       for(const item of list)positions[item.id]=box
     }
     html+='<button '+key+' title="'+desc+'" aria-label="'+desc+'" class="moment '+(multi?'bundle ':'')+(active?'chosen ':'')+(timedOne?'precise ':'')+(docked?'no-clock ':'')+(compact?'thin':'')+'" style="--track:'+color+';left:'+left+'px;top:'+(y-(compact?12:21))+'px;width:'+wide+'px"><small>'+meta+'</small><strong>'+title+'</strong>'+(multi?'<b>'+(docked?'+'+(list.length-1):list.length)+'</b>':'')+'</button>'
@@ -397,15 +398,26 @@ function drawTimeline(){
   })
   // Arrows are curated separately from related reading. Branch after release,
   // not after the civilian response. No minute is assigned to the return.
+  const drawn=new Map()
   function direct(a,b,branch=false){
     const p=positions[a],q=positions[b]
-    if(!p||!q||p===q||p.r>=q.l-6)return
+    if(!p||!q||p===q)return
+    // Cards on different tracks can overlap in time. Join their facing edges.
+    const stacked=p.r>=q.l-6
+    if(stacked&&(branch||p.y===q.y||q.mid<=p.mid))return
+    // Several links can join the same two groups. Draw one arrow.
+    if(drawn.get(p)?.has(q))return
+    drawn.set(p,(drawn.get(p)||new Set()).add(q))
     const first=p.r+2,last=q.l-4,gap=last-first,mid=(first+last)/2
     let d='M'+first+' '+p.y+' H'+last
     if(branch){
       d='M'+(p.r-14)+' '+(p.y+21)+' q0 8 9 8 H'+(last-29)+' Q'+(last-13)+' '+(p.y+29)+' '+(last-13)+' '+(p.y+13)+' Q'+(last-13)+' '+p.y+' '+last+' '+p.y
     }else if(p.y!==q.y){
       d='M'+first+' '+p.y+' C'+mid+' '+p.y+' '+mid+' '+q.y+' '+last+' '+q.y
+    }
+    if(stacked){
+      const way=Math.sign(q.y-p.y),x1=Math.max(p.mid,p.r-20),x2=Math.min(q.mid,q.l+20),y1=p.y+way*23,y2=q.y-way*25,bend=(y1+y2)/2
+      d='M'+x1+' '+y1+' C'+x1+' '+bend+' '+x2+' '+bend+' '+x2+' '+y2
     }
     const link=' data-from="'+a+'" data-to="'+b+'"'
     if(branch)svgPaths+='<path class="bridge"'+link+' d="'+d+'"/>'

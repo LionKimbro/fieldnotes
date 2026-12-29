@@ -34,6 +34,12 @@ Three entries were added: shipyard (April 13), droneorigins and seadrones. The r
 
 Next leads: elTOQUE's original drone article, the CNN original, the Washington Post identification of the orange aircraft, and Granma's 2018 coverage of the shipyard.
 
+## Oil supply thread · December 29
+
+directLinks now runs caracas → ultimatum → energy → ration. The arrows mean that the raid cut off Venezuelan oil, Trump announced that no more would follow, the order pressed the remaining suppliers, and Cuba rationed fuel. They do not claim the raid was the stated reason for the order; no source found says so. Supplier shares conflict (Reuters and the Financial Times) and both are given. Hovering over the raid also traces everything downstream of energy.
+
+Arrows now attach to numbered groups when every member predates December 28, or when all members have exact times. One arrow is drawn per pair of cards. Mixed strike-day groups stay unlinked so that no order is implied. Cards on different tracks that overlap horizontally are joined top to bottom.
+
 ## Bomb guide and strike damage · December 29
 
 bombReading in background.js adds a Bomb guide to any entry whose text names a bomb in the bombs list, currently GBU-39 (release and impact). To add another, extend reading and bombs.

@@ -18,9 +18,27 @@ Reported · Military · caracas
 
 U.S. forces seized Venezuelan president Nicolás Maduro in Caracas. Cuba said 32 of its military and security personnel died during the operation. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
-Venezuela had been Cuba’s biggest supplier of oil. On January 11, Trump said the supply of oil and money from Venezuela would end and urged Havana to negotiate. [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/) · [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
+Venezuela had been Cuba’s biggest supplier of oil. Shipments to Cuba stopped after the raid, and on January 11 Trump said no more oil or money would follow. [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/) · [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497) · [Reuters via KSL](https://static.ksl.com/article/51431498/cuba-defiant-after-trump-says-island-to-receive-no-more-venezuelan-oil-or-money)
 
+- Trump’s statement eight days later → 2026-01-11 / Trump says Venezuelan oil and money for Cuba will stop
 - Oil supply becomes leverage → 2026-01-29 / Oil suppliers face a tariff threat
+
+## 2026-01-11  — Trump says Venezuelan oil and money for Cuba will stop
+
+Public statement · Policy · ultimatum
+
+Eight days after the raid in Caracas, Trump wrote that no more oil or money would go to Cuba and urged its government to “make a deal” before it was “too late.” He did not say what a deal would involve. [Reuters via KSL](https://static.ksl.com/article/51431498/cuba-defiant-after-trump-says-island-to-receive-no-more-venezuelan-oil-or-money)
+
+The flow had already stopped. Reuters, citing shipping data, said no oil cargoes had left Venezuela for Cuba since Nicolás Maduro’s capture. [Reuters via KSL](https://static.ksl.com/article/51431498/cuba-defiant-after-trump-says-island-to-receive-no-more-venezuelan-oil-or-money)
+
+Díaz-Canel replied that nobody dictates what Cuba does. Rodríguez said Cuba had the right to import fuel from any willing supplier. [Reuters via KSL](https://static.ksl.com/article/51431498/cuba-defiant-after-trump-says-island-to-receive-no-more-venezuelan-oil-or-money)
+
+Reuters called Venezuela Cuba’s largest supplier in 2025, covering about half of its oil deficit. Financial Times figures cited by Al Jazeera put Mexico ahead, with 44% of imports to Venezuela’s 33%. [Reuters via KSL](https://static.ksl.com/article/51431498/cuba-defiant-after-trump-says-island-to-receive-no-more-venezuelan-oil-or-money) · [Al Jazeera](https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil)
+
+- The raid eight days earlier → 2026-01-03 / A major Cuban ally falls
+- Tariff threat to other suppliers → 2026-01-29 / Oil suppliers face a tariff threat
+- Rationing within a month → 2026-02-07 / Havana introduces emergency fuel restrictions
+- Talks confirmed in March → 2026-03-13 / Havana confirms talks with Washington
 
 ## 2026-01-29  — Oil suppliers face a tariff threat
 
@@ -28,10 +46,11 @@ Executive order · Policy · energy
 
 Trump declared a national emergency concerning Cuba. His January 29 executive order created a mechanism for additional tariffs on countries supplying the island with oil. This extended decades of financial and trade restrictions. [White House](https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/)
 
-The loss of Venezuelan supplies and the tariff threat constrained imports from other suppliers, producing a de facto fuel blockade. Cuba already had an energy crisis and a deteriorating electricity network. The new restrictions sharply aggravated it. [OCHA](https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026) · [EFE](https://efe.com/latest-news/2026-03-17/cubas-nationwide-blackout/)
+Venezuelan crude had been cut off since the January 3 raid. That loss and the tariff threat constrained imports from other suppliers, producing a de facto fuel blockade. Cuba already had an energy crisis and a deteriorating electricity network. The new restrictions sharply aggravated it. [Al Jazeera](https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil) · [OCHA](https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026) · [EFE](https://efe.com/latest-news/2026-03-17/cubas-nationwide-blackout/)
 
 Limited supplies subsequently entered through private-sector authorizations and an exception for Russian oil. The pressure on the country’s supply persisted through December. [Reuters via Investing.com](https://www.investing.com/news/commodities-news/exclusiveus-ramps-up-fuel-exports-to-cubas-private-sector-4579249) · [RTVE](https://www.rtve.es/noticias/20260331/petrolero-ruso-100000-toneladas-crudo-llega-cuba-permiso-eeuu/17005536.shtml) · [U.S. Senate · Elizabeth Warren](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf)
 
+- Trump’s January 11 statement → 2026-01-11 / Trump says Venezuelan oil and money for Cuba will stop
 - Emergency measures → 2026-02-07 / Havana introduces emergency fuel restrictions
 - Shipping restrictions → 2026-02-20 / Tankers encounter a tightening fuel blockade
 - Negotiations amid shortages → 2026-03-13 / Havana confirms talks with Washington
@@ -1231,6 +1250,10 @@ Condemned the strike and urged diplomacy and restraint by both sides. [United Na
 133. The New York Times via The Seattle Times · [Satellite images show at least 8 buildings in Cuba facility were damaged or destroyed](https://www.seattletimes.com/nation-world/satellite-images-show-at-least-8-buildings-in-cuba-facility-were-damaged-or-destroyed/) — 28 December · satellite image analysis · only the opening was accessible (damagenyt)
 
 134. Periódico Cubano · [Identifican a la persona que resultó herida durante el bombardeo en La Habana](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/) — 29 December · outlet critical of the Cuban government · relays Cuban state television’s hospital interview (injury)
+
+135. Reuters via KSL · [Cuba defiant after Trump says island to receive no more Venezuelan oil or money](https://static.ksl.com/article/51431498/cuba-defiant-after-trump-says-island-to-receive-no-more-venezuelan-oil-or-money) — January 2026 · quotes Trump’s January 11 post and the Cuban replies, with shipping data (ultimatum)
+
+136. Al Jazeera · [Trump threatens tariffs on countries supplying Cuba with much-needed oil](https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil) — 30 January · the order, the Venezuelan cutoff and supplier shares from the Financial Times (tariffoil)
 
 ## Media ledger
 

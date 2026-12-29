@@ -143,6 +143,16 @@ const {chromium} = require('../.work/node_modules/playwright-core')
   })
   assert.ok(checks>=9)
   assert.deepEqual(errors,[])
+  // The oil thread reads as one connected story when zoomed to early 2026.
+  await p.setViewportSize({width:1420,height:1000})
+  const thread=await p.evaluate(()=>{
+    only=''
+    return [[75,'2025-12-16'],[50,'2025-12-28']].flatMap(([days,from])=>{
+      span=days*DAY;leftTime=day(from);rail()
+      return [['caracas','ultimatum'],['ultimatum','energy'],['energy','ration']].filter(([a,b])=>!$('#rail .edges [data-from="'+a+'"][data-to="'+b+'"]')).map(v=>days+' days '+v)
+    }).join(' / ')
+  })
+  if(thread)throw Error('Missing oil thread arrows: '+thread)
   console.log('Passed calendar guides, mobile scrolling, all five scales at eight widths, time ratio, arrows, drill-down, clock, wheel, zoom, profiles, tooltip, '+checks+' background subjects and all event selections.')
  } finally {await browser.close()}
 })()
