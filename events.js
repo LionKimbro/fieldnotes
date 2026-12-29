@@ -1,8 +1,21 @@
 // Date, label, headline, evidence, geography (first key anchors the map), photo,
 // linked profiles, citations per statement and editorial links. Undated hours stay blank.
 const events=[]
+// The first place anchors the map. Only additional subjects central to the
+// entry share its highlight. Other places stay available as context.
+const additionalPins={
+ energy:['hav'],
+ talks:['dc'],
+ drones:['keys'],
+ report:['hav','tehran'],
+ support:['hav'],
+ break:['dc'],
+ case:['hav']
+}
 function entry(id,date,clock,track,short,title,status,places,image,people,copy,links) {
- events.push({id,date,clock,track,short,title,status,places:places.split(' '),image,people:people?people.split(' '):[],copy,links})
+ const geography=places.split(' ')
+ const pins=[geography[0],...(additionalPins[id]||[])]
+ events.push({id,date,clock,track,short,title,status,places:geography,pins,image,people:people?people.split(' '):[],copy,links})
 }
 entry('memo','2025-06-30','','Policy','Policy tightens','Washington restricts military-linked trade','Policy document','dc hav','palace','trump',
 ['A presidential memorandum directed U.S. agencies to restrict transactions with entities controlled by Cuba’s armed forces and security services.[memo]','It also called for tighter enforcement of travel rules. These measures put the military’s economic role at the center of U.S. policy.[memo seq]'],

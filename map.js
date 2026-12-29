@@ -12,13 +12,14 @@ const locations={
 }
 const globe=topojson.feature(world,world.objects.countries)
 const bay=new Image();bay.src='assets/bay.webp'
-let mode='bay',zoom=1,dx=0,dy=0,anchor='hav',site='hav'
+let mode='bay',zoom=1,dx=0,dy=0,anchor='hav',site='hav',highlights=['hav']
 const carto=$('#carto'), canvas=$('#plot'), ctx=canvas.getContext('2d')
 function geoXY(lon,lat){
  return [((lon+180)/360*16384-4442)*800,((1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)*8192-7107)*800]
 }
-function mapAt(next,loc='hav'){
- mode=next;anchor=loc;zoom=1;dx=dy=0;draw()
+function mapAt(next,places='hav'){
+ highlights=Array.isArray(places)?places:[places]
+ mode=next;anchor=highlights[0];zoom=1;dx=dy=0;draw()
  carto.animate([{opacity:.55,transform:'scale(.98)'},{opacity:1,transform:'none'}],{duration:300})
 }
 function draw(){
@@ -28,7 +29,7 @@ function draw(){
  canvas.width=W*r;canvas.height=H*r;ctx.scale(r,r)
  let html='',credit='',scale=0
  function label(cls,x,y,title,attr=''){
- const kind=cls.includes('pin')||cls=='spot'?'button':'div'
+ const kind=attr.includes('data-location=')?'button':'div'
  html+='<'+kind+' class="'+cls+'" style="left:'+x+'px;top:'+y+'px" '+attr+'>'+title+'</'+kind+'>'
  }
  if(mode==='bay'){
@@ -39,21 +40,23 @@ function draw(){
  const xy=(a,b)=>geoXY(a,b).map((v,i)=>v*s+(i?y:x))
  for(let [a,b,t,c='place'] of [[-82.364,23.139,'Havana','place big'],[-82.353,23.132,'Old Havana'],[-82.329,23.124,'Regla'],[-82.338,23.136,'Havana Bay','sea'],[-82.356,23.155,'Straits of Florida','sea'],[-82.318,23.153,'Habana del Este'],[-82.347,23.148,'La Cabaña']]){
  let [u,v]=xy(a,b)
- if(u>26&&u<W-32&&v>60&&v<H-13&&!(W<560&&['La Cabaña','Habana del Este','Regla'].includes(t)))label(c,u,v,t)
+ if(u>26&&u<W-32&&v>60&&v<H-13&&!(W<560&&['La Cabaña','Habana del Este','Regla'].includes(t)))label(c,u,v,t,t==='Havana'?'data-location="hav"':'')
  }
  const [u,v]=xy(-82.3345,23.144)
  label('spot',u,v,'<strong><em>Shipyard area</em>Casablanca</strong>','data-location="hav" aria-label="Casablanca shipyard area, approximate"')
  credit='<a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>'
  }else{
  let global=mode==='world',p=global?d3.geoNaturalEarth1():d3.geoMercator()
- let center=locations[anchor].slice(1,3)
+ const subjects=highlights.map(k=>locations[k].slice(1,3))
+ const center=d3.geoCentroid({type:'MultiPoint',coordinates:subjects})
  if(!global){
- let broad=['dc','ny','caracas'].includes(anchor)
- p.center(broad?[-76,26]:[-79.9,23.4]).scale(Math.min(W/(broad?47:23),H/(broad?45:15))*57.3*zoom)
+ let broad=highlights.some(k=>['dc','ny','caracas'].includes(k))
+ const inset=H<350?45:0
+ p.center(broad?[-76,26]:[-79.9,23.4]).scale(Math.min(W/(broad?47:23),(H-inset)/(broad?45:15))*57.3*zoom)
  if(zoom>1.4)p.center(center)
  scale=6371000*Math.cos(center[1]*Math.PI/180)/p.scale()
  }else p.fitExtent([[12,34],[W-12,H-15]],{type:'Sphere'}).scale(p.scale()*zoom)
- p.translate([W/2+dx,H/2+dy])
+ p.translate([W/2+dx,H/2+dy+(!global&&H<350?16:0)])
  let path=d3.geoPath(p,ctx)
  ctx.beginPath();path(d3.geoGraticule().step([global?30:5,global?30:5])());ctx.strokeStyle='#294351';ctx.lineWidth=.6;ctx.stroke()
  for(let f of globe.features){
@@ -62,19 +65,32 @@ function draw(){
  }
  ctx.beginPath();path(cuba);ctx.fillStyle='#91ada7';ctx.fill();ctx.strokeStyle='#c1d2c9';ctx.stroke()
  const spread=global&&zoom<2
- let items=spread?['hav','dc','caracas','tehran']:Object.keys(locations)
- if(!items.includes(anchor))items.push(anchor)
+ const candidates=spread?['hav','dc','caracas','tehran']:Object.keys(locations)
+ const distance=(a,b)=>{
+   const [x,y]=p(locations[a].slice(1,3)),[u,v]=p(locations[b].slice(1,3))
+   return Math.hypot(x-u,y-v)
+ }
+ // Reserve label space for the highlighted places before adding context.
+ const items=[...highlights,...candidates.filter(k=>!highlights.includes(k)&&
+   (!global||highlights.every(h=>distance(h,k)>14)))]
  let taken=[]
- for(let key of [anchor,...items.filter(k=>k!==anchor)]){
+ for(let key of items){
  let [name,a,b]=locations[key],[x,y]=p([a,b])
  if(x<0||y<0||x>W||y>H)continue
+ const hot=highlights.includes(key)
  let side=['dc','fl','hav','keys','caracas'].includes(key)?' west':''
- if(x<115)side=''
+ if(x<80)side=''
  if(x>W-130)side=' west'
  if(key==='fl'&&mode==='region'&&W>570)side=' up'
- let canFit=!taken.some(([xx,yy,d])=>Math.abs(y-yy)<26&&Math.abs(x-xx)<110&&d===side)
+ const fits=s=>!taken.some(([xx,yy,d])=>Math.abs(y-yy)<26&&Math.abs(x-xx)<110&&d===s)
+ if(hot&&!fits(side))side=side===' west'?'':' west'
+ let canFit=hot||fits(side)
  if(canFit)taken.push([x,y,side])
- label('pin'+side+(key===anchor?' hot':''),x,y,canFit?'<span>'+name+'</span>':'','data-location="'+key+'" title="'+name+'" aria-label="'+name+'"')
+ // Leave room for the next dot even around the tightly spaced Florida pins.
+ const nearest=Math.min(...items.filter(k=>k!==key).map(k=>distance(key,k)))
+ const hit=Math.max(12,Math.min(32,nearest-1))
+ const compact=hot&&highlights.some(k=>k!==key&&distance(key,k)<38)
+ label('pin'+side+(hot?' hot':'')+(compact?' compact':''),x,y,'<i aria-hidden="true" style="width:'+hit+'px;height:'+hit+'px"></i>'+(canFit?'<span>'+name+'</span>':''),'data-location="'+key+'" title="Browse '+name+'" aria-label="'+name+'"')
  }
  credit='<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · Places indicate context, not routes'
  }
@@ -87,7 +103,7 @@ function draw(){
  $('#scalebar').style.width=d/scale+'px';$('#scalebar').innerHTML='<span>'+(d>=1000?d/1000+' km':d+' m')+'</span>'}
 }
 function zoomBy(f){
- if(!f){mapAt(mode,anchor);return}
+ if(!f){mapAt(mode,highlights);return}
  let z=Math.max(1,Math.min(mode==='bay'?4:9,zoom*f))
  dx*=z/zoom;dy*=z/zoom;zoom=z
  if(z===1)dx=dy=0
