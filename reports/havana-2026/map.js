@@ -8,7 +8,10 @@ const locations={
  keys:['Key West',-81.78,24.56,'Possible target in the May allegation'],
  fl:['Florida',-81.8,28.6,'Regional context for reported aircraft movements'],
  caracas:['Caracas',-66.9,10.49,'January raid and Venezuelan oil supply'],
- tehran:['Tehran',51.39,35.69,'Iran, named in a U.S. intelligence assessment']
+ tehran:['Tehran',51.39,35.69,'Iran, named in a U.S. intelligence assessment'],
+ moron:['Morón',-78.63,22.11,'Central Cuban city where protests began in March'],
+ matanzas:['Matanzas',-81.57,23.04,'Port receiving Russian crude in March'],
+ haina:['Haina',-70.03,18.42,'Dominican port associated with the December diesel seizure']
 }
 const globe=topojson.feature(world,world.objects.countries)
 const bay=new Image();bay.src='assets/bay.webp'

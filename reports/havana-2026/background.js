@@ -23,7 +23,7 @@ const aircraft=['KC-135','KC-46','F-35A','A-10','F-15E']
 const aircraftPhotos={jet:'F-35A',tanker:'KC-46'}
 function readingLinks(key, full=false,index=reading){
   const [wiki,grok=wiki]=index[key]
-  return [['Grokipedia',grok,'https://grokipedia.com/page/'],['Wikipedia',wiki,'https://en.wikipedia.org/wiki/']].map(([publisher,slug,base])=>{
+  return [['Grokipedia',grok,'https://grokipedia.com/page/'],['Wikipedia',wiki,'https://en.wikipedia.org/wiki/']].filter(([,slug])=>slug).map(([publisher,slug,base])=>{
     const name=slug==='casablanca_havana'?'Casablanca, Havana':slug.replaceAll('_',' '), related=key==='bruno'&&publisher==='Grokipedia'
     const label=publisher+' · '+name
     return '<a class="read-link" href="'+base+encodeURIComponent(slug)+'" '+ext+' aria-label="'+label+'" data-publisher="'+publisher+'" data-article="'+name+'"><i aria-hidden="true">'+publisher[0]+'</i>'+(full?(related?'Grokipedia · Cuban foreign relations':publisher)+' ↗':'')+'</a>'
@@ -41,6 +41,9 @@ const placeReading={
   fl:['Florida'],
   caracas:['Caracas'],
   tehran:['Tehran'],
+  moron:['Morón,_Cuba',null],
+  matanzas:['Matanzas',null],
+  haina:['Bajos_de_Haina',null],
   'Casablanca':['Casablanca,_Havana','casablanca_havana'],
   'Havana Bay':['Havana_Harbor'],
   'Old Havana':['Old_Havana'],

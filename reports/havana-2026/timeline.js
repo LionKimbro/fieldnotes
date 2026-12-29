@@ -18,6 +18,7 @@ const lanes=['Policy','Diplomacy','Military','Civilian']
 // These are directed steps, operational support and documented responses.
 // Context links can go both ways, so never use them to infer cause and effect.
 const directLinks=[
+  ['energy','ration'],['energy','humanitarian'],['energy','embargovote'],
   ['support','release'],['order','release'],['release','impact'],
   ...['damage','break','un','flights','congress','case','motives'].map(id=>['impact',id]),
   ['case','evidence'],['release','return']

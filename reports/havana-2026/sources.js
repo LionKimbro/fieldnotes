@@ -196,5 +196,293 @@ const S = {
     "Trump says Cuba is building missiles and drones and talks of 'liberating' the island | Radio Pa' Cuba",
     "Comparison of December 22, 24 and 27 remarks",
     "https://blog.radiopacuba.org/en/trump-cuba-misiles-drones-sin-prueba"
+  ],
+  "ajfuel": [
+    "Al Jazeera",
+    "From blackouts to food shortages: How US blockade is crippling life in Cuba",
+    "8 February · emergency measures and energy shortages",
+    "https://www.aljazeera.com/economy/2026/2/8/from-blackouts-to-food-shortages-how-us-blockade-is-crippling-life-in-cuba"
+  ],
+  "ajwaste": [
+    "Al Jazeera",
+    "Waste piles up in Cuba as US-imposed fuel blockade halts collection trucks",
+    "17 February · sanitation disruption; reporting also draws on Reuters",
+    "https://www.aljazeera.com/news/2026/2/17/waste-piles-up-in-cuba-as-us-imposed-fuel-blockade-halts-collection-trucks"
+  ],
+  "bbcfuel": [
+    "BBC News",
+    "Cuban cigar festival called off as US blockade worsens energy crisis",
+    "14 February · user-supplied link; indexed headline and summary, publisher page inaccessible",
+    "https://www.bbc.com/news/articles/c0q30k2xzk2o"
+  ],
+  "nytfuel": [
+    "The New York Times",
+    "A New U.S. Blockade Is Strangling Cuba",
+    "20 February · user-supplied link; consulted excerpt reproduced by UNAM, publisher page inaccessible",
+    "https://www.nytimes.com/2026/02/20/world/americas/cuba-oil-blockade-trump.html"
+  ],
+  "unam": [
+    "UNAM · Observatorio Latinoamericano de Geopolítica",
+    "Síntesis informativa, 20 de febrero del 2026",
+    "Reproduces an excerpt of the New York Times shipping report; same underlying account",
+    "https://geopolitica.iiec.unam.mx/node/2236"
+  ],
+  "efefuel": [
+    "EFE",
+    "Cuba afronta el asedio petrolero de EE.UU. con un duro paquete de medidas",
+    "7 February · Spanish-language coverage of emergency measures",
+    "https://efe.com/mundo/2026-02-07/gobierno-cuba-cierre-hoteles-turistas-desabastecimiento-combustible/"
+  ],
+  "canal": [
+    "Canal Caribe · Cuban state television",
+    "Cuban government reports actions to address fuel shortage",
+    "6 February · official broadcaster’s report of Council of Ministers meeting; indexed video description",
+    "https://www.youtube.com/watch?v=noQQJJ6ZhVA"
+  ],
+  "habanos": [
+    "Habanos, S.A.",
+    "Festival del Habano pospuesto",
+    "14 February · organizing committee’s own statement, in Spanish",
+    "https://www.habanos.com/es/news/festival-del-habano-pospuesto/"
+  ],
+  "apfestival": [
+    "Associated Press",
+    "Cuba postpones its annual cigar fair as a US oil siege causes severe fuel shortages and blackouts",
+    "14 February · independent coverage and Tabacuba’s stated reason",
+    "https://apnews.com/article/a244cacc499be0c29e1b905ed811436b"
+  ],
+  "protest": [
+    "elTOQUE",
+    "Protestas en Morón: incendian símbolos de la sede del Partido Comunista y piden libertad",
+    "14 March · Cuban independent outlet reports protests beginning the previous night",
+    "https://eltoque.com/protestas-en-moron-incendian-sede-del-partido-comunista"
+  ],
+  "protestre": [
+    "Reuters via StreetInsider",
+    "Protesters in Cuba attack Communist Party office in rare riot over blackouts",
+    "14 March · includes state newspaper Invasor’s account and presidential response",
+    "https://www.streetinsider.com/Reuters/Protesters%2Bin%2BCuba%2Battack%2BCommunist%2BParty%2Boffice%2Bin%2Brare%2Briot%2Bover%2Bblackouts/26161279.html"
+  ],
+  "grid": [
+    "EFE",
+    "Cuba's nationwide blackout: a darkened island between extreme crisis and exhaustion",
+    "17 March · on-the-ground account of the March 16 national outage and recovery",
+    "https://efe.com/latest-news/2026-03-17/cubas-nationwide-blackout/"
+  ],
+  "unplan": [
+    "Naciones Unidas en Cuba",
+    "Lanza Naciones Unidas Plan de Acción en respuesta a contingencia energética e impactos vigentes de Huracán Melissa",
+    "25 March · primary UN announcement in Spanish",
+    "https://cuba.un.org/es/312457-lanza-naciones-unidas-plan-de-acci%C3%B3n-en-respuesta-contingencia-energ%C3%A9tica-e-impactos"
+  ],
+  "unplanocha": [
+    "OCHA",
+    "Plan de Acción - Sistema de Naciones Unidas en Cuba: Respuesta a la contingencia energética y los impactos vigentes del Huracán Melissa (marzo 2026)",
+    "March · UN needs assessment, including Cuban authorities’ import figures",
+    "https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026"
+  ],
+  "rtveoil": [
+    "RTVE",
+    "Un petrolero ruso con 100.000 toneladas de crudo llega a Cuba con el permiso de EE.UU.",
+    "31 March · tanker arrival at Matanzas after an exception",
+    "https://www.rtve.es/noticias/20260331/petrolero-ruso-100000-toneladas-crudo-llega-cuba-permiso-eeuu/17005536.shtml"
+  ],
+  "privatefuel": [
+    "Reuters via Investing.com",
+    "Exclusive-US ramps up fuel exports to Cuba’s private sector",
+    "25 March · shipping and trade documents on U.S. private-sector fuel shipments",
+    "https://www.investing.com/news/commodities-news/exclusiveus-ramps-up-fuel-exports-to-cubas-private-sector-4579249"
+  ],
+  "bisfuel": [
+    "U.S. Bureau of Industry and Security",
+    "Updated March 4, 2026: SCP gas and petroleum export FAQs",
+    "Primary U.S. export guidance; distinguishes private-sector authorizations and banking restrictions",
+    "https://media.bis.gov/media/documents/030426-scp-gas-petroleum-bank-faq.pdf#page=1"
+  ],
+  "granmadoctrine": [
+    "Granma · Cuban Communist Party",
+    "«En el concepto de los revolucionarios no está rendirnos»",
+    "12 April · Díaz-Canel interview transcript on territorial defense doctrine",
+    "https://www.granma.cu/cuba/2026-04-12/en-el-concepto-de-los-revolucionarios-no-esta-rendirnos"
+  ],
+  "dronecuba": [
+    "elTOQUE",
+    "Los drones de las FAR: qué se sabe, quién los fabrica y por qué el argumento defensivo no se sostiene",
+    "22 May, updated 27 May · independent Cuban analysis of public Cuban military and presidential imagery",
+    "https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan"
+  ],
+  "meteoro": [
+    "Presidencia de Cuba",
+    "Meteoro 2025: ejercicio de prevención con rigor y disciplina",
+    "May 2025 · original Cuban presidential report linked by elTOQUE; direct access unavailable, archival image described in La Nación",
+    "https://www.presidencia.gob.cu/es/noticias/meteoro-2025-ejercicio-de-prevencion-con-rigor-y-disciplina/"
+  ],
+  "dronefact": [
+    "Factchequeado",
+    "Qué sabemos del supuesto programa de drones militares de Cuba",
+    "28 December · Spanish-language evidence review distinguishes intelligence claims and public record",
+    "https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/"
+  ],
+  "dronenacion": [
+    "La Nación (Costa Rica)",
+    "¿Realmente Cuba fabricaba drones de ataque? El propio gobierno de Díaz-Canel publicó imágenes de un aparato en 2025, pero persisten dudas sobre su capacidad ofensiva",
+    "28 December · reproduces 2025 official image and discusses elTOQUE analysis",
+    "https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/"
+  ],
+  "dronedenial": [
+    "CBS News",
+    "Cuba's president says country poses “no threat” to U.S. after report of island's alleged military drones",
+    "18 May · reports Díaz-Canel’s denial of hostile intent and response to Axios",
+    "https://www.cbsnews.com/news/cuba-president-poses-no-threat-us-military-drones/"
+  ],
+  "dronereply": [
+    "Bruno Rodríguez · official X account",
+    "Statement on Cuba’s right to self-defense",
+    "May · original post linked by elTOQUE; content reviewed through reporting",
+    "https://x.com/BrunoRguezP/status/2056091264831942854"
+  ],
+  "reform": [
+    "Reuters via Investing.com",
+    "Cuba takes steps to implement economic overhaul amid US pressure campaign",
+    "30 July · prime minister on authorized fuel distribution and foreign investment",
+    "https://www.investing.com/news/commodities-news/cuba-takes-steps-to-implement-economic-overhaul-amid-us-pressure-campaign-4826606"
+  ],
+  "fuelmarket": [
+    "Reuters via Investing.com",
+    "US fuel exports to Cuba spur chaotic black market",
+    "August · evidence of the private fuel market and limited national relief; trade volumes later subject to revision",
+    "https://www.investing.com/news/commodities-news/us-fuel-sales-to-cuban-business-bring-a-glimpse-of-capitalism-to-havana-4851095"
+  ],
+  "water": [
+    "Reuters via Internazionale",
+    "Viruses run rampant across Havana as water, power fails",
+    "30 September · interviews and water infrastructure reporting",
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/viruses-run-rampant-across-havana-as-water-power-fails"
+  ],
+  "embassyhealth": [
+    "Reuters via Investing.com",
+    "US embassy issues health alert for Cuba amid oil blockade, sanctions",
+    "4 September · reports U.S. embassy warning about intestinal illness",
+    "https://www.investing.com/news/commodities-news/us-embassy-issues-health-alert-for-cuba-amid-oil-blockade-sanctions-4890152"
+  ],
+  "wfp": [
+    "UK Parliament · Foreign Affairs Committee",
+    "Oral evidence, 19 October 2026",
+    "Firsthand testimony from World Food Programme on food assistance, fuel costs and logistics",
+    "https://committees.parliament.uk/oralevidence/18140/html/"
+  ],
+  "cubanun": [
+    "Bruno Rodríguez · United Nations",
+    "Statement on the necessity of ending the economic, commercial and financial blockade imposed by the United States of America against Cuba",
+    "28 October · Cuba’s official General Assembly submission (English translation)",
+    "https://estatements.un.org/estatements/10.0010/20261028100000000/gvfQTEIWbQtxrtF/CvSvaKXtseJqYzI_nyc_en.pdf#page=1"
+  ],
+  "embargo": [
+    "United Nations General Assembly",
+    "A/RES/81/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba",
+    "28 October · adopted resolution text",
+    "https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf"
+  ],
+  "who": [
+    "World Health Organization",
+    "WHO Director-General's remarks at press conference – 24 November 2026",
+    "Primary account of visit, health-service pressures and historical mortality figures",
+    "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-press-conference---24-november-2026"
+  ],
+  "marrero": [
+    "Bloomberg Línea",
+    "Cuba reporta pérdidas de US$8.000 millones y un déficit de combustible del 93% por presión de EE.UU.",
+    "18 December · Cuban prime minister’s December 17 figures as reported by Granma",
+    "https://www.bloomberglinea.com/mundo/estados-unidos/presion-de-eeuu-deja-a-cuba-sin-el-93-del-combustible-que-necesita-y-con-danos-por-us8000-millones/"
+  ],
+  "agriculture": [
+    "The New York Times via The Philadelphia Inquirer",
+    "How farming and food spiraled into free fall in Cuba",
+    "19 December · Ed Augustin’s interviews with farmers, food specialists and U.S. State Department response",
+    "https://www.inquirer.com/news/nation-world/cuba-food-shortages-agriculture-collapse-us-fuel-embargo-20261219.html"
+  ],
+  "senatefuel": [
+    "U.S. Senate · Elizabeth Warren",
+    "Letter to Treasury Under Secretary Erin Browne, 22 December 2026",
+    "Primary letter requesting assessment of sanctions and civilian effects; notes revisions to trade data",
+    "https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf"
+  ],
+  "seizure": [
+    "Associated Press",
+    "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+    "26 December · Dominican authorities’ account of cargo seizure",
+    "https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4"
+  ],
+  "cubastatement": [
+    "Granma · Cuban Revolutionary Government",
+    "Declaración del Gobierno Revolucionario",
+    "28 December · original official Cuban text linked by IPS; direct access unavailable, text reviewed via UyPress",
+    "https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54"
+  ],
+  "cubatext": [
+    "UyPress · reproduces Granma",
+    "Declaración: Cuba advierte que responderá militarmente cualquier agresión y llama a movilizarse en defensa de la paz",
+    "28 December · reproduction of Cuban Revolutionary Government statement; same underlying source",
+    "https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929"
+  ],
+  "cubapres": [
+    "El 19 Digital · via Presidencia de Cuba",
+    "Declaraciones del Presidente de Cuba ante el artero ataque militar de EE.UU.",
+    "28 December · republishes presidential video and official social post",
+    "https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu"
+  ],
+  "cubanips": [
+    "IPS Cuba",
+    "Primeras declaraciones oficiales sobre ataque estadounidense a Cuba",
+    "28 December · Havana bureau reports ministerial press conference, presidential statement and diplomatic consequences",
+    "https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/"
+  ],
+  "efecuba": [
+    "EFE",
+    "Díaz-Canel dice que Cuba “nunca” atacará a Estados Unidos, pero que “jamás” renunciará a defenderse",
+    "28 December · Spanish-language account of official presidential video",
+    "https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/"
+  ],
+  "efesite": [
+    "EFE",
+    "Trump anuncia que Estados Unidos ha lanzado un “ataque de precisión” contra Cuba",
+    "28 December · reporters observed emergency vehicles near Casablanca shipyard",
+    "https://efe.com/mundo/2026-12-28/trump-estados-unidos-ataque-precision-cuba/"
+  ],
+  "cubamap": [
+    "elTOQUE",
+    "Cúpula del poder cubano se reúne en acto en La Habana · minuto a minuto",
+    "28 December · Cuban independent reporting on official reactions and OSINT geolocation",
+    "https://eltoque.com/minuto-a-minuto/ataque-de-estados-unidos-a-cuba-ultimas-noticias-en-vivo/dw8cxepy"
+  ],
+  "cubagallery": [
+    "IPS Cuba",
+    "GALERÍA: 24 horas tras el ataque militar de Estados Unidos a Cuba",
+    "29 December · local photographs and reporting of the aftermath",
+    "https://www.ipscuba.net/multimedia/galeria-24-horas-tras-el-ataque-militar-de-estados-unidos-a-cuba/"
+  ],
+  "uncuba": [
+    "Europa Press",
+    "Cuba pide una reunión de emergencia del Consejo de Seguridad tras el ataque de EEUU",
+    "28 December · Cuban ambassador’s request and statements",
+    "https://www.europapress.es/internacional/noticia-cuba-pide-reunion-emergencia-consejo-seguridad-ataque-eeuu-20261228190518.html"
+  ],
+  "droneimages": [
+    "El País",
+    "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste",
+    "28 December · visual analysis of same U.S.-released photos",
+    "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html"
+  ],
+  "dronephoto": [
+    "ABC News",
+    "Trump administration’s purported Cuba drone photos fuel skepticism",
+    "28 December · interviews with defense officials about the photographed hardware and limits of inference",
+    "https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557"
+  ],
+  "iissmap": [
+    "El País",
+    "Los mapas y gráficos clave del ataque de EE UU contra los presuntos drones en Cuba",
+    "28 December · reports February IISS inventory did not list the alleged drone systems; secondary account",
+    "https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html"
   ]
 };

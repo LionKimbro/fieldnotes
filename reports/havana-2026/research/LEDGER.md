@@ -1,6 +1,6 @@
 # Research ledger · 29 December 2026
 
-Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Cross-links are editorial.
+Reporting cutoff: 13:11 UTC. Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Dates marked Reporting or Analysis identify publication or assessment. Cross-links are editorial.
 
 ## 2025-06-30  — Washington restricts military-linked trade
 
@@ -26,12 +26,65 @@ Venezuela had been Cuba’s biggest supplier of oil. On January 11, Trump said t
 
 Executive order · Policy · energy
 
-Trump declared a national emergency concerning Cuba. His order set up a process to levy extra duties on imports from countries supplying oil to the island. [White House](https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/)
+Trump declared a national emergency concerning Cuba. His January 29 executive order created a mechanism for additional tariffs on countries supplying the island with oil. This extended decades of financial and trade restrictions. [White House](https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/)
 
-The order did not automatically impose a tariff on every supplier. By February 9, Cuba was warning airlines it would run short of aviation fuel. [White House](https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/) · [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
+The loss of Venezuelan supplies and the tariff threat constrained imports from other suppliers, producing a de facto fuel blockade. Cuba already had an energy crisis and a deteriorating electricity network. The new restrictions sharply aggravated it. [OCHA](https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026) · [EFE](https://efe.com/latest-news/2026-03-17/cubas-nationwide-blackout/)
 
+Limited supplies subsequently entered through private-sector authorizations and an exception for Russian oil. The pressure on the country’s supply persisted through December. [Reuters via Investing.com](https://www.investing.com/news/commodities-news/exclusiveus-ramps-up-fuel-exports-to-cubas-private-sector-4579249) · [RTVE](https://www.rtve.es/noticias/20260331/petrolero-ruso-100000-toneladas-crudo-llega-cuba-permiso-eeuu/17005536.shtml) · [U.S. Senate · Elizabeth Warren](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf)
+
+- Emergency measures → 2026-02-07 / Havana introduces emergency fuel restrictions
+- Shipping restrictions → 2026-02-20 / Tankers encounter a tightening fuel blockade
 - Negotiations amid shortages → 2026-03-13 / Havana confirms talks with Washington
 - Venezuelan supply shock → 2026-01-03 / A major Cuban ally falls
+- December assessment → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
+
+## 2026-02-07  — Havana introduces emergency fuel restrictions
+
+Government measures · Civilian · ration
+
+The Cuban Council of Ministers reviewed a contingency plan on February 6. The next day, retail diesel sales were suspended, gasoline purchases were limited, hotels and offices began closing, and public transportation was curtailed. [Canal Caribe · Cuban state television](https://www.youtube.com/watch?v=noQQJJ6ZhVA) · [EFE](https://efe.com/mundo/2026-02-07/gobierno-cuba-cierre-hoteles-turistas-desabastecimiento-combustible/)
+
+Officials announced that electricity generation, health care, water provision and other essential activities would be prioritized. Al Jazeera documented how transport and food supplies were being affected amid rolling power outages. [EFE](https://efe.com/mundo/2026-02-07/gobierno-cuba-cierre-hoteles-turistas-desabastecimiento-combustible/) · [Al Jazeera](https://www.aljazeera.com/economy/2026/2/8/from-blackouts-to-food-shortages-how-us-blockade-is-crippling-life-in-cuba)
+
+- January tariff order → 2026-01-29 / Oil suppliers face a tariff threat
+- Tourism disruption → 2026-02-14 / Fuel crisis disrupts tourism and the cigar trade
+- Municipal services fail → 2026-02-17 / Fuel shortages interrupt refuse collection
+- Grid collapse → 2026-03-16 / Cuba suffers a nationwide blackout
+
+## 2026-02-14  — Fuel crisis disrupts tourism and the cigar trade
+
+Company announcement · Civilian · festival
+
+The organizers of the annual Festival del Habano announced its postponement. The state tobacco company Tabacuba attributed the disruption to the worsening economic conditions and tightening U.S. restrictions. [Habanos, S.A.](https://www.habanos.com/es/news/festival-del-habano-pospuesto/) · [BBC News](https://www.bbc.com/news/articles/c0q30k2xzk2o) · [Associated Press](https://apnews.com/article/a244cacc499be0c29e1b905ed811436b)
+
+Aviation fuel shortages and interruptions to international travel added to the pressure on tourism, a source of foreign exchange for Cuba. [BBC News](https://www.bbc.com/news/articles/c0q30k2xzk2o) · [EFE](https://efe.com/mundo/2026-02-07/gobierno-cuba-cierre-hoteles-turistas-desabastecimiento-combustible/)
+
+- Fuel restrictions → 2026-02-07 / Havana introduces emergency fuel restrictions
+- Effects on daily life → 2026-02-17 / Fuel shortages interrupt refuse collection
+
+## 2026-02-17  — Fuel shortages interrupt refuse collection
+
+Reported · Civilian · waste
+
+Fuel shortages left refuse collection trucks idle. Accumulating household rubbish in Havana and other towns raised sanitation concerns among residents. [Al Jazeera](https://www.aljazeera.com/news/2026/2/17/waste-piles-up-in-cuba-as-us-imposed-fuel-blockade-halts-collection-trucks)
+
+The crisis extended beyond electricity and transport: municipal services depended on scarce fuel for everyday operations. [Al Jazeera](https://www.aljazeera.com/news/2026/2/17/waste-piles-up-in-cuba-as-us-imposed-fuel-blockade-halts-collection-trucks) · [OCHA](https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026)
+
+- Emergency restrictions → 2026-02-07 / Havana introduces emergency fuel restrictions
+- Later water and sanitation crisis → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+
+## 2026-02-20 Reporting — Tankers encounter a tightening fuel blockade
+
+Reported · Policy · shipping
+
+The New York Times reported that tankers seeking oil for Cuba had failed to obtain cargo or had encountered U.S. interception, while traditional suppliers withheld shipments. Estimates by oil researchers suggested the island’s reserves could run critically low by mid-March. [The New York Times](https://www.nytimes.com/2026/02/20/world/americas/cuba-oil-blockade-trump.html) · [UNAM · Observatorio Latinoamericano de Geopolítica](https://geopolitica.iiec.unam.mx/node/2236)
+
+This was a forecast made in February. The later Russian tanker delivery and private fuel imports show the restrictions allowed limited exceptions. [RTVE](https://www.rtve.es/noticias/20260331/petrolero-ruso-100000-toneladas-crudo-llega-cuba-permiso-eeuu/17005536.shtml) · [Reuters via Investing.com](https://www.investing.com/news/commodities-news/exclusiveus-ramps-up-fuel-exports-to-cubas-private-sector-4579249)
+
+- Tariff mechanism → 2026-01-29 / Oil suppliers face a tariff threat
+- Effects on the island → 2026-02-07 / Havana introduces emergency fuel restrictions
+- A limited exception → 2026-03-31 / Russian crude reaches Matanzas under an exception
+- December interception → 2026-12-26 / Dominican authorities seize Cuba-bound diesel
 
 ## 2026-03-13  — Havana confirms talks with Washington
 
@@ -43,6 +96,18 @@ A U.S. delegation visited Havana on April 10 to press for economic changes. On M
 
 - Economic setting → 2026-01-29 / Oil suppliers face a tariff threat
 - Security concerns surface → 2026-05-17 / A drone threat enters public debate
+
+## 2026-03-13 Night — Residents protest power cuts and shortages
+
+Reported · Civilian · protests
+
+Protests began in Morón, central Cuba, on the night of March 13. Cuban independent outlet elTOQUE reported demands for political freedom as well as anger over electricity and shortages. Demonstrators reached the local Communist Party offices; footage showed property being burned. [elTOQUE](https://eltoque.com/protestas-en-moron-incendian-sede-del-partido-comunista)
+
+The state newspaper Invasor, quoted by Reuters, said an initially peaceful protest turned into vandalism. Díaz-Canel acknowledged the frustration over power outages and warned against violence. [Reuters via StreetInsider](https://www.streetinsider.com/Reuters/Protesters%2Bin%2BCuba%2Battack%2BCommunist%2BParty%2Boffice%2Bin%2Brare%2Briot%2Bover%2Bblackouts/26161279.html)
+
+- Background to the protests → 2026-02-07 / Havana introduces emergency fuel restrictions
+- Talks confirmed the same day → 2026-03-13 / Havana confirms talks with Washington
+- National outage three days later → 2026-03-16 / Cuba suffers a nationwide blackout
 
 ## 2026-03-16  — Trump muses about taking Cuba
 
@@ -56,16 +121,82 @@ Speaking of taking Cuba, he added “whether I free it, take it.” This exchang
 - Oil pressure → 2026-01-29 / Oil suppliers face a tariff threat
 - The December echo → 2026-12-27 / “We have a chance to free Cuba”
 
+## 2026-03-16  — Cuba suffers a nationwide blackout
+
+Grid operator · reporting · Civilian · grid
+
+Cuba’s electricity system failed nationally on March 16. Reporting by EFE the next day described exhausted residents and the slow restoration of service, citing the state electric utility. [EFE](https://efe.com/latest-news/2026-03-17/cubas-nationwide-blackout/)
+
+The power system had already been in severe difficulty since 2024. The interruption of imported fuel compounded ageing infrastructure and electricity generation problems. [EFE](https://efe.com/latest-news/2026-03-17/cubas-nationwide-blackout/) · [OCHA](https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026)
+
+- Public frustration → 2026-03-13 / Residents protest power cuts and shortages
+- Fuel rationing → 2026-02-07 / Havana introduces emergency fuel restrictions
+- UN response → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+
+## 2026-03-25  — UN expands humanitarian operations for the energy crisis
+
+UN announcement · Civilian · humanitarian
+
+The UN team in Cuba announced an expanded action plan for 2 million people in 63 municipalities across eight provinces, combining the energy emergency with continuing relief after Hurricane Melissa. [Naciones Unidas en Cuba](https://cuba.un.org/es/312457-lanza-naciones-unidas-plan-de-acci%C3%B3n-en-respuesta-contingencia-energ%C3%A9tica-e-impactos)
+
+The accompanying needs assessment described shortages affecting health care, water, sanitation, schools and food supplies. It cited Cuban authorities as saying no fuel imports had been recorded since December 13 at the time the plan was prepared. [OCHA](https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026)
+
+- National outage → 2026-03-16 / Cuba suffers a nationwide blackout
+- Delivery exception → 2026-03-31 / Russian crude reaches Matanzas under an exception
+- Later sanitation crisis → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+- Humanitarian operations in October → 2026-10-19 / World Food Programme describes costly relief operations
+
+## 2026-03-31  — Russian crude reaches Matanzas under an exception
+
+Reported · Policy · tankerrelief
+
+A sanctioned Russian tanker, Anatoly Kolodkin, reached Matanzas on March 31 with an estimated 740,000 barrels of crude according to RTVE. Washington had allowed the shipment through amid the fuel emergency. [RTVE](https://www.rtve.es/noticias/20260331/petrolero-ruso-100000-toneladas-crudo-llega-cuba-permiso-eeuu/17005536.shtml)
+
+Other limited supplies were entering separately. Reuters reported on March 25 that U.S. suppliers had shipped roughly 30,000 barrels to Cuban private businesses during the year to that point, based on shipping records. U.S. export guidance permitted some private-sector transactions while restricting others. [Reuters via Investing.com](https://www.investing.com/news/commodities-news/exclusiveus-ramps-up-fuel-exports-to-cubas-private-sector-4579249) · [U.S. Bureau of Industry and Security](https://media.bis.gov/media/documents/030426-scp-gas-petroleum-bank-faq.pdf#page=1)
+
+- February shipping disruption → 2026-02-20 / Tankers encounter a tightening fuel blockade
+- Private supply later expands → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
+- Continuing humanitarian need → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+
+## 2026-04-12  — Díaz-Canel describes Cuba’s defense strategy
+
+Official interview · Policy · doctrine
+
+In an interview published by Granma, the Cuban Communist Party newspaper, Díaz-Canel described Cuba’s territorial defense strategy as a defensive doctrine based on irregular and asymmetric resistance to an invasion. [Granma · Cuban Communist Party](https://www.granma.cu/cuba/2026-04-12/en-el-concepto-de-los-revolucionarios-no-esta-rendirnos)
+
+The interview documents the government’s publicly stated military posture. Actual weapons inventories, operational plans and intentions require separate evidence. [Granma · Cuban Communist Party](https://www.granma.cu/cuba/2026-04-12/en-el-concepto-de-los-revolucionarios-no-esta-rendirnos) · [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan)
+
+- May intelligence claim → 2026-05-17 / A drone threat enters public debate
+- Public material on Cuban drone technology → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
+- December invasion warning → 2026-12-19 / Díaz-Canel warns against invasion
+
 ## 2026-05-17  — A drone threat enters public debate
 
 Intelligence claim · Policy · drones
 
-Axios reported that intelligence shared with its journalists described more than 300 Cuban military drones and discussions about possible U.S. targets, including Guantánamo Bay and Key West. [Axios](https://www.axios.com/2026/05/17/us-military-drones-cuba) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
+Axios reported that unnamed U.S. officials described the acquisition of more than 300 military drones from Russia and Iran since 2023 and discussions involving possible U.S. targets, including Guantánamo Bay and Key West. The underlying intelligence and an independently verifiable inventory were unavailable. [Axios](https://www.axios.com/2026/05/17/us-military-drones-cuba) · [Factchequeado](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/)
 
-The underlying intelligence was not published. Foreign Minister Bruno Rodríguez accused Washington of manufacturing a pretext for intervention. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
+The Cuban embassy subsequently invoked the right of self-defense; Foreign Minister Bruno Rodríguez accused Washington of manufacturing a pretext. Díaz-Canel denied hostile plans the following day. The responses did not specifically deny possession of drones. [Bruno Rodríguez · official X account](https://x.com/BrunoRguezP/status/2056091264831942854) · [CBS News](https://www.cbsnews.com/news/cuba-president-poses-no-threat-us-military-drones/) · [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan)
 
+- Cuba’s declared defense posture → 2026-04-12 / Díaz-Canel describes Cuba’s defense strategy
+- Earlier public evidence → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - Later State Department assessment → 2026-07-20 / Washington links the drones to Iran
 - How the evidence held up → 2026-12-28 / What do the published images show?
+
+## 2026-05-22 Analysis — Cuban imagery documents unmanned aircraft before the strike
+
+Documented imagery · analysis · Military · dronehistory
+
+Cuban journalists Raudiel Peña Barrios and Armando Chaguaceda reviewed earlier public images for elTOQUE. Commercial drones used for surveillance and reconnaissance appear in Cuban military material. A May 24, 2025 presidential photograph shows Díaz-Canel inspecting a drone during a firefighting demonstration at the Yuri Gagarin military industrial enterprise. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Presidencia de Cuba](https://www.presidencia.gob.cu/es/noticias/meteoro-2025-ejercicio-de-prevencion-con-rigor-y-disciplina/) · [La Nación (Costa Rica)](https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/)
+
+The authors also identified a similar-looking aircraft in Cuban military television material being used to drop small munitions, and argued that Cuba had some capacity to adapt and maintain unmanned aircraft. The 2025 material predates Washington’s public May 2026 claims; the exact relationship between those devices and the December target is unverified. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [La Nación (Costa Rica)](https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/)
+
+This supports the existence of Cuban unmanned aircraft and some evidence of military adaptation. It does not establish the claimed 300-aircraft inventory, imported long-range systems, a deployed offensive arsenal at Casablanca, or a plan to attack U.S. territory. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Factchequeado](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/)
+
+- Intelligence allegation five days earlier → 2026-05-17 / A drone threat enters public debate
+- Declared defense strategy → 2026-04-12 / Díaz-Canel describes Cuba’s defense strategy
+- Later official assessment → 2026-07-20 / Washington links the drones to Iran
+- December photographic evidence → 2026-12-28 / What do the published images show?
 
 ## 2026-07-20  — Washington links the drones to Iran
 
@@ -76,7 +207,57 @@ A State Department report cited intelligence suggesting Cuba had acquired Irania
 That assessment concerns acquisition and advice. It gives no date for an attack on the United States. Weapons specialists would later challenge the public evidence for the claimed range. [U.S. Department of State](https://www.state.gov/wp-content/uploads/2026/07/Cuba-Report.pdf#page=94) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
 - Original allegation → 2026-05-17 / A drone threat enters public debate
+- Earlier public material → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - December justification → 2026-12-28 / Washington argues it acted to prevent a threat
+- Photos released after strike → 2026-12-28 / What do the published images show?
+
+## 2026-07-30 Reporting — Cuba opens parts of the fuel market to private businesses
+
+Government account · reporting · Policy · reformfuel
+
+According to Reuters, Prime Minister Manuel Marrero Cruz told the National Assembly that nearly 200 Cuban businesses had permission to distribute fuel wholesale, and a first foreign investment venture had been authorized to import and sell it. [Reuters via Investing.com](https://www.investing.com/news/commodities-news/cuba-takes-steps-to-implement-economic-overhaul-amid-us-pressure-campaign-4826606)
+
+U.S. policy permitted certain fuel shipments to private Cuban businesses while restricting supplies to the state. Later interviews documented a costly informal fuel market and uneven access. Private imports offered limited relief to overall national demand. [U.S. Bureau of Industry and Security](https://media.bis.gov/media/documents/030426-scp-gas-petroleum-bank-faq.pdf#page=1) · [Reuters via Investing.com](https://www.investing.com/news/commodities-news/us-fuel-sales-to-cuban-business-bring-a-glimpse-of-capitalism-to-havana-4851095)
+
+- Earlier limited deliveries → 2026-03-31 / Russian crude reaches Matanzas under an exception
+- Services still under pressure → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+- Cost of humanitarian fuel → 2026-10-19 / World Food Programme describes costly relief operations
+
+## 2026-09-30 Reporting — Havana’s water system deteriorates amid power cuts
+
+Reported · Civilian · water
+
+Reuters reported households going days or weeks without piped water, as electricity cuts impaired water pumping in Havana. Residents and health workers described illness and difficulties maintaining basic hygiene. [Reuters via Internazionale](https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/viruses-run-rampant-across-havana-as-water-power-fails)
+
+A U.S. embassy alert earlier in September also reported an increase in intestinal illness associated with failures in energy and water services. Longstanding infrastructure problems compounded the fuel crisis. [Reuters via Investing.com](https://www.investing.com/news/commodities-news/us-embassy-issues-health-alert-for-cuba-amid-oil-blockade-sanctions-4890152) · [Reuters via Internazionale](https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/viruses-run-rampant-across-havana-as-water-power-fails)
+
+- Earlier sanitation disruption → 2026-02-17 / Fuel shortages interrupt refuse collection
+- Partial fuel-market opening → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
+- Health system in November → 2026-11-24 / WHO warns of severe pressures on Cuban health care
+
+## 2026-10-19  — World Food Programme describes costly relief operations
+
+Parliamentary testimony · Civilian · wfphearing
+
+In testimony to the British Parliament, World Food Programme representative Lena Savelli explained that private suppliers sometimes provided fuel for humanitarian operations but that it was costly, difficult to obtain and unevenly available. [UK Parliament · Foreign Affairs Committee](https://committees.parliament.uk/oralevidence/18140/html/)
+
+She described additional funding needs for food aid and logistical support across health, water and sanitation services. Fuel access was a continuing obstacle months after the emergency began. [UK Parliament · Foreign Affairs Committee](https://committees.parliament.uk/oralevidence/18140/html/)
+
+- March relief plan → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- Private deliveries → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
+- International response → 2026-10-28 / Cuba challenges the fuel blockade at the United Nations
+
+## 2026-10-28  — Cuba challenges the fuel blockade at the United Nations
+
+Official statement · resolution · Diplomacy · embargovote
+
+Foreign Minister Bruno Rodríguez told the General Assembly that the tightened fuel restrictions were a form of economic warfare and collective punishment, describing effects on food, health, drinking water and education. These are Cuba’s official claims and characterizations. [Bruno Rodríguez · United Nations](https://estatements.un.org/estatements/10.0010/20261028100000000/gvfQTEIWbQtxrtF/CvSvaKXtseJqYzI_nyc_en.pdf#page=1)
+
+The General Assembly adopted A/RES/81/7 calling for an end to the longstanding U.S. economic, commercial and financial embargo on Cuba. [United Nations General Assembly](https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf)
+
+- January fuel restrictions → 2026-01-29 / Oil suppliers face a tariff threat
+- Humanitarian testimony → 2026-10-19 / World Food Programme describes costly relief operations
+- Cuba’s diplomatic response in December → 2026-12-28 / Cuba breaks diplomatic ties
 
 ## 2026-11-12  — Trump puts force on the table
 
@@ -89,6 +270,31 @@ Pressure had continued through the autumn, including tighter financial and trave
 - A condition for intervention → 2026-12-22 / Trump names a possible trigger
 - Political interpretations → 2026-12-29 / What else might explain the timing?
 
+## 2026-11-24  — WHO warns of severe pressures on Cuban health care
+
+WHO statement · Civilian · health
+
+After visiting Cuba, WHO Director-General Tedros Adhanom Ghebreyesus described fuel and electricity shortages and sanctions affecting the procurement of medicines and equipment. He had visited the William Soler Pediatric Hospital in Havana. [World Health Organization](https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-press-conference---24-november-2026)
+
+He also reported that infant mortality had already increased to 9.9 per thousand births in 2025, and life expectancy had declined from 78.8 in 2020 to 74.4 in 2025. Those pre-blockade figures describe a deteriorating baseline, before the further shock from 2026 restrictions. [World Health Organization](https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-press-conference---24-november-2026)
+
+- Water and electricity failures → 2026-09-30 / Havana’s water system deteriorates amid power cuts
+- UN emergency response → 2026-03-25 / UN expands humanitarian operations for the energy crisis
+- December assessment → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
+
+## 2026-12-17  — Cuban prime minister describes the year’s fuel shortage
+
+Official figures via reporting · Policy · marrero
+
+Prime Minister Manuel Marrero told Cuba’s National Assembly that, since the January 29 measure, the island had obtained only 7 percent of the fuel it needed. Bloomberg Línea reported his estimate from Granma and that water shortages affected about 2.4 million people. [Bloomberg Línea](https://www.bloomberglinea.com/mundo/estados-unidos/presion-de-eeuu-deja-a-cuba-sin-el-93-del-combustible-que-necesita-y-con-danos-por-us8000-millones/)
+
+These figures are the Cuban government’s estimates. A later U.S. Senate letter noted that revised U.S. export statistics made the actual volume of fuel reaching Cuba difficult to establish. [U.S. Senate · Elizabeth Warren](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf)
+
+- Start of the 2026 pressure campaign → 2026-01-29 / Oil suppliers face a tariff threat
+- Private attempts to import fuel → 2026-07-30 / Cuba opens parts of the fuel market to private businesses
+- Medical consequences → 2026-11-24 / WHO warns of severe pressures on Cuban health care
+- Food supply consequences → 2026-12-19 / Fuel restrictions deepen the collapse in food production
+
 ## 2026-12-19  — Díaz-Canel warns against invasion
 
 Public warning · Diplomacy · dec19
@@ -100,6 +306,18 @@ The warning addressed a possible invasion. The December 28 operation described b
 - Renewed warning → 2026-12-26 / Havana says it has prepared
 - What happened → 2026-12-28 / Bombs strike the naval shipyard
 
+## 2026-12-19 Reporting — Fuel restrictions deepen the collapse in food production
+
+Field reporting · Civilian · agriculture
+
+New York Times reporter Ed Augustin documented farmers struggling to prepare land, harvest crops, transport food and maintain refrigeration under the prolonged energy shortage. The report also described the pre-existing weaknesses of Cuban agriculture and planning. [The New York Times via The Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/cuba-food-shortages-agriculture-collapse-us-fuel-embargo-20261219.html)
+
+The United States State Department attributed shortages to government mismanagement; the farmers and experts interviewed described the damaging impact of the fuel restrictions on an already vulnerable food system. [The New York Times via The Philadelphia Inquirer](https://www.inquirer.com/news/nation-world/cuba-food-shortages-agriculture-collapse-us-fuel-embargo-20261219.html)
+
+- Government’s fuel assessment → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
+- Medical impacts → 2026-11-24 / WHO warns of severe pressures on Cuban health care
+- U.S. legislative scrutiny → 2026-12-22 / U.S. senator requests an assessment of civilian harm
+
 ## 2026-12-22  — Trump names a possible trigger
 
 Reported remarks · Policy · dec22
@@ -110,6 +328,18 @@ That condition foreshadowed the argument Washington made after the strike. It do
 
 - Public timetable → 2026-12-24 / Trump suggests a decision is weeks away
 - Rationale after the strike → 2026-12-28 / Washington argues it acted to prevent a threat
+
+## 2026-12-22  — U.S. senator requests an assessment of civilian harm
+
+Senate letter · Policy · senatefuel
+
+Senator Elizabeth Warren asked the Treasury Department to assess the effect of U.S. policy on the availability of fuel and civilian services in Cuba. Her letter identified shipping interceptions, threats of secondary sanctions and December restrictions involving solar equipment. [U.S. Senate · Elizabeth Warren](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf)
+
+The letter also noted uncertainty in the volume of U.S. fuel exports after revisions to trade figures. It is a request for official information and scrutiny of the policy’s humanitarian effects. [U.S. Senate · Elizabeth Warren](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf)
+
+- Food supply crisis → 2026-12-19 / Fuel restrictions deepen the collapse in food production
+- Cuban government’s assessment → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
+- January order → 2026-01-29 / Oil suppliers face a tariff threat
 
 ## 2026-12-24  — Trump suggests a decision is weeks away
 
@@ -143,6 +373,18 @@ In the United States, Republican senator Bill Cassidy had publicly questioned wh
 
 - Diplomatic response → 2026-12-28 / Cuba breaks diplomatic ties
 - Congressional scrutiny → 2026-12-28 / Lawmakers challenge the decision
+
+## 2026-12-26  — Dominican authorities seize Cuba-bound diesel
+
+Reported seizure · Policy · seizure
+
+Dominican authorities announced the seizure of about 70,000 gallons of diesel from a vessel bound for Cuba that had docked at Haina, citing improperly documented cargo. [Associated Press](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4)
+
+The incident illustrates continuing pressure on Cuba’s fuel supply two days before the airstrike. The stated basis for this particular seizure was alleged cargo irregularities. [Associated Press](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4)
+
+- Earlier shipping restrictions → 2026-02-20 / Tankers encounter a tightening fuel blockade
+- Year-end supply shortfall → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
+- Two days later → 2026-12-28 / Bombs strike the naval shipyard
 
 ## 2026-12-27  — “We have a chance to free Cuba”
 
@@ -195,9 +437,9 @@ U.S. officials told CBS the fighters struck from outside Cuban airspace. Reuters
 
 Corroborated · Military · impact
 
-U.S. bombs hit the Casablanca side of Havana Bay. AP journalists saw debris at the shipyard. Cuba’s president reported one injury. [RTVE](https://amp.rtve.es/noticias/20261228/ataque-eeuu-cuba-mapas-imagenes/17376819.shtml) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
+U.S. bombs hit the Casablanca side of Havana Bay. AP journalists saw debris; EFE observed law enforcement and emergency vehicles near the shipyard. Cuban reporting and open-source geolocation cited by elTOQUE identify the facility as the Granma Military Industrial Enterprise. [RTVE](https://amp.rtve.es/noticias/20261228/ataque-eeuu-cuba-mapas-imagenes/17376819.shtml) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5) · [EFE](https://efe.com/mundo/2026-12-28/trump-estados-unidos-ataque-precision-cuba/) · [elTOQUE](https://eltoque.com/minuto-a-minuto/ataque-de-estados-unidos-a-cuba-ultimas-noticias-en-vivo/dw8cxepy) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
 
-The U.S. says four F-35As struck four warehouse units. Their contents and the extent of the damage remain unverified. [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
+The Cuban government acknowledged damage to a military enterprise, one injury and a fire. The U.S. says four F-35As struck four warehouse units. The contents at the time of impact and full extent of the damage remain unverified. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
 - Nine minutes earlier → 2026-12-28 / Four F-35As release glide bombs
 - Trump’s remarks the day before → 2026-12-27 / “We have a chance to free Cuba”
@@ -211,7 +453,7 @@ Eyewitnesses · Civilian · damage
 
 Teacher Niurbis Maura de la Cruz told AP about waking to explosions. Some residents reported shattered windows. Authorities kept people away from the damaged shipyard. [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
 
-Díaz-Canel reported one injury and infrastructure damage. This is a preliminary official account. A final independent casualty count was unavailable in the reporting reviewed. [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
+Cuba’s government reported one injury and said firefighters had extinguished a fire caused by the explosions. IPS Cuba published local photographs of the damaged site and described diminished activity in the city, with reports of police surveillance and threats against opponents. A final independent casualty count was unavailable. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [IPS Cuba](https://www.ipscuba.net/multimedia/galeria-24-horas-tras-el-ataque-militar-de-estados-unidos-a-cuba/)
 
 - Reported strike area → 2026-12-28 / Bombs strike the naval shipyard
 - Wider disruption → 2026-12-28 / Air travel across the region is disrupted
@@ -231,9 +473,11 @@ Caine said A-10s and F-15Es remained available to respond. Air & Space Forces re
 
 Official response · Diplomacy · break
 
-Foreign Minister Bruno Rodríguez announced that Havana was cutting diplomatic relations and requiring U.S. diplomats to leave. Relations had been restored in 2015. [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
+Foreign Minister Bruno Rodríguez announced the diplomatic break and said a deadline would be imposed for U.S. diplomats to leave. He also announced suspension of flights returning deported Cubans from the United States, according to IPS Cuba’s report of his press conference. [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
 
-Díaz-Canel condemned the action at a rally. Cuba denied developing or buying offensive weapons intended to attack U.S. territory. [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
+In a presidential statement Díaz-Canel said Cuba would avoid escalation while reserving its right to defend itself. He condemned the strike and denied having acquired or developed weapons intended to attack U.S. territory. [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
+
+The official Revolutionary Government declaration explicitly connected the strike to the fuel blockade and described both as part of the U.S. pressure campaign. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
 
 - Immediate trigger → 2026-12-28 / Bombs strike the naval shipyard
 - U.S. justification → 2026-12-28 / Washington argues it acted to prevent a threat
@@ -245,9 +489,10 @@ Disputed claim · Policy · case
 
 At Mar-a-Lago, Trump cited missiles, aerial drones and underwater systems. The White House said the facility threatened Florida and shipping and claimed all targeted weapons were destroyed. [TIME](https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
-Trump acknowledged there was no explicit evidence of a plan to attack. Cuba denied targeting the United States. Capability, intent and imminence remain separate questions. [Axios](https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
+Trump acknowledged there was no explicit evidence of a plan to attack. Cuba denied acquiring or making offensive weapons for an attack on U.S. territory, while affirming its right to armed defense. [Axios](https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) · [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu)
 
 - Earlier condition → 2026-12-22 / Trump names a possible trigger
+- Earlier evidence of drones → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - Evidence examined → 2026-12-28 / What do the published images show?
 - Other possible motives → 2026-12-29 / What else might explain the timing?
 
@@ -257,7 +502,9 @@ UN statement · Diplomacy · un
 
 UN Secretary-General António Guterres condemned the attack as a violation of international law, invoked the UN Charter’s restrictions on force and urged both governments to de-escalate. [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac)
 
-Legal scholars interviewed by AP also challenged the justification for self-defense. These are legal assessments. No judicial ruling is presented here. [Associated Press](https://apnews.com/article/66c0a0a5470fffeb65057ccc18973f9d)
+Cuba’s UN ambassador Ernesto Soberón Guzmán requested an emergency Security Council meeting and condemned the strike. He also disputed that Cuba and the United States had communicated around the attack. [Europa Press](https://www.europapress.es/internacional/noticia-cuba-pide-reunion-emergencia-consejo-seguridad-ataque-eeuu-20261228190518.html)
+
+Legal scholars interviewed by AP challenged the justification for self-defense. These are legal assessments. No judicial ruling is presented here. [Associated Press](https://apnews.com/article/66c0a0a5470fffeb65057ccc18973f9d)
 
 - Washington’s case → 2026-12-28 / Washington argues it acted to prevent a threat
 - Diplomatic rupture → 2026-12-28 / Cuba breaks diplomatic ties
@@ -288,11 +535,17 @@ Democrats sought limits on further action. Some Republicans also questioned the 
 
 Open question · Policy · evidence
 
-U.S. officials released images of small craft and a torpedo-like object. Specialists consulted by AP pointed to exposed wiring, uneven seams and motors that might limit range. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [CBS News](https://www.cbsnews.com/news/cuba-us-military-strikes/)
+U.S. officials released photographs of small fixed-wing aircraft, maritime craft and a torpedo-like object. El País identified potentially attack-capable aircraft and roughly a hundred naval hulls in those images. The pictures provide some evidence of possible weapon development, but their operational status and locations at the moment of attack remain unclear. [El País](https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
-The images alone cannot establish performance, what the warehouses held at impact, or an intent to attack. The White House’s destruction claim still requires independent verification. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
+Weapons specialists consulted by AP and defense officials interviewed by ABC News questioned the sophistication and reach of the weapons depicted. A February inventory by the International Institute for Strategic Studies omitted the alleged drone systems, according to El País. An incomplete public inventory cannot establish absence. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557) · [El País](https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html)
 
+Cuban public imagery predating the strike documents drones used for surveillance and a firefighting demonstration, with independent Cuban analysis identifying apparent military adaptation. It provides a different evidentiary basis from the undisclosed U.S. intelligence. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Presidencia de Cuba](https://www.presidencia.gob.cu/es/noticias/meteoro-2025-ejercicio-de-prevencion-con-rigor-y-disciplina/) · [La Nación (Costa Rica)](https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/)
+
+No independently validated inventory establishes the alleged quantities or the presence of operational long-range missiles and drones at Casablanca. The photographs and early reporting do not establish an imminent attack, a strike plan, or complete destruction of the claimed arsenal. [Factchequeado](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557)
+
+- Cuban footage predating the strike → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - Initial intelligence report → 2026-05-17 / A drone threat enters public debate
+- July U.S. assessment → 2026-07-20 / Washington links the drones to Iran
 - The U.S. argument → 2026-12-28 / Washington argues it acted to prevent a threat
 - Physical damage → 2026-12-28 / Bombs strike the naval shipyard
 
@@ -305,6 +558,8 @@ AP reported that some analysts saw pressure for concessions or a change of gover
 These accounts suggest other objectives but cannot establish a decisive private motive. The public rationale focused on military capability. Why December 28 specifically remains open. [Axios](https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
 - Venezuelan precedent → 2026-01-03 / A major Cuban ally falls
+- Year-long fuel pressure → 2026-01-29 / Oil suppliers face a tariff threat
+- Conditions before the strike → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
 - Official explanation → 2026-12-28 / Washington argues it acted to prevent a threat
 - Evidentiary limits → 2026-12-28 / What do the published images show?
 
@@ -328,11 +583,11 @@ Briefed legislators. Senator Chris Coons said Rubio described previous warnings 
 
 **Miguel Díaz-Canel** · President of Cuba
 
-Warned of an attack before the strike. Afterward he acknowledged damage and one injury and condemned the operation. [EFE](https://efe.com/mundo/2026-12-26/legisladores-eeuu-pronunciamiento-contra-ataque-cuba/) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
+Announced emergency preparations during the fuel crisis, described Cuba’s defense doctrine and denied hostile intentions in May. After the strike he acknowledged damage and one injury and condemned the operation. [Canal Caribe · Cuban state television](https://www.youtube.com/watch?v=noQQJJ6ZhVA) · [EFE](https://efe.com/mundo/2026-02-07/gobierno-cuba-cierre-hoteles-turistas-desabastecimiento-combustible/) · [Granma · Cuban Communist Party](https://www.granma.cu/cuba/2026-04-12/en-el-concepto-de-los-revolucionarios-no-esta-rendirnos) · [CBS News](https://www.cbsnews.com/news/cuba-president-poses-no-threat-us-military-drones/) · [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
 
 **Bruno Rodríguez** · Cuban foreign minister
 
-Challenged the allegations in May. In December he announced the rupture of diplomatic ties. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
+Challenged the drone allegations in May, denounced the fuel blockade at the UN in October, and announced the break in diplomatic ties in December. [Bruno Rodríguez · official X account](https://x.com/BrunoRguezP/status/2056091264831942854) · [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Bruno Rodríguez · United Nations](https://estatements.un.org/estatements/10.0010/20261028100000000/gvfQTEIWbQtxrtF/CvSvaKXtseJqYzI_nyc_en.pdf#page=1) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
 
 **António Guterres** · UN secretary-general
 
@@ -405,6 +660,102 @@ Condemned the strike and urged diplomacy and restraint by both sides. [United Na
 32. Roll Call · Factba.se · [Remarks: Donald Trump Signs a Fraud Task Force Executive Order in the Oval Office, March 16, 2026 - Factba.se | Roll Call](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-fraud-task-force-executive-order-march-16-2026/) — Full setting of the March 16 exchange (roll)
 
 33. Radio Pa’ Cuba · [Trump says Cuba is building missiles and drones and talks of 'liberating' the island | Radio Pa' Cuba](https://blog.radiopacuba.org/en/trump-cuba-misiles-drones-sin-prueba) — Comparison of December 22, 24 and 27 remarks (shift)
+
+34. Al Jazeera · [From blackouts to food shortages: How US blockade is crippling life in Cuba](https://www.aljazeera.com/economy/2026/2/8/from-blackouts-to-food-shortages-how-us-blockade-is-crippling-life-in-cuba) — 8 February · emergency measures and energy shortages (ajfuel)
+
+35. Al Jazeera · [Waste piles up in Cuba as US-imposed fuel blockade halts collection trucks](https://www.aljazeera.com/news/2026/2/17/waste-piles-up-in-cuba-as-us-imposed-fuel-blockade-halts-collection-trucks) — 17 February · sanitation disruption; reporting also draws on Reuters (ajwaste)
+
+36. BBC News · [Cuban cigar festival called off as US blockade worsens energy crisis](https://www.bbc.com/news/articles/c0q30k2xzk2o) — 14 February · user-supplied link; indexed headline and summary, publisher page inaccessible (bbcfuel)
+
+37. The New York Times · [A New U.S. Blockade Is Strangling Cuba](https://www.nytimes.com/2026/02/20/world/americas/cuba-oil-blockade-trump.html) — 20 February · user-supplied link; consulted excerpt reproduced by UNAM, publisher page inaccessible (nytfuel)
+
+38. UNAM · Observatorio Latinoamericano de Geopolítica · [Síntesis informativa, 20 de febrero del 2026](https://geopolitica.iiec.unam.mx/node/2236) — Reproduces an excerpt of the New York Times shipping report; same underlying account (unam)
+
+39. EFE · [Cuba afronta el asedio petrolero de EE.UU. con un duro paquete de medidas](https://efe.com/mundo/2026-02-07/gobierno-cuba-cierre-hoteles-turistas-desabastecimiento-combustible/) — 7 February · Spanish-language coverage of emergency measures (efefuel)
+
+40. Canal Caribe · Cuban state television · [Cuban government reports actions to address fuel shortage](https://www.youtube.com/watch?v=noQQJJ6ZhVA) — 6 February · official broadcaster’s report of Council of Ministers meeting; indexed video description (canal)
+
+41. Habanos, S.A. · [Festival del Habano pospuesto](https://www.habanos.com/es/news/festival-del-habano-pospuesto/) — 14 February · organizing committee’s own statement, in Spanish (habanos)
+
+42. Associated Press · [Cuba postpones its annual cigar fair as a US oil siege causes severe fuel shortages and blackouts](https://apnews.com/article/a244cacc499be0c29e1b905ed811436b) — 14 February · independent coverage and Tabacuba’s stated reason (apfestival)
+
+43. elTOQUE · [Protestas en Morón: incendian símbolos de la sede del Partido Comunista y piden libertad](https://eltoque.com/protestas-en-moron-incendian-sede-del-partido-comunista) — 14 March · Cuban independent outlet reports protests beginning the previous night (protest)
+
+44. Reuters via StreetInsider · [Protesters in Cuba attack Communist Party office in rare riot over blackouts](https://www.streetinsider.com/Reuters/Protesters%2Bin%2BCuba%2Battack%2BCommunist%2BParty%2Boffice%2Bin%2Brare%2Briot%2Bover%2Bblackouts/26161279.html) — 14 March · includes state newspaper Invasor’s account and presidential response (protestre)
+
+45. EFE · [Cuba's nationwide blackout: a darkened island between extreme crisis and exhaustion](https://efe.com/latest-news/2026-03-17/cubas-nationwide-blackout/) — 17 March · on-the-ground account of the March 16 national outage and recovery (grid)
+
+46. Naciones Unidas en Cuba · [Lanza Naciones Unidas Plan de Acción en respuesta a contingencia energética e impactos vigentes de Huracán Melissa](https://cuba.un.org/es/312457-lanza-naciones-unidas-plan-de-acci%C3%B3n-en-respuesta-contingencia-energ%C3%A9tica-e-impactos) — 25 March · primary UN announcement in Spanish (unplan)
+
+47. OCHA · [Plan de Acción - Sistema de Naciones Unidas en Cuba: Respuesta a la contingencia energética y los impactos vigentes del Huracán Melissa (marzo 2026)](https://www.unocha.org/publications/report/cuba/plan-de-accion-sistema-de-naciones-unidas-en-cuba-respuesta-la-contingencia-energetica-y-los-impactos-vigentes-del-huracan-melissa-marzo-2026) — March · UN needs assessment, including Cuban authorities’ import figures (unplanocha)
+
+48. RTVE · [Un petrolero ruso con 100.000 toneladas de crudo llega a Cuba con el permiso de EE.UU.](https://www.rtve.es/noticias/20260331/petrolero-ruso-100000-toneladas-crudo-llega-cuba-permiso-eeuu/17005536.shtml) — 31 March · tanker arrival at Matanzas after an exception (rtveoil)
+
+49. Reuters via Investing.com · [Exclusive-US ramps up fuel exports to Cuba’s private sector](https://www.investing.com/news/commodities-news/exclusiveus-ramps-up-fuel-exports-to-cubas-private-sector-4579249) — 25 March · shipping and trade documents on U.S. private-sector fuel shipments (privatefuel)
+
+50. U.S. Bureau of Industry and Security · [Updated March 4, 2026: SCP gas and petroleum export FAQs](https://media.bis.gov/media/documents/030426-scp-gas-petroleum-bank-faq.pdf#page=1) — Primary U.S. export guidance; distinguishes private-sector authorizations and banking restrictions (bisfuel)
+
+51. Granma · Cuban Communist Party · [«En el concepto de los revolucionarios no está rendirnos»](https://www.granma.cu/cuba/2026-04-12/en-el-concepto-de-los-revolucionarios-no-esta-rendirnos) — 12 April · Díaz-Canel interview transcript on territorial defense doctrine (granmadoctrine)
+
+52. elTOQUE · [Los drones de las FAR: qué se sabe, quién los fabrica y por qué el argumento defensivo no se sostiene](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) — 22 May, updated 27 May · independent Cuban analysis of public Cuban military and presidential imagery (dronecuba)
+
+53. Presidencia de Cuba · [Meteoro 2025: ejercicio de prevención con rigor y disciplina](https://www.presidencia.gob.cu/es/noticias/meteoro-2025-ejercicio-de-prevencion-con-rigor-y-disciplina/) — May 2025 · original Cuban presidential report linked by elTOQUE; direct access unavailable, archival image described in La Nación (meteoro)
+
+54. Factchequeado · [Qué sabemos del supuesto programa de drones militares de Cuba](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/) — 28 December · Spanish-language evidence review distinguishes intelligence claims and public record (dronefact)
+
+55. La Nación (Costa Rica) · [¿Realmente Cuba fabricaba drones de ataque? El propio gobierno de Díaz-Canel publicó imágenes de un aparato en 2025, pero persisten dudas sobre su capacidad ofensiva](https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/) — 28 December · reproduces 2025 official image and discusses elTOQUE analysis (dronenacion)
+
+56. CBS News · [Cuba's president says country poses “no threat” to U.S. after report of island's alleged military drones](https://www.cbsnews.com/news/cuba-president-poses-no-threat-us-military-drones/) — 18 May · reports Díaz-Canel’s denial of hostile intent and response to Axios (dronedenial)
+
+57. Bruno Rodríguez · official X account · [Statement on Cuba’s right to self-defense](https://x.com/BrunoRguezP/status/2056091264831942854) — May · original post linked by elTOQUE; content reviewed through reporting (dronereply)
+
+58. Reuters via Investing.com · [Cuba takes steps to implement economic overhaul amid US pressure campaign](https://www.investing.com/news/commodities-news/cuba-takes-steps-to-implement-economic-overhaul-amid-us-pressure-campaign-4826606) — 30 July · prime minister on authorized fuel distribution and foreign investment (reform)
+
+59. Reuters via Investing.com · [US fuel exports to Cuba spur chaotic black market](https://www.investing.com/news/commodities-news/us-fuel-sales-to-cuban-business-bring-a-glimpse-of-capitalism-to-havana-4851095) — August · evidence of the private fuel market and limited national relief; trade volumes later subject to revision (fuelmarket)
+
+60. Reuters via Internazionale · [Viruses run rampant across Havana as water, power fails](https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/viruses-run-rampant-across-havana-as-water-power-fails) — 30 September · interviews and water infrastructure reporting (water)
+
+61. Reuters via Investing.com · [US embassy issues health alert for Cuba amid oil blockade, sanctions](https://www.investing.com/news/commodities-news/us-embassy-issues-health-alert-for-cuba-amid-oil-blockade-sanctions-4890152) — 4 September · reports U.S. embassy warning about intestinal illness (embassyhealth)
+
+62. UK Parliament · Foreign Affairs Committee · [Oral evidence, 19 October 2026](https://committees.parliament.uk/oralevidence/18140/html/) — Firsthand testimony from World Food Programme on food assistance, fuel costs and logistics (wfp)
+
+63. Bruno Rodríguez · United Nations · [Statement on the necessity of ending the economic, commercial and financial blockade imposed by the United States of America against Cuba](https://estatements.un.org/estatements/10.0010/20261028100000000/gvfQTEIWbQtxrtF/CvSvaKXtseJqYzI_nyc_en.pdf#page=1) — 28 October · Cuba’s official General Assembly submission (English translation) (cubanun)
+
+64. United Nations General Assembly · [A/RES/81/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba](https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf) — 28 October · adopted resolution text (embargo)
+
+65. World Health Organization · [WHO Director-General's remarks at press conference – 24 November 2026](https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-press-conference---24-november-2026) — Primary account of visit, health-service pressures and historical mortality figures (who)
+
+66. Bloomberg Línea · [Cuba reporta pérdidas de US$8.000 millones y un déficit de combustible del 93% por presión de EE.UU.](https://www.bloomberglinea.com/mundo/estados-unidos/presion-de-eeuu-deja-a-cuba-sin-el-93-del-combustible-que-necesita-y-con-danos-por-us8000-millones/) — 18 December · Cuban prime minister’s December 17 figures as reported by Granma (marrero)
+
+67. The New York Times via The Philadelphia Inquirer · [How farming and food spiraled into free fall in Cuba](https://www.inquirer.com/news/nation-world/cuba-food-shortages-agriculture-collapse-us-fuel-embargo-20261219.html) — 19 December · Ed Augustin’s interviews with farmers, food specialists and U.S. State Department response (agriculture)
+
+68. U.S. Senate · Elizabeth Warren · [Letter to Treasury Under Secretary Erin Browne, 22 December 2026](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf) — Primary letter requesting assessment of sanctions and civilian effects; notes revisions to trade data (senatefuel)
+
+69. Associated Press · [Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4) — 26 December · Dominican authorities’ account of cargo seizure (seizure)
+
+70. Granma · Cuban Revolutionary Government · [Declaración del Gobierno Revolucionario](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) — 28 December · original official Cuban text linked by IPS; direct access unavailable, text reviewed via UyPress (cubastatement)
+
+71. UyPress · reproduces Granma · [Declaración: Cuba advierte que responderá militarmente cualquier agresión y llama a movilizarse en defensa de la paz](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) — 28 December · reproduction of Cuban Revolutionary Government statement; same underlying source (cubatext)
+
+72. El 19 Digital · via Presidencia de Cuba · [Declaraciones del Presidente de Cuba ante el artero ataque militar de EE.UU.](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu) — 28 December · republishes presidential video and official social post (cubapres)
+
+73. IPS Cuba · [Primeras declaraciones oficiales sobre ataque estadounidense a Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/) — 28 December · Havana bureau reports ministerial press conference, presidential statement and diplomatic consequences (cubanips)
+
+74. EFE · [Díaz-Canel dice que Cuba “nunca” atacará a Estados Unidos, pero que “jamás” renunciará a defenderse](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) — 28 December · Spanish-language account of official presidential video (efecuba)
+
+75. EFE · [Trump anuncia que Estados Unidos ha lanzado un “ataque de precisión” contra Cuba](https://efe.com/mundo/2026-12-28/trump-estados-unidos-ataque-precision-cuba/) — 28 December · reporters observed emergency vehicles near Casablanca shipyard (efesite)
+
+76. elTOQUE · [Cúpula del poder cubano se reúne en acto en La Habana · minuto a minuto](https://eltoque.com/minuto-a-minuto/ataque-de-estados-unidos-a-cuba-ultimas-noticias-en-vivo/dw8cxepy) — 28 December · Cuban independent reporting on official reactions and OSINT geolocation (cubamap)
+
+77. IPS Cuba · [GALERÍA: 24 horas tras el ataque militar de Estados Unidos a Cuba](https://www.ipscuba.net/multimedia/galeria-24-horas-tras-el-ataque-militar-de-estados-unidos-a-cuba/) — 29 December · local photographs and reporting of the aftermath (cubagallery)
+
+78. Europa Press · [Cuba pide una reunión de emergencia del Consejo de Seguridad tras el ataque de EEUU](https://www.europapress.es/internacional/noticia-cuba-pide-reunion-emergencia-consejo-seguridad-ataque-eeuu-20261228190518.html) — 28 December · Cuban ambassador’s request and statements (uncuba)
+
+79. El País · [Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste](https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html) — 28 December · visual analysis of same U.S.-released photos (droneimages)
+
+80. ABC News · [Trump administration’s purported Cuba drone photos fuel skepticism](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557) — 28 December · interviews with defense officials about the photographed hardware and limits of inference (dronephoto)
+
+81. El País · [Los mapas y gráficos clave del ataque de EE UU contra los presuntos drones en Cuba](https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html) — 28 December · reports February IISS inventory did not list the alleged drone systems; secondary account (iissmap)
 
 ## Media ledger
 

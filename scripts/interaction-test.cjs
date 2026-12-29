@@ -58,7 +58,7 @@ const {chromium}=require('../.work/node_modules/playwright-core')
     await p.locator('#focus').screenshot({path:'.work/location-guide.png'})
     await p.click('#focus .geography [data-location="hav"]')
     assert.ok(await p.locator('#focus [href="https://grokipedia.com/page/casablanca_havana"]').isVisible())
-    console.log('Passed 27 location guides, Casablanca tooltip and place navigation.')
+    console.log('Passed all location guides, Casablanca tooltip and place navigation.')
     const verify=async k=>{
       assert.deepEqual(await p.evaluate(key=>[view,site,anchor,$('#focus h2').textContent===locations[key][0],$('.mapList').children.length===events.filter(e=>e.places.includes(key)).length,dialog.open,location.hash],k),['World map',k,k,true,true,false,'#place-'+k])
       assert.deepEqual(await hotPins(),[k])

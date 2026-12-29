@@ -127,7 +127,9 @@ const {chromium} = require('../.work/node_modules/playwright-core')
       jump(e.id)
       if(!$('#rail .chosen'))throw Error('Not visible '+e.id)
       for(const subject of all('#focus .subject')){
-        if(subject.querySelectorAll('.read-link').length!==2)throw Error(e.id)
+        const linkCount=subject.querySelectorAll('.read-link').length
+        const verifiedWikipediaOnly=['Morón','Matanzas','Haina'].includes(subject.querySelector('button')?.textContent)
+        if(linkCount!==(verifiedWikipediaOnly?1:2))throw Error(e.id)
         count++
       }
       for(const link of all('#focus [data-person]'))if(!people[link.dataset.person])throw Error('No person')

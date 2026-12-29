@@ -5,7 +5,7 @@ const {events,people,S,photos,photoURLs}=vm.runInNewContext(['sources','events',
 function cited(t){
  return t.replace(/\[([a-z ]+)\]/g,(_,keys)=>' '+keys.split(' ').map(k=>'['+S[k][0]+']('+S[k][3]+')').join(' · '))
 }
-let md='# Research ledger · 29 December 2026\n\nRead alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Cross-links are editorial.\n'
+let md='# Research ledger · 29 December 2026\n\nReporting cutoff: 13:11 UTC. Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Dates marked Reporting or Analysis identify publication or assessment. Cross-links are editorial.\n'
 for(const e of events){
  if(!photos[e.image]||!fs.existsSync('assets/'+e.image+'.webp'))throw Error(e.image)
  md+='\n## '+e.date+' '+e.clock+' — '+e.title+'\n\n'+e.status+' · '+e.track+' · '+e.id+'\n\n'+e.copy.map(cited).join('\n\n')+'\n\n'
