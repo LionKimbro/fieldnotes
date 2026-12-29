@@ -20,6 +20,14 @@ On drones, elTOQUE's May 22 analysis and La Nación's December reporting discuss
 
 Approximate city pins for Morón, Matanzas and Haina support the new geography. The new entries link to verified Wikipedia pages; Grokipedia articles could not be verified during this pass. Coordinates use city context from [Morón](https://www.geodatos.net/coordenadas/cuba/moron), [Matanzas](https://ungegn.un.org/dashboard/cities/details?id=3015) and [Haina](https://www.geonames.org/11154697/bajos-de-haina.html). The map continues to use archive photographs for illustration.
 
+## Topic selectors · December 29
+
+The buttons beside the time ranges highlight one topic across all tracks. Hover or keyboard focus previews, click commits, and a second click releases. Only one topic can be committed. Non-matching events fade and stay clickable. Nothing is filtered or moved. The Tracks buttons still filter.
+
+Topics and their descriptions are in the topics object in events.js. eventTopics assigns them by event ID, separated by spaces. A new event without a valid topic throws an error. Tag what an entry is about, not everything it mentions. These are editorial labels: Attack includes threats and preparations before December 28 and the responses after it; Embargo covers fuel and trade restrictions and their direct effects.
+
+showTopic in timeline.js marks elements after each redraw. A group is lit if any member matches and its badge shows matches out of the total. The event-hover trace takes visual priority while active. Run `node scripts/topic-test.cjs` for these checks.
+
 ## Civilian track expansion · December 29
 
 A gap between March 25 and September 30 on the Civilian track reflected the first research passes, not a lack of reporting. English and Spanish searches added 21 civilian entries and 36 sources, for 67 events and 117 sources. All added material was published before the existing 13:11 UTC cutoff, which is unchanged.

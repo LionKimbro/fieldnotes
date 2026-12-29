@@ -12,10 +12,34 @@ const additionalPins={
  break:['dc'],
  case:['hav']
 }
+// Topic selectors on the timeline, in display order: [label, what it covers].
+const topics={
+ embargo:['Embargo','U.S. fuel and trade restrictions, and their direct effects'],
+ drones:['Drones','Claims and evidence about Cuban drones'],
+ attack:['Attack','Threats of force, preparations, the strike and responses'],
+ blackouts:['Blackouts','Grid failures and prolonged power cuts'],
+ protests:['Protests','Public demonstrations in Cuba'],
+ hardship:['Hardship','Health, food, water and schools'],
+ aid:['Aid','Humanitarian relief and its funding']
+}
+// Every event needs at least one topic. Tag what an entry is about, not
+// everything it mentions, or the selectors stop telling events apart.
+const eventTopics={
+ memo:'embargo',caracas:'embargo',energy:'embargo',ration:'embargo hardship',festival:'embargo',waste:'embargo hardship',shipping:'embargo',talks:'embargo',
+ protests:'protests blackouts',march:'attack',grid:'blackouts',gridtwo:'blackouts',convoy:'aid',humanitarian:'aid hardship',tankerrelief:'embargo',aprilneeds:'aid hardship',
+ doctrine:'attack',mayprotest:'protests blackouts embargo',hospitals:'hardship blackouts',drones:'drones',dronehistory:'drones',junebrief:'aid hardship',schoolclose:'hardship embargo',
+ protestcount:'protests',julygrid:'blackouts',julythird:'blackouts',report:'drones',usaid:'aid',reformfuel:'embargo',auggrid:'blackouts',hunger:'hardship',schoolopen:'hardship',
+ waterscale:'hardship blackouts',septgrid:'blackouts',dengue:'hardship',water:'hardship blackouts',wfphearing:'aid embargo',embargovote:'embargo',octprotest:'protests blackouts',
+ nov:'attack embargo',health:'hardship embargo',rationbook:'hardship',marrero:'embargo',medicines:'hardship embargo',dec19:'attack',agriculture:'hardship embargo',yearend:'aid hardship',
+ dec22:'attack',senatefuel:'embargo hardship',review:'attack',build:'attack',alert:'attack',seizure:'embargo',fox:'attack drones',support:'attack',order:'attack',release:'attack',impact:'attack',
+ damage:'attack',return:'attack',break:'attack embargo',case:'attack drones',un:'attack',flights:'attack',congress:'attack',evidence:'attack drones',motives:'attack'
+}
 function entry(id,date,clock,track,short,title,status,places,image,people,copy,links) {
  const geography=places.split(' ')
  const pins=[geography[0],...(additionalPins[id]||[])]
- events.push({id,date,clock,track,short,title,status,places:geography,pins,image,people:people?people.split(' '):[],copy,links})
+ const tags=(eventTopics[id]||'').split(' ')
+ if(!tags.every(t=>topics[t]))throw Error('Missing or unknown topic: '+id)
+ events.push({id,date,clock,track,short,title,status,places:geography,pins,tags,image,people:people?people.split(' '):[],copy,links})
 }
 entry('memo','2025-06-30','','Policy','Policy tightens','Washington restricts military-linked trade','Policy document','dc hav','palace','trump',
 ['A presidential memorandum directed U.S. agencies to restrict transactions with entities controlled by Cuba’s armed forces and security services.[memo]','It also called for tighter enforcement of travel rules. These measures put the military’s economic role at the center of U.S. policy.[memo seq]'],

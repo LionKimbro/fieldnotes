@@ -76,6 +76,48 @@ function bindTrace(){
   }
   window.addEventListener('blur',()=>traceEvent(null))
 }
+// One topic can be selected. Pointing at or focusing another previews it.
+// This only marks elements, so the layout never shifts under the pointer.
+let topic='',topicPreview=''
+function showTopic(){
+  const active=topicPreview||topic,chart=$('#timeline')
+  chart.classList.toggle('by-topic',!!active)
+  for(const b of all('#topics button')){
+    b.setAttribute('aria-pressed',b.dataset.topic===topic)
+    b.classList.toggle('preview',b.dataset.topic===topicPreview)
+  }
+  const matches=id=>byId(id).tags.includes(active)
+  for(const el of chart.querySelectorAll('.moment, [data-anchor], #members [data-go], .edges [data-from]')){
+    const {group,go,anchor,from,to}=el.dataset
+    const ids=from?[from,to]:(group||go||anchor).split(',')
+    const count=ids.filter(matches).length
+    if(active)el.dataset.topical=(from?count===2:count)?'yes':'no'
+    else delete el.dataset.topical
+    const badge=group&&el.querySelector('b')
+    if(badge){
+      badge.dataset.total??=badge.textContent
+      badge.textContent=active&&count?count+'/'+ids.length:badge.dataset.total
+    }
+  }
+}
+function initTopics(){
+  const box=$('#topics')
+  box.innerHTML=Object.entries(topics).map(([key,[name,about]])=>'<button data-topic="'+key+'" aria-pressed="false" title="'+esc(about+' · '+events.filter(e=>e.tags.includes(key)).length+' events')+'">'+name+'</button>').join('')
+  const preview=key=>{if(key!==topicPreview){topicPreview=key;showTopic()}}
+  const keyOf=el=>el?.closest?.('[data-topic]')?.dataset.topic||''
+  box.addEventListener('pointerover',e=>{if(e.pointerType!=='touch')preview(keyOf(e.target))})
+  box.addEventListener('pointerleave',()=>preview(''))
+  box.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))preview(keyOf(e.target))})
+  box.addEventListener('focusout',()=>preview(''))
+  box.addEventListener('click',e=>{
+    const key=keyOf(e.target)
+    if(!key)return
+    topic=topic===key?'':key
+    // Drop the preview too, so releasing a topic shows at once under the pointer.
+    topicPreview=''
+    showTopic()
+  })
+}
 const laneHeight=63
 const exact = e=>e.clock.includes(':')
 const periods = {
@@ -161,10 +203,11 @@ function openGroup(ids){
   const list=ids.split(',').map(byId)
   const measured=list.filter(exact)
   const showMembers=()=>{
-    if(!list.includes(ev))jump((list.find(inView)||list[0]).id)
+    if(!list.includes(ev))jump((list.find(e=>inView(e)&&e.tags.includes(topic))||list.find(inView)||list[0]).id)
     const el=$('#members')
     el.hidden=false
     el.innerHTML='<span class="small">In this group</span>'+list.map(e=>'<button data-go="'+e.id+'" class="'+(e===ev?'current':'')+'">'+eventDate(e)+' · '+e.short+'</button>').join('')+'<button data-dismiss="1" aria-label="Close group">×</button>'
+    showTopic()
     followSelection()
   }
   if(measured.length>=2){
@@ -249,6 +292,7 @@ function updateControls(){
   $('#window').textContent=label
   const top=100*(leftTime-storyStart)/storySpan,coverage=100*span/storySpan
   $('#overview').innerHTML=overviewGuides+events.map(e=>'<i data-anchor="'+e.id+'" style="left:'+100*(midpoint(e)-storyStart)/storySpan+'%;background:'+colors[e.track]+'"></i>').join('')+'<b style="left:min('+top+'%,calc(100% - 12px));width:'+coverage+'%"></b>'
+  showTopic()
 }
 function rail(){
   updateControls()
@@ -375,10 +419,12 @@ function drawTimeline(){
   if(!visible.length)html+='<button class="empty-time" data-home="1">No entries in view · Return to selection ↗</button>'
   const arrows='<svg class="edges" width="'+width+'" height="'+h+'"><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#667c86"/></marker></defs>'+svgPaths+'</svg>'
   el.innerHTML=grid+arrows+html
+  showTopic()
   updateAxisYears()
 }
 function initTimeline(){
   bindTrace()
+  initTopics()
   $('.timebox').addEventListener('scroll',updateAxisYears)
   const railEl=$('#rail'),strip=$('#overview')
   const slider=$('#scale')
@@ -428,5 +474,5 @@ function initTimeline(){
       railEl.animate([{opacity:.45,transform:'scaleX(.985)'},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'})
     }
   })
-  $('#how').onclick=()=>modal('<div class="kicker">Timeline guide</div><h2>Reading the tracks</h2><p>Hover over an event or focus it with Tab to trace the preceding steps in blue and the consequences in rust. Counts include directly linked events outside the current window. Groups combine their members’ links. Background reading is excluded.</p><p>Horizontal distance measures time. Drag the grid or scroll sideways to move through time. Use the slider, + and −, or Ctrl + wheel to zoom. The strip below the chart covers the full story.</p><p>Click a numbered group to zoom in. When several accounts share a date without precise times, a list lets you choose one. Select a track name to isolate it.</p><p>Dots mark clock times. Thin bars mark calendar dates. Read positions from the markers below the labels. A solid band covers a reported period, including the two dates of the tanker movements. Fades indicate rough windows for morning (06–12) or afternoon (12–18) in Havana. These are editorial guides, not measured probabilities or flight durations.</p><p>At close zoom the separate right column holds events with no established hour. Arrows identify direct steps or responses. The return branch starts at release because the reporting does not place the turn relative to impact. No connection is inferred from the order of rows.</p>'+row(byId('release'),'View the release'))
+  $('#how').onclick=()=>modal('<div class="kicker">Timeline guide</div><h2>Reading the tracks</h2><p>Hover over an event or focus it with Tab to trace the preceding steps in blue and the consequences in rust. Counts include directly linked events outside the current window. Groups combine their members’ links. Background reading is excluded.</p><p>Horizontal distance measures time. Drag the grid or scroll sideways to move through time. Use the slider, + and −, or Ctrl + wheel to zoom. The strip below the chart covers the full story.</p><p>Click a numbered group to zoom in. When several accounts share a date without precise times, a list lets you choose one. Select a track name to isolate it.</p><p>Topic buttons beside the time ranges highlight related events across every track and fade the rest. Point at one to preview it, click to keep it, and click again to release it. On a group, 3/13 means that three of its 13 events match. Topics are editorial labels, and an event can have more than one.</p><p>Dots mark clock times. Thin bars mark calendar dates. Read positions from the markers below the labels. A solid band covers a reported period, including the two dates of the tanker movements. Fades indicate rough windows for morning (06–12) or afternoon (12–18) in Havana. These are editorial guides, not measured probabilities or flight durations.</p><p>At close zoom the separate right column holds events with no established hour. Arrows identify direct steps or responses. The return branch starts at release because the reporting does not place the turn relative to impact. No connection is inferred from the order of rows.</p>'+row(byId('release'),'View the release'))
 }

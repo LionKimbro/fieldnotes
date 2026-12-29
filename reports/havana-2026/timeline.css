@@ -65,6 +65,15 @@
 .pan{gap:5px}.pan button{height:23px;width:23px;font-size:18px;background:white}.pan span{font:600 12px var(--mono);color:var(--ink);text-align:center;min-width:154px}
 .legend{gap:18px}.legend span{display:flex;align-items:center;gap:6px}.legend i{display:inline-block;color:#536e7a;font:18px Arial}
 .key-dot{border-radius:50%;height:7px;width:7px;background:#43617a}.key-bar,.key-fade{width:19px;height:10px;background:#a2b7bf;border-radius:2px}.key-fade{background:linear-gradient(90deg,transparent,#95aeb9,transparent);width:26px}
+#topics{display:flex;flex-wrap:wrap;gap:4px}
+#topics button{font-size:12px;font-weight:650;color:var(--muted);padding:5px 8px;border:1px solid #cfd5d3;border-radius:20px;white-space:nowrap;transition:background .16s,color .16s}
+#topics button.preview{color:var(--ink);border-color:var(--ink);background:#e9edeb}
+#topics button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+/* Topic fading yields to the hover trace, which answers a different question. */
+#timeline:not(.tracing) [data-topical=no]{opacity:.36}
+#timeline:not(.tracing) .edges [data-topical=no]{opacity:.12}
+#timeline:not(.tracing) .chosen[data-topical=no]{opacity:.48}
+#timeline:not(.tracing) .moment[data-topical=yes]:not(.chosen){border-color:var(--track);background:color-mix(in srgb,var(--track) 15%,white);box-shadow:0 2px 7px #19394626}
 #timeline{--prior:#126980;--next:#b24123}
 #timeline :is(.moment,.period,.anchor,.edges>[data-from],#members [data-go],#overview i){
   transition:opacity .16s ease,box-shadow .16s ease,border-color .16s ease,background-color .16s ease
@@ -143,3 +152,6 @@
 #members [data-dismiss]{margin-left:auto;font-size:19px;line-height:1;border:none;background:none}
 @media(max-width:1070px){#rail{min-width:900px}.timebox{overflow-x:auto;scrollbar-width:thin}#rail{touch-action:auto}}
 @media(max-width:440px){.tools #zone{padding-inline:1px}.tools .magnify button{width:24px;height:26px}}
+/* Topics sit beside the ranges when they fit, otherwise on a row of their own. */
+@media(max-width:1540px){.tools{flex-wrap:wrap}#topics{order:9;flex-basis:100%}}
+@media(max-width:480px){#topics button{padding:5px 7px}}
