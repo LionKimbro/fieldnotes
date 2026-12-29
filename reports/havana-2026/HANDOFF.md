@@ -20,6 +20,20 @@ On drones, elTOQUE's May 22 analysis and La Nación's December reporting discuss
 
 Approximate city pins for Morón, Matanzas and Haina support the new geography. The new entries link to verified Wikipedia pages; Grokipedia articles could not be verified during this pass. Coordinates use city context from [Morón](https://www.geodatos.net/coordenadas/cuba/moron), [Matanzas](https://ungegn.un.org/dashboard/cities/details?id=3015) and [Haina](https://www.geonames.org/11154697/bajos-de-haina.html). The map continues to use archive photographs for illustration.
 
+## Drone expansion · December 29
+
+Three entries were added: shipyard (April 13), droneorigins and seadrones. The report and evidence entries were revised. The edition now has 70 events and 130 sources, with the same cutoff.
+
+- State Department report: PDF pages 93-94 were read directly. The passage says "intelligence reports suggest", and its only link, on the word "acquired", goes to the Jerusalem Post summary of the May 17 Axios story. Do not count the report as independent confirmation. It may still rest on unpublished intelligence.
+- droneorigins is dated May 23, 2026, the date of the Infobae review, because the timeline does not extend back to 2012 or 2024.
+- Hull counts differ: El País says roughly a hundred, USNI and the New York Times say dozens. Both are kept.
+- Range estimates conflict and are attributed individually. Hann's estimate comes from the Washington Post through Stars and Stripes.
+- CNN's original returned an access error. Its report is cited through Ukrainska Pravda. Only one of its sources described Russian deliveries.
+- No prior public reporting of Cuban military surface drones was found. This describes our search, not proof that none exists.
+- elTOQUE blocked access in this pass. It is run by exiled Cuban journalists and has received U.S. State Department grants, which it says do not affect coverage. Its May 22 article was not reread.
+
+Next leads: elTOQUE's original drone article, the CNN original, the Washington Post identification of the orange aircraft, and Granma's 2018 coverage of the shipyard.
+
 ## Topic selectors · December 29
 
 The buttons beside the time ranges highlight one topic across all tracks. Hover or keyboard focus previews, click commits, and a second click releases. Only one topic can be committed. Non-matching events fade and stay clickable. Nothing is filtered or moved. The Tracks buttons still filter.

@@ -700,5 +700,83 @@ const S = {
     "ONU prevé que la economía cubana caerá más del 10 % durante 2026",
     "16 December · resident coordinator’s briefing the previous day",
     "https://www.infobae.com/cuba/2026/12/16/onu-preve-que-la-economia-cubana-caera-mas-del-10-durante-2026/"
+  ],
+  "usnidrones": [
+    "USNI News",
+    "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
+    "28 December · U.S. Naval Institute news service · quotes Chris Rawley and H I Sutton on the naval craft",
+    "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+  ],
+  "minisub": [
+    "USNI News",
+    "New Photos Reveal Details of Cuba’s Tiny, Lethal Attack Submarine",
+    "17 May 2021 · H I Sutton on earlier Cuban-built naval craft",
+    "https://news.usni.org/2021/05/17/new-photos-reveal-details-of-cubas-tiny-lethal-attack-submarine"
+  ],
+  "stripesdrones": [
+    "Stars and Stripes",
+    "Defense analysts question the need to attack Cuban drone program",
+    "28 December · U.S. military newspaper · quotes Mark Cancian; relays Richard Hann’s identification from the Washington Post",
+    "https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html"
+  ],
+  "nytdrones": [
+    "The New York Times via El Diario de Juárez",
+    "Ponen en duda amenaza de los drones cubanos",
+    "28 December · Spanish republication · visual verification and expert interviews",
+    "https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html"
+  ],
+  "suas": [
+    "sUAS News",
+    "Cuba’s Drone Reality: Confirmed Tactical Capabilities vs. Unverified Strategic Claims",
+    "December 2026 · drone trade publication · review of the public evidence",
+    "https://www.suasnews.com/2026/12/cubas-drone-reality-confirmed-tactical-capabilities-vs-unverified-strategic-claims/"
+  ],
+  "uasvision": [
+    "UAS Vision",
+    "Cuba Interested in Belarusian UAS",
+    "21 August 2012 · trade report relaying Belarusian media",
+    "https://www.uasvision.com/2012/08/21/cuba-interested-in-belarussian-uas/"
+  ],
+  "belarusvisit": [
+    "14ymedio via Translating Cuba",
+    "Belarus Presents a ‘Sample of Weapons’ to a Cuban Army Delegation",
+    "4 July 2024 · independent Cuban outlet critical of the government · English translation",
+    "https://translatingcuba.com/belarus-presents-a-sample-of-weapons-to-a-cuban-army-delegation/"
+  ],
+  "infobaedrones": [
+    "Infobae",
+    "Cómo es el programa de drones militares de la dictadura cubana",
+    "23 May · review drawing on elTOQUE and Axios · a photo caption claims Shahed-136 drones, which its own text says is unproven",
+    "https://www.infobae.com/america/america-latina/2026/05/23/como-es-el-programa-de-drones-militares-de-la-dictadura-cubana/"
+  ],
+  "rebeldeplant": [
+    "Radio Rebelde",
+    "Visita Díaz-Canel Empresa Militar Industrial Granma",
+    "13 April · Cuban state radio",
+    "https://www.radiorebelde.cu/visita-diaz-canel-empresa-militar-industrial-granma-13042026/"
+  ],
+  "reutersplant": [
+    "Reuters via Yahoo News",
+    "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+    "28 December dateline · reporting from Havana",
+    "https://uk.news.yahoo.com/us-hit-cuban-military-plant-184100633.html"
+  ],
+  "defenseone": [
+    "Defense One",
+    "Can Trump bomb away Cuba’s drone ambitions?",
+    "28 December · traces the source behind the State Department claim",
+    "https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/"
+  ],
+  "jpostaxios": [
+    "The Jerusalem Post",
+    "Cuba weighing attacks on US soil, Caribbean assets with drones from Russia, Iran - report",
+    "17 May · summary of the Axios story · the link given in the State Department report",
+    "https://www.jpost.com/international/article-896488"
+  ],
+  "cnndrones": [
+    "Ukrainska Pravda via Yahoo News",
+    "CNN: Cuban-made drones are rudimentary, amateur-level systems",
+    "28 December, 23:06 UTC · secondary account of CNN reporting based on anonymous sources; CNN’s original could not be opened",
+    "https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html"
   ]
 };

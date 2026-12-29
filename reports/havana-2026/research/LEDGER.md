@@ -214,6 +214,21 @@ The interview documents the government’s publicly stated military posture. Act
 - Public material on Cuban drone technology → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - December invasion warning → 2026-12-19 / Díaz-Canel warns against invasion
 
+## 2026-04-13  — Cuba’s president tours the shipyard later struck by U.S. bombs
+
+State media · Reuters · Military · shipyard
+
+State radio reported a visit by Díaz-Canel and the armed forces and interior ministers to the Granma Military Industrial Enterprise in Casablanca. It described naval construction, repair and modernization, along with electric motors, water tankers and kitchen equipment. [Radio Rebelde](https://www.radiorebelde.cu/visita-diaz-canel-empresa-militar-industrial-granma-13042026/)
+
+The delegation also visited the company’s Naval Research and Development Center. The report did not mention drones. A tour arranged for state media cannot show everything a military plant produced. [Radio Rebelde](https://www.radiorebelde.cu/visita-diaz-canel-empresa-militar-industrial-granma-13042026/)
+
+After the December strike, Trump said drones were being built and tested there. Reuters said U.S. authorities had not provided evidence for that. It was refused access and could not determine what the plant made. [Reuters via Yahoo News](https://uk.news.yahoo.com/us-hit-cuban-military-plant-184100633.html)
+
+- Defense doctrine a day earlier → 2026-04-12 / Díaz-Canel describes Cuba’s defense strategy
+- The December strike → 2026-12-28 / Bombs strike the naval shipyard
+- Boats and craft shown in U.S. photos → 2026-12-28 / What the photos show of Cuba’s sea drones
+- What the images establish → 2026-12-28 / What do the published images show?
+
 ## 2026-05-13 Night — Protests spread in Havana as Cuba reports no diesel or fuel oil
 
 Reported · Civilian · mayprotest
@@ -253,6 +268,7 @@ Axios reported that unnamed U.S. officials described the acquisition of more tha
 
 The Cuban embassy subsequently invoked the right of self-defense; Foreign Minister Bruno Rodríguez accused Washington of manufacturing a pretext. Díaz-Canel denied hostile plans the following day. The responses did not specifically deny possession of drones. [Bruno Rodríguez · official X account](https://x.com/BrunoRguezP/status/2056091264831942854) · [CBS News](https://www.cbsnews.com/news/cuba-president-poses-no-threat-us-military-drones/) · [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan)
 
+- Earlier contacts with Belarus → 2026-05-23 / Cuba’s interest in military drones goes back to at least 2012
 - Cuba’s declared defense posture → 2026-04-12 / Díaz-Canel describes Cuba’s defense strategy
 - Earlier public evidence → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - Later State Department assessment → 2026-07-20 / Washington links the drones to Iran
@@ -269,10 +285,26 @@ The authors also identified a similar-looking aircraft in Cuban military televis
 
 This supports the existence of Cuban unmanned aircraft and some evidence of military adaptation. It does not establish the claimed 300-aircraft inventory, imported long-range systems, a deployed offensive arsenal at Casablanca, or a plan to attack U.S. territory. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Factchequeado](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/)
 
+- Interest since 2012 → 2026-05-23 / Cuba’s interest in military drones goes back to at least 2012
 - Intelligence allegation five days earlier → 2026-05-17 / A drone threat enters public debate
 - Declared defense strategy → 2026-04-12 / Díaz-Canel describes Cuba’s defense strategy
 - Later official assessment → 2026-07-20 / Washington links the drones to Iran
 - December photographic evidence → 2026-12-28 / What do the published images show?
+
+## 2026-05-23 Analysis — Cuba’s interest in military drones goes back to at least 2012
+
+Reporting · trade press · Military · droneorigins
+
+In August 2012 the head of a Minsk aircraft repair plant said Cuba wanted to buy the Belarusian Sterkh-BM drone and assemble it jointly on the island. The report did not describe a signed deal, and later reviews found no confirmation that Cuba’s military operates it. [UAS Vision](https://www.uasvision.com/2012/08/21/cuba-interested-in-belarussian-uas/) · [Infobae](https://www.infobae.com/america/america-latina/2026/05/23/como-es-el-programa-de-drones-militares-de-la-dictadura-cubana/) · [sUAS News](https://www.suasnews.com/2026/12/cubas-drone-reality-confirmed-tactical-capabilities-vs-unverified-strategic-claims/)
+
+In July 2024 Cuba’s armed forces minister, Álvaro López Miera, was shown drones and other equipment in Belarus. No drone purchase was reported, and the content of the cooperation agreement was not disclosed. [14ymedio via Translating Cuba](https://translatingcuba.com/belarus-presents-a-sample-of-weapons-to-a-cuban-army-delegation/)
+
+Trade publication sUAS News considers surveillance with commercial drones, locally modified airframes and small munition drops to be documented. It treats the claimed stock of more than 300 Russian and Iranian drones as unverified. This entry is dated to a May 2026 review of that history. [sUAS News](https://www.suasnews.com/2026/12/cubas-drone-reality-confirmed-tactical-capabilities-vs-unverified-strategic-claims/) · [Infobae](https://www.infobae.com/america/america-latina/2026/05/23/como-es-el-programa-de-drones-militares-de-la-dictadura-cubana/)
+
+- The 300-drone allegation → 2026-05-17 / A drone threat enters public debate
+- Cuban imagery from 2025 → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
+- The naval side → 2026-12-28 / What the photos show of Cuba’s sea drones
+- December photographs → 2026-12-28 / What do the published images show?
 
 ## 2026-06-04  — UN tells member states a third of relief funding has arrived
 
@@ -347,7 +379,9 @@ Residents had banged pots in scattered Havana protests the week before. The Cuba
 
 U.S. assessment · Policy · report
 
-A State Department report cited intelligence suggesting Cuba had acquired Iranian attack drones and sought Iranian advice about their use in a potential conflict. [U.S. Department of State](https://www.state.gov/wp-content/uploads/2026/07/Cuba-Report.pdf#page=94) · [WPLG Local 10](https://www.local10.com/news/world/2026/12/28/us-military-strikes-in-cuba-here-is-official-operational-timeline/)
+A State Department report said intelligence reports suggest Cuba had acquired Iranian attack drones and consulted Iranian advisers on drone warfare for a potential conflict with the United States. [U.S. Department of State](https://www.state.gov/wp-content/uploads/2026/07/Cuba-Report.pdf#page=94) · [WPLG Local 10](https://www.local10.com/news/world/2026/12/28/us-military-strikes-in-cuba-here-is-official-operational-timeline/)
+
+The only source linked in that passage is a May 17 Jerusalem Post article summarizing the Axios story from the same day. The report may draw on other intelligence, but the published text does not independently confirm the May allegation. [U.S. Department of State](https://www.state.gov/wp-content/uploads/2026/07/Cuba-Report.pdf#page=94) · [The Jerusalem Post](https://www.jpost.com/international/article-896488) · [Defense One](https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/)
 
 That assessment concerns acquisition and advice. It gives no date for an attack on the United States. Weapons specialists would later challenge the public evidence for the claimed range. [U.S. Department of State](https://www.state.gov/wp-content/uploads/2026/07/Cuba-Report.pdf#page=94) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
@@ -744,6 +778,7 @@ U.S. bombs hit the Casablanca side of Havana Bay. AP journalists saw debris; EFE
 
 The Cuban government acknowledged damage to a military enterprise, one injury and a fire. The U.S. says four F-35As struck four warehouse units. The contents at the time of impact and full extent of the damage remain unverified. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
+- The same plant in April → 2026-04-13 / Cuba’s president tours the shipyard later struck by U.S. bombs
 - Nine minutes earlier → 2026-12-28 / Four F-35As release glide bombs
 - Trump’s remarks the day before → 2026-12-27 / “We have a chance to free Cuba”
 - What residents saw → 2026-12-28 / Explosions wake the neighborhood
@@ -794,6 +829,7 @@ At Mar-a-Lago, Trump cited missiles, aerial drones and underwater systems. The W
 
 Trump acknowledged there was no explicit evidence of a plan to attack. Cuba denied acquiring or making offensive weapons for an attack on U.S. territory, while affirming its right to armed defense. [Axios](https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) · [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu)
 
+- The naval craft in the photos → 2026-12-28 / What the photos show of Cuba’s sea drones
 - Earlier condition → 2026-12-22 / Trump names a possible trigger
 - Earlier evidence of drones → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - Evidence examined → 2026-12-28 / What do the published images show?
@@ -842,15 +878,37 @@ U.S. officials released photographs of small fixed-wing aircraft, maritime craft
 
 Weapons specialists consulted by AP and defense officials interviewed by ABC News questioned the sophistication and reach of the weapons depicted. A February inventory by the International Institute for Strategic Studies omitted the alleged drone systems, according to El País. An incomplete public inventory cannot establish absence. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557) · [El País](https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html)
 
+Estimates of aerial range conflict. Norwegian drone researcher Richard Hann identified the orange aircraft as a Skywalker X8, a hobby model he said has a 20-mile range. Samuel Bendett of the Center for Naval Analyses estimated up to 62 miles, more if launched from boats. Key West is about 90 miles away. Several analysts considered Guantánamo Bay a more realistic target. [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html)
+
+CNN reported that four people familiar with U.S. intelligence described Cuba’s own drones as rudimentary and doubted they could be guided to a target in the United States. One said Russia had also supplied several attack drones. We read this through other outlets because CNN’s page was unavailable. [Ukrainska Pravda via Yahoo News](https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html)
+
 Cuban public imagery predating the strike documents drones used for surveillance and a firefighting demonstration, with independent Cuban analysis identifying apparent military adaptation. It provides a different evidentiary basis from the undisclosed U.S. intelligence. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Presidencia de Cuba](https://www.presidencia.gob.cu/es/noticias/meteoro-2025-ejercicio-de-prevencion-con-rigor-y-disciplina/) · [La Nación (Costa Rica)](https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/)
 
 No independently validated inventory establishes the alleged quantities or the presence of operational long-range missiles and drones at Casablanca. The photographs and early reporting do not establish an imminent attack, a strike plan, or complete destruction of the claimed arsenal. [Factchequeado](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557)
 
+- Boats and underwater craft → 2026-12-28 / What the photos show of Cuba’s sea drones
 - Cuban footage predating the strike → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
 - Initial intelligence report → 2026-05-17 / A drone threat enters public debate
 - July U.S. assessment → 2026-07-20 / Washington links the drones to Iran
 - The U.S. argument → 2026-12-28 / Washington argues it acted to prevent a threat
 - Physical damage → 2026-12-28 / Bombs strike the naval shipyard
+
+## 2026-12-28 Assessment — What the photos show of Cuba’s sea drones
+
+U.S. photos · expert analysis · Military · seadrones
+
+Photos released by Washington show dozens of small boat hulls. USNI News, the U.S. Naval Institute’s news service, said they appeared to be mid-assembly, without engines or payloads. The New York Times matched the hull photo to a warehouse at the site using satellite images. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html)
+
+Naval drone specialist Chris Rawley said the boats were far smaller than Ukraine’s ship-sinking drones. He thought a swarm could disrupt a port but was unlikely to sink a ship. Mark Cancian of CSIS said speedboats could be a threat in nearby waters, but noted no public evidence of a testing program. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html)
+
+Another image shows an underwater craft on a truck. Analyst H I Sutton called it basic: about the size of a torpedo, probably slow and short-range, and able to attack ships at anchor or in port. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say)
+
+Cuba has built unusual naval craft before, including a midget submarine and a torpedo-carrying vehicle for divers. We found no public reporting of Cuban military surface drones from before the strike. Nothing public shows that these craft were operational. [USNI News](https://news.usni.org/2021/05/17/new-photos-reveal-details-of-cubas-tiny-lethal-attack-submarine) · [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html)
+
+- Assessment of all the images → 2026-12-28 / What do the published images show?
+- State media tour in April → 2026-04-13 / Cuba’s president tours the shipyard later struck by U.S. bombs
+- The U.S. argument → 2026-12-28 / Washington argues it acted to prevent a threat
+- Where the bombs fell → 2026-12-28 / Bombs strike the naval shipyard
 
 ## 2026-12-29 Analysis — What else might explain the timing?
 
@@ -1131,6 +1189,32 @@ Condemned the strike and urged diplomacy and restraint by both sides. [United Na
 116. UN Development Coordination Office · [Inside Cuba’s Deepening Crisis: How the UN is Keeping Essential Services Alive](https://un-dco.org/stories/inside-cubas-deepening-crisis-how-un-keeping-essential-services-alive) — 21 December · primary account by the UN resident coordinator’s office (undecember)
 
 117. Infobae · [ONU prevé que la economía cubana caerá más del 10 % durante 2026](https://www.infobae.com/cuba/2026/12/16/onu-preve-que-la-economia-cubana-caera-mas-del-10-durante-2026/) — 16 December · resident coordinator’s briefing the previous day (ungdp)
+
+118. USNI News · [UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) — 28 December · U.S. Naval Institute news service · quotes Chris Rawley and H I Sutton on the naval craft (usnidrones)
+
+119. USNI News · [New Photos Reveal Details of Cuba’s Tiny, Lethal Attack Submarine](https://news.usni.org/2021/05/17/new-photos-reveal-details-of-cubas-tiny-lethal-attack-submarine) — 17 May 2021 · H I Sutton on earlier Cuban-built naval craft (minisub)
+
+120. Stars and Stripes · [Defense analysts question the need to attack Cuban drone program](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html) — 28 December · U.S. military newspaper · quotes Mark Cancian; relays Richard Hann’s identification from the Washington Post (stripesdrones)
+
+121. The New York Times via El Diario de Juárez · [Ponen en duda amenaza de los drones cubanos](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html) — 28 December · Spanish republication · visual verification and expert interviews (nytdrones)
+
+122. sUAS News · [Cuba’s Drone Reality: Confirmed Tactical Capabilities vs. Unverified Strategic Claims](https://www.suasnews.com/2026/12/cubas-drone-reality-confirmed-tactical-capabilities-vs-unverified-strategic-claims/) — December 2026 · drone trade publication · review of the public evidence (suas)
+
+123. UAS Vision · [Cuba Interested in Belarusian UAS](https://www.uasvision.com/2012/08/21/cuba-interested-in-belarussian-uas/) — 21 August 2012 · trade report relaying Belarusian media (uasvision)
+
+124. 14ymedio via Translating Cuba · [Belarus Presents a ‘Sample of Weapons’ to a Cuban Army Delegation](https://translatingcuba.com/belarus-presents-a-sample-of-weapons-to-a-cuban-army-delegation/) — 4 July 2024 · independent Cuban outlet critical of the government · English translation (belarusvisit)
+
+125. Infobae · [Cómo es el programa de drones militares de la dictadura cubana](https://www.infobae.com/america/america-latina/2026/05/23/como-es-el-programa-de-drones-militares-de-la-dictadura-cubana/) — 23 May · review drawing on elTOQUE and Axios · a photo caption claims Shahed-136 drones, which its own text says is unproven (infobaedrones)
+
+126. Radio Rebelde · [Visita Díaz-Canel Empresa Militar Industrial Granma](https://www.radiorebelde.cu/visita-diaz-canel-empresa-militar-industrial-granma-13042026/) — 13 April · Cuban state radio (rebeldeplant)
+
+127. Reuters via Yahoo News · [US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats](https://uk.news.yahoo.com/us-hit-cuban-military-plant-184100633.html) — 28 December dateline · reporting from Havana (reutersplant)
+
+128. Defense One · [Can Trump bomb away Cuba’s drone ambitions?](https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/) — 28 December · traces the source behind the State Department claim (defenseone)
+
+129. The Jerusalem Post · [Cuba weighing attacks on US soil, Caribbean assets with drones from Russia, Iran - report](https://www.jpost.com/international/article-896488) — 17 May · summary of the Axios story · the link given in the State Department report (jpostaxios)
+
+130. Ukrainska Pravda via Yahoo News · [CNN: Cuban-made drones are rudimentary, amateur-level systems](https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html) — 28 December, 23:06 UTC · secondary account of CNN reporting based on anonymous sources; CNN’s original could not be opened (cnndrones)
 
 ## Media ledger
 
