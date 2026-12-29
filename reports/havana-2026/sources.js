@@ -832,5 +832,35 @@ const S = {
     "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
     "6 December · Ratcliffe’s public remarks about the May visit",
     "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana"
+  ],
+  "twzdrones": [
+    "The War Zone",
+    "Were Cuba’s Drones Really A Threat?",
+    "28 December, 21:59 UTC · photo-by-photo technical analysis · relays Fabian Hinz, Spencer Faragasso and H I Sutton",
+    "https://www.twz.com/news-features/were-cubas-drones-really-a-threat"
+  ],
+  "dronexlphotos": [
+    "DroneXL",
+    "U.S. Strikes Havana to Destroy Drones: What the Released Photos Show",
+    "28 December · drone trade site · which officials posted which photos, and what they omit",
+    "https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/"
+  ],
+  "dronexlrange": [
+    "DroneXL",
+    "Cuba’s Hobby Drone Can Reach U.S., Luckey Says. Most Estimates Say No",
+    "29 December, 15:10 UTC · after this report’s general cutoff · compares published range estimates",
+    "https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/"
+  ],
+  "clashphotos": [
+    "Clash Report",
+    "Trump Posts 10 Images of Alleged Cuban Drones, Vessels Before Havana Strike",
+    "28 December · describes the labels and the timing of the posts",
+    "https://clashreport.com/defense/articles/trump-posts-10-images-of-alleged-cuban-drones-vessels-before-havana-strike-sm5ncsw6sy"
+  ],
+  "trumpphotos": [
+    "Trump’s Truth",
+    "Archive of Donald Trump’s Truth Social posts",
+    "28 December, 07:05–07:08 UTC · third-party archive of the original image posts",
+    "https://www.trumpstruth.org/statuses/44108"
   ]
 };

@@ -34,6 +34,12 @@ Three entries were added: shipyard (April 13), droneorigins and seadrones. The r
 
 Next leads: elTOQUE's original drone article, the CNN original, the Washington Post identification of the orange aircraft, and Granma's 2018 coverage of the shipyard.
 
+## Released photo carousel · December 29
+
+U.S. officials posted eleven distinct images on December 28. Trump posted all eleven: ten separate posts at 02:05–02:07 Eastern, then one with his statement at 02:08. Rubio and Hegseth each reposted four. No other official images were found, but the White House, Pentagon and Southern Command accounts could not be listed, so check again. The set lives in `released` in photos.js, in carousel order, with sourced notes for each photo. `galleries` says which entries get a carousel: evidence has all eleven, seadrones the seven naval ones. Any released photo opened elsewhere can flip through the full set in its pop-up.
+
+Five of the eleven are listed as public domain on Commons. The other six are marked `gov`: official releases whose author is unknown, so their public domain status is unconfirmed. Room matches described as "our own comparison" are ours, not sourced. The DroneXL range article is from 15:10 UTC on December 29, after the general cutoff, and says so in its source note.
+
 ## Drone range map · December 29
 
 The evidence entry has its own regional map. jump() sets exhibit to 'ranges'; atlas() clears it. drawRanges() in map.js draws true-scale rings of 20 miles (Hann, Skywalker X8) and 62 miles (Bendett) around the shipyard, with outline only and no shading, plus a line to Key West and three notes. The usual pulsing halo is hidden there because it looks like a range ring. "About 103 miles" and "about 500 miles" are great-circle measurements made here, not sourced figures; the familiar 90 miles is from the nearest part of Cuba. The interaction test checks label collisions at seven widths.

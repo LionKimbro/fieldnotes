@@ -52,11 +52,42 @@ function photoButton(k){
  const [caption,,,,at]=photos[k]
  return '<button class="photo '+(people[k]?'portrait':'')+'" data-photo="'+k+'" title="About this photo"><img src="assets/'+k+'.webp" alt="'+esc(caption)+'"'+(at?' style="object-position:'+at+'"':'')+'><span class="caption">'+caption+'<span>⤢</span></span></button>'
 }
+// A set of photos shares one frame. Arrows flip through it, and the photo opens the notes.
+let shown='',shownFor=''
+function photoSet(k){
+ return view==='Timeline'&&galleries[ev.id]?.includes(k)?galleries[ev.id]:released[k]?Object.keys(released):[k]
+}
+function flipButtons(list,k){
+ return '<button class="flip back" data-flip="-1" aria-label="Previous photo">‹</button><button class="flip next" data-flip="1" aria-label="Next photo">›</button><span class="count">'+(list.indexOf(k)+1)+' / '+list.length+'</span>'
+}
+function photoFrame(k){
+ const list=galleries[ev.id]
+ if(!list)return photoButton(k)
+ if(shownFor!==ev.id||!list.includes(shown)){shown=k;shownFor=ev.id}
+ return '<div class="gallery" role="group" aria-label="Photos released by U.S. officials">'+photoButton(shown)+flipButtons(list,shown)+'</div>'
+}
+function photoNotes(k){
+ const list=photoSet(k),many=list.length>1
+ const picture='<img class="full" src="assets/'+k+'.webp" alt="'+esc(photos[k][0])+'">'
+ modal('<h3>About this photo</h3>'+(many?'<div class="gallery stage" data-showing="'+k+'">'+picture+flipButtons(list,k)+'</div>':'<p>'+picture+'</p>')+'<p>'+photoCredit(k)+'</p>'+aircraftReading('',k)+(released[k]?released[k].map(t=>'<p>'+cite(t)+'</p>').join(''):'')+placeGuide(photoSites[k]||[],false)+(released[k]?'':'<p>'+(photos[k][3]||'Archive photograph for context. It does not show the event described.')+'</p>'),true)
+}
+function flip(by,from){
+ const open=from.closest('dialog'),current=open?from.dataset.showing:shown,list=photoSet(current)
+ const k=list[(list.indexOf(current)+by+list.length)%list.length]
+ const button=document.activeElement?.dataset?.flip
+ if(galleries[ev.id]?.includes(k)&&view==='Timeline'){
+  shown=k;shownFor=ev.id
+  const frame=$('#focus .gallery');if(frame)frame.outerHTML=photoFrame(k)
+ }
+ if(open)photoNotes(k)
+ if(button)(open?dialog:$('#focus')).querySelector('[data-flip="'+button+'"]')?.focus({preventScroll:true})
+ for(const n of [1,-1])new Image().src='assets/'+list[(list.indexOf(k)+n+list.length)%list.length]+'.webp'
+}
 function focus(){
  let k=ev.image
  let time=stamp(ev,true)
  const seen=new Set(),content=ev.title+' '+ev.copy.join(' ')
- $('#focus').innerHTML='<div class="fade"><div class="meta"><span>'+time+'</span><span class="tag '+(/claim|question|assessment|Interpretation/i.test(ev.status)?'caution':'')+'">'+ev.status+'</span></div><h2>'+ev.title+'</h2>'+photoButton(k)+ev.copy.map(t=>'<p>'+cite(lifeLinks(t,seen))+'</p>').join('')+aircraftReading(content,k)+bombReading(content)+eventGeography(ev,content)+otherReading(content)+'</div>'
+ $('#focus').innerHTML='<div class="fade"><div class="meta"><span>'+time+'</span><span class="tag '+(/claim|question|assessment|Interpretation/i.test(ev.status)?'caution':'')+'">'+ev.status+'</span></div><h2>'+ev.title+'</h2>'+photoFrame(k)+ev.copy.map(t=>'<p>'+cite(lifeLinks(t,seen))+'</p>').join('')+aircraftReading(content,k)+bombReading(content)+eventGeography(ev,content)+otherReading(content)+'</div>'
  $('#context').innerHTML='<div><h3>Connected events</h3>'+Object.entries(ev.links).map(([key,val])=>row(byId(key),val)).join('')+'</div><div><h3>'+(ev.people.length?'People involved':'Places')+'</h3>'+(ev.people.length?ev.people.map(face):ev.places.map(locationButton)).join('')+'</div>'
 }
 function stop(){clearInterval(timer);timer=null;$('#play').innerHTML='▶';$('#play').setAttribute('aria-label','Play timeline')}
@@ -108,10 +139,10 @@ function profiles(){
 }
 function photoCredit(k){
  let [n,who,l]=photos[k]
- return '<a href="'+photoURLs[k]+'"'+ext+'>'+n+' ↗</a> · '+who+' · '+(l==='cc0'?'<a href="https://creativecommons.org/publicdomain/zero/1.0/"'+ext+'>CC0</a>':l?'<a href="https://creativecommons.org/licenses/'+l+'/"'+ext+'>CC '+l.toUpperCase().replace('/',' ')+'</a>':'Public domain')
+ return '<a href="'+photoURLs[k]+'"'+ext+'>'+n+' ↗</a> · '+who+' · '+(l==='cc0'?'<a href="https://creativecommons.org/publicdomain/zero/1.0/"'+ext+'>CC0</a>':l==='gov'?'Released by the U.S. government; author unknown':l?'<a href="https://creativecommons.org/licenses/'+l+'/"'+ext+'>CC '+l.toUpperCase().replace('/',' ')+'</a>':'Public domain')
 }
 function sources(){
- $('#directory').innerHTML='<h2>Sources & method</h2><div class="notes"><p>Reporting through 29 December 2026, 13:11 UTC. Each numbered link identifies the evidence for the preceding text. Accounts of the same briefing, official statement or image release share one underlying source. Official statements document the position of their authors. Access limitations, republications and indexed material are noted in the source descriptions.</p><p>Spanish-language material is summarized in English and linked to the original publication where available. Dates marked Reporting or Analysis are publication or assessment dates.</p><p>'+cite('The three timed entries use Havana time (UTC−4). Cuba canceled the fall clock change. U.S. Eastern was UTC−5. Untimed entries are grouped by date and topic, with no precise order implied.[tz re air]')+'</p><p>Horizontal distance measures elapsed time. At close zoom, entries without clock times appear beside the scale. Fades are editorial estimates of approximate periods. Arrows show a direct step or response. The connected events list also includes context. Encyclopedia links are background reading only. Photos show the people, places, equipment or conditions an entry describes, and each caption gives the date. Entries without a fitting photo have none. Map markers show approximate areas.</p></div><div class="filter"><input id="search" type="search" aria-label="Search sources" placeholder="Search sources, claims or events"><span id="count"></span></div><div id="results"></div><div class="notes"><h3>Photography & maps</h3><p>Images from Wikimedia Commons, resized and displayed with editorial crops. Each retains the license linked below. Pictures released by U.S. officials are labeled as such. Their public domain status is as listed on Commons, and their original photographers are unknown. No photograph here shows the attack or its damage.</p>'+Object.keys(photos).map(k=>'<p>'+photoCredit(k)+'</p>').join('')+'<p>Harbor streets © <a href="https://www.openstreetmap.org/copyright"'+ext+'>OpenStreetMap contributors</a> via <a href="https://openfreemap.org/"'+ext+'>OpenFreeMap</a> and OpenMapTiles. Country boundaries from <a href="https://www.naturalearthdata.com/"'+ext+'>Natural Earth</a> via world-atlas. D3 and TopoJSON render the geography.</p></div>'
+ $('#directory').innerHTML='<h2>Sources & method</h2><div class="notes"><p>Reporting through 29 December 2026, 13:11 UTC. Each numbered link identifies the evidence for the preceding text. Accounts of the same briefing, official statement or image release share one underlying source. Official statements document the position of their authors. Access limitations, republications and indexed material are noted in the source descriptions. The notes on the released drone photos also use one article from 15:10 UTC that day.</p><p>Spanish-language material is summarized in English and linked to the original publication where available. Dates marked Reporting or Analysis are publication or assessment dates.</p><p>'+cite('The three timed entries use Havana time (UTC−4). Cuba canceled the fall clock change. U.S. Eastern was UTC−5. Untimed entries are grouped by date and topic, with no precise order implied.[tz re air]')+'</p><p>Horizontal distance measures elapsed time. At close zoom, entries without clock times appear beside the scale. Fades are editorial estimates of approximate periods. Arrows show a direct step or response. The connected events list also includes context. Encyclopedia links are background reading only. Photos show the people, places, equipment or conditions an entry describes, and each caption gives the date. Entries without a fitting photo have none. Map markers show approximate areas.</p></div><div class="filter"><input id="search" type="search" aria-label="Search sources" placeholder="Search sources, claims or events"><span id="count"></span></div><div id="results"></div><div class="notes"><h3>Photography & maps</h3><p>Images from Wikimedia Commons, resized and displayed with editorial crops. Each retains the license linked below. Pictures released by U.S. officials are labeled as such. Their original photographers are unknown. Some are listed as public domain on Commons; the others are shown as official government releases, and that status is unconfirmed. No photograph here shows the attack or its damage.</p>'+Object.keys(photos).map(k=>'<p>'+photoCredit(k)+'</p>').join('')+'<p>Harbor streets © <a href="https://www.openstreetmap.org/copyright"'+ext+'>OpenStreetMap contributors</a> via <a href="https://openfreemap.org/"'+ext+'>OpenFreeMap</a> and OpenMapTiles. Country boundaries from <a href="https://www.naturalearthdata.com/"'+ext+'>Natural Earth</a> via world-atlas. D3 and TopoJSON render the geography.</p></div>'
  $('#search').oninput=results;results()
 }
 function results(){
@@ -159,7 +190,8 @@ document.addEventListener('click',e=>{
  if(d.go){const up=b.closest('#context,.mapList,dialog');jump(d.go);if(up||innerWidth<801)$('#timeline').scrollIntoView({block:'start'})}
  if(d.view){switchView(d.view);scrollTo(0,0)}
  if(d.person)person(d.person)
- if(d.photo)modal('<h3>About this photo</h3><p><img class="full" src="assets/'+d.photo+'.webp" alt="'+photos[d.photo][0]+'"></p><p>'+photoCredit(d.photo)+'</p>'+aircraftReading('',d.photo)+placeGuide(photoSites[d.photo]||[],false)+'<p>'+(photos[d.photo][3]||'Archive photograph for context. It does not show the event described.')+'</p>',true)
+ if(d.photo)photoNotes(d.photo)
+ if(d.flip)flip(+d.flip,b.closest('.gallery'))
  if(d.range!==undefined)chooseRange(+d.range)
  if(d.step){stop();step(+d.step)}
  if(d.track){only=only===d.track?'':d.track;rail()}
@@ -174,9 +206,19 @@ document.addEventListener('click',e=>{
  }
 })
 document.addEventListener('keydown',e=>{
+ const frame=dialog.open?dialog.querySelector('.gallery'):e.target.closest?.('#focus .gallery')
+ if(frame&&['ArrowLeft','ArrowRight'].includes(e.key)&&!e.altKey&&!e.ctrlKey){e.preventDefault();flip(e.key==='ArrowLeft'?-1:1,frame);return}
  if(dialog.open||view!=='Timeline'||e.target.matches('input,select')||e.altKey||e.ctrlKey)return
  if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();stop();step(e.key==='ArrowLeft'?-1:1)}
 })
+// Swipe sideways on touch screens.
+let touch=null
+document.addEventListener('touchstart',e=>{const frame=e.target.closest('.gallery');touch=frame&&e.touches.length===1?[frame,e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true})
+document.addEventListener('touchend',e=>{
+ if(!touch)return
+ const [frame,x,y]=touch,dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;touch=null
+ if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5&&frame.isConnected){e.preventDefault();flip(dx<0?1:-1,frame)}
+},{passive:false})
 $('#center').innerHTML=svg('M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15M12 9A3 3 0 1 1 11.99 9')
 function showRoute(){
  const key=location.hash.slice(1)

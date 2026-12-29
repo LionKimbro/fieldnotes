@@ -195,7 +195,7 @@ const {chromium} = require('../.work/node_modules/playwright-core')
       await img.decode().catch(()=>bad.push('Broken photo '+e.id))
       if(!$('#focus .caption').textContent.includes(photos[e.image][0])||!photoURLs[e.image])bad.push('Caption '+e.id)
     }
-    for(const k of Object.keys(photos))if(!people[k]&&!events.some(e=>e.image===k))bad.push('Unused photo '+k)
+    for(const k of Object.keys(photos))if(!people[k]&&!released[k]&&!events.some(e=>e.image===k))bad.push('Unused photo '+k)
     return bad
   })
   assert.deepEqual(pictures,[])

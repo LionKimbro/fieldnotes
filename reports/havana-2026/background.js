@@ -75,7 +75,7 @@ const eventSites={
   evidence:harborSites
 }
 const photoSites={
-  cia:['hav'],oxygen:['hav'],prices:['hav'],hulls:['hav'],recon:['Havana Bay','hav'],
+  cia:['hav'],oxygen:['hav'],prices:['hav'],hulls:['Havana Bay','hav'],recon:['Havana Bay','hav'],surface:['Havana Bay','hav'],
   port:['Havana Bay','hav'],harbor:['Havana Bay','hav'],
   base:['Guantánamo naval base','gtmo'],
   capitol:['U.S. Capitol','dc']

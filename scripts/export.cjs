@@ -1,7 +1,7 @@
 // Run from repo root with Node. The report itself needs no server or dependencies.
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path')
 process.chdir(path.join(__dirname,'../reports/havana-2026'))
-const {events,people,S,photos,photoURLs}=vm.runInNewContext(['sources','events','photos'].map(n=>fs.readFileSync(n+'.js','utf8')).join('\n')+'\n;({events,people,S,photos,photoURLs})')
+const {events,people,S,photos,photoURLs,released}=vm.runInNewContext(['sources','events','photos'].map(n=>fs.readFileSync(n+'.js','utf8')).join('\n')+'\n;({events,people,S,photos,photoURLs,released})')
 function cited(t){
  return t.replace(/\[([a-z ]+)\]/g,(_,keys)=>' '+keys.split(' ').map(k=>'['+S[k][0]+']('+S[k][3]+')').join(' · '))
 }
@@ -18,7 +18,8 @@ md+='\n## Roles\n'
 for(let [who,role,t] of Object.values(people))md+='\n**'+who+'** · '+role+'\n\n'+cited(t)+'\n'
 md+='\n## Source index\n'
 Object.entries(S).forEach(([id,[org,t,n,url]],i)=>md+='\n'+(i+1)+'. '+org+' · ['+t+']('+url+') — '+n+' ('+id+')\n')
+for(const id of Object.keys(released))if(!photos[id]||!photoURLs[id]||!fs.existsSync('assets/'+id+'.webp'))throw Error(id)
 md+='\n## Media ledger\n\nResized WebP with CSS crops. No strike footage.\n'
-for(let [id,[t,a,l,note]] of Object.entries(photos))md+='\n- ['+t+']('+photoURLs[id]+') · '+a+' · '+(l==='cc0'?'[CC0](https://creativecommons.org/publicdomain/zero/1.0/)':l?'[CC '+l+'](https://creativecommons.org/licenses/'+l+'/)':'Public domain')+(note?'\n  '+note:'')+'\n'
+for(let [id,[t,a,l,note]] of Object.entries(photos))md+='\n- ['+t+']('+photoURLs[id]+') · '+a+' · '+(l==='cc0'?'[CC0](https://creativecommons.org/publicdomain/zero/1.0/)':l==='gov'?'U.S. government release, author unknown':l?'[CC '+l+'](https://creativecommons.org/licenses/'+l+'/)':'Public domain')+(note?'\n  '+note:'')+(released[id]?'\n  '+cited(released[id].join(' ')):'')+'\n'
 fs.writeFileSync('research/LEDGER.md',md)
 console.log(events.length+' events, '+Object.keys(S).length+' sources')

@@ -60,6 +60,17 @@ button.place.big:hover{color:#ffdacc;text-decoration:underline}
 @container(max-width:559px){
  .range-label{font-size:10px}.range-label b{font-size:11px}.range-place{font-size:10px;padding:3px 6px}
  .range-note{font-size:10.5px;width:calc(50% - 12px)}
- .range-note.launch{left:8px;right:auto;top:auto;bottom:100px;width:calc(50% - 12px)}
+ .range-note.launch{left:8px;right:auto;top:auto;bottom:114px;width:calc(50% - 12px)}
  .range-note.caveat{left:8px;right:8px;bottom:24px;width:auto}
 }
+/* Photo carousel, in the entry and in its pop-up. */
+.gallery{position:relative;touch-action:pan-y}
+#focus .gallery .photo{height:clamp(150px,23vh,235px)}
+.flip{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:54px;border-radius:5px;background:#0b1f2bb8;color:#fff;font:34px/1 Georgia,serif;padding:0 0 6px;z-index:2}
+.flip:hover,.flip:focus-visible{background:#0b1f2b}
+.flip:focus-visible{outline:3px solid #ffc46b;outline-offset:1px}
+.flip.back{left:8px}.flip.next{right:8px}
+.gallery .count{position:absolute;top:8px;right:8px;padding:2px 8px;border-radius:10px;background:#0b1f2bcc;color:#fff;font:11px/1.5 var(--mono);pointer-events:none}
+.gallery.stage{height:min(54vh,560px);background:#0f2532;border-radius:5px;overflow:hidden;margin-top:14px}
+.gallery.stage img.full{width:100%;height:100%;max-height:none;object-fit:contain}
+@media(max-width:640px){#focus .gallery .photo{height:200px}.gallery.stage{height:min(42vh,330px)}.flip{width:34px;height:48px}}

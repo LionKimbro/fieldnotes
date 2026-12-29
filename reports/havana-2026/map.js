@@ -68,7 +68,7 @@ function drawRanges(p,path,label,W,H){
  const note=(cls,style,body)=>'<div class="range-note '+cls+'" style="'+style+'">'+body+'</div>'
  return note('launch','','<b>Note</b> Drones could launch from elsewhere on the coast, or from boats, which would extend their reach.')+
   (inside?note('base','right:'+box.right+'px;top:'+box.top+'px','<b>Guantánamo Bay</b> About 500 miles from Havana, but on the island itself. A drone launched nearby could reach the U.S. base. Several analysts called it a more realistic target than Florida.'):'')+
-  note('caveat','','Estimates for the small drones in the released photos. The rings are not flight paths or known launch sites. Carrying explosives would shorten the range.')
+  note('caveat','','Two estimates for the small drones in the released photos. A few others reach past Key West. The rings are not flight paths or known launch sites. Explosives would shorten the range.')
 }
 function draw(){
  const W=canvas.clientWidth,H=canvas.clientHeight
