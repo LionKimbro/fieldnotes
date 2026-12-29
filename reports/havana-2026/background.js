@@ -75,9 +75,10 @@ const eventSites={
   evidence:harborSites
 }
 const photoSites={
-  city:['hav'],port:['Havana Bay','hav'],harbor:['Havana Bay','hav'],
-  base:['Guantánamo naval base','gtmo'],caracas:['caracas','Venezuela'],
-  palace:['Palace of the Revolution','hav'],capitol:['U.S. Capitol','dc']
+  cia:['hav'],oxygen:['hav'],prices:['hav'],hulls:['hav'],recon:['Havana Bay','hav'],
+  port:['Havana Bay','hav'],harbor:['Havana Bay','hav'],
+  base:['Guantánamo naval base','gtmo'],
+  capitol:['U.S. Capitol','dc']
 }
 function placeGuide(keys,allowMap=true){
   const unique=[...new Set(keys)]

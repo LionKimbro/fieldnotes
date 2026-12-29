@@ -153,6 +153,52 @@ const {chromium} = require('../.work/node_modules/playwright-core')
     }).join(' / ')
   })
   if(thread)throw Error('Missing oil thread arrows: '+thread)
+  // Same-day entries stay in context: pairs show at once, larger groups open in place.
+  await go(2)
+  await p.waitForSelector('#rail [aria-expanded=false]')
+  const week=()=>p.evaluate(()=>[leftTime,span,$('#rail').offsetHeight])
+  const [from,length,tall]=await week()
+  for(const id of ['dec22','senatefuel','break','un','damage','flights'])assert.equal(await p.locator('#rail [data-go="'+id+'"]').count(),1,id)
+  await p.click('#rail [aria-expanded=false]')
+  const after=await week()
+  assert.deepEqual(after.slice(0,2),[from,length],'opening a group must not zoom')
+  assert.ok(after[2]>tall)
+  for(const id of ['case','congress','evidence'])assert.ok(await p.locator('#rail [data-go="'+id+'"]').isVisible(),id)
+  const aligned=await p.evaluate(()=>{
+    const lanes=all('#rail .lane').map(e=>Math.round(e.getBoundingClientRect().top)),names=all('#tracks [data-track]').map(e=>Math.round(e.getBoundingClientRect().top))
+    const boxes=all('#rail .moment').map(e=>e.getBoundingClientRect()),rail=$('#rail').getBoundingClientRect()
+    const clash=boxes.some((a,i)=>a.right>rail.right+1||a.left<rail.left-1||boxes.some((b,j)=>j<i&&a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top))
+    return lanes.every((y,i)=>Math.abs(y-names[i])<2)&&!clash
+  })
+  assert.ok(aligned,'track names and cards must line up with an open group')
+  await p.click('#rail [data-go="evidence"]')
+  assert.equal(await p.evaluate(()=>ev.id),'evidence')
+  assert.equal(await p.locator('#rail [aria-expanded=true]').count(),1)
+  await p.keyboard.press('Escape')
+  await p.click('#rail [aria-expanded=true]')
+  assert.equal((await week())[2],tall)
+  await p.setViewportSize({width:390,height:844})
+  await go(2)
+  const phone=await week()
+  await p.locator('#rail [aria-expanded]').click()
+  assert.deepEqual(await week(),phone)
+  assert.ok(await p.locator('#members [data-go="congress"]').isVisible())
+  await p.setViewportSize({width:1410,height:970})
+  // Every photo loads, has a caption and a note where needed, and none is generic filler.
+  const pictures=await p.evaluate(async()=>{
+    const bad=[]
+    for(const e of events){
+      jump(e.id)
+      const img=$('#focus .photo img')
+      if(!!img!==!!e.image){bad.push('Photo mismatch '+e.id);continue}
+      if(!img)continue
+      await img.decode().catch(()=>bad.push('Broken photo '+e.id))
+      if(!$('#focus .caption').textContent.includes(photos[e.image][0])||!photoURLs[e.image])bad.push('Caption '+e.id)
+    }
+    for(const k of Object.keys(photos))if(!people[k]&&!events.some(e=>e.image===k))bad.push('Unused photo '+k)
+    return bad
+  })
+  assert.deepEqual(pictures,[])
   console.log('Passed calendar guides, mobile scrolling, all five scales at eight widths, time ratio, arrows, drill-down, clock, wheel, zoom, profiles, tooltip, '+checks+' background subjects and all event selections.')
  } finally {await browser.close()}
 })()

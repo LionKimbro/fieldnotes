@@ -34,6 +34,16 @@ Three entries were added: shipyard (April 13), droneorigins and seadrones. The r
 
 Next leads: elTOQUE's original drone article, the CNN original, the Washington Post identification of the orange aircraft, and Granma's 2018 coverage of the shipyard.
 
+## Photographs and same-day groups · December 29
+
+Photos must match their entry. New ones are public domain or CC0 only; no AP, Reuters, AFP or other paid material. The generic Havana waterfront, Palace of the Revolution and Caracas photos were removed. An entry with no fitting photo has an empty image field and shows none, which currently includes most civilian entries. photos.js holds the caption, credit, license, a note on what the photo does and does not show, and a focal point.
+
+Check a Commons license before trusting it. "Facility damaged by the 2026 United States attack on Cuba.png" is labeled public domain but appears to be AP's (deletion request open). "Caracas Helicopter 2026.jpg" is labeled CC0 but carries a Reuters caption. Neither is used. The drone, hull and reconnaissance pictures were posted by U.S. officials; their photographers are unknown, so their public domain status rests on the Commons listing. The blackout pairs in night.webp and nighttwo.webp are CIRA/NOAA stills placed side by side with dates added. Still missing: strike damage, protests in Cuba, waste and fuel lines. CC0 photos of December 28 protests abroad (Paris, Barcelona, Los Angeles) are on Commons if an entry on them is added.
+
+The ciavisit entry is dated May 14, per AP and ABC. The Commons page for its photo says May 15.
+
+In the timeline, inseparable() finds groups that share one date and have no clock times. Two such entries are drawn as a stacked pair. Three or more open inside their track, tracked by the opened variable, and add height to that track. Below 720px the list appears under the chart instead. All other groups still zoom.
+
 ## Oil supply thread · December 29
 
 directLinks now runs caracas → ultimatum → energy → ration. The arrows mean that the raid cut off Venezuelan oil, Trump announced that no more would follow, the order pressed the remaining suppliers, and Cuba rationed fuel. They do not claim the raid was the stated reason for the order; no source found says so. Supplier shares conflict (Reuters and the Financial Times) and both are given. Hovering over the raid also traces everything downstream of energy.

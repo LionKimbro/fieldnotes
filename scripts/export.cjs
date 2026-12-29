@@ -7,7 +7,7 @@ function cited(t){
 }
 let md='# Research ledger · 29 December 2026\n\nReporting cutoff: 13:11 UTC. Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Dates marked Reporting or Analysis identify publication or assessment. Cross-links are editorial.\n'
 for(const e of events){
- if(!photos[e.image]||!fs.existsSync('assets/'+e.image+'.webp'))throw Error(e.image)
+ if(e.image&&(!photos[e.image]||!fs.existsSync('assets/'+e.image+'.webp')))throw Error(e.image)
  md+='\n## '+e.date+' '+e.clock+' — '+e.title+'\n\n'+e.status+' · '+e.track+' · '+e.id+'\n\n'+e.copy.map(cited).join('\n\n')+'\n\n'
  for(let [id,why] of Object.entries(e.links)){
  let target=events.find(x=>x.id===id)
@@ -19,6 +19,6 @@ for(let [who,role,t] of Object.values(people))md+='\n**'+who+'** · '+role+'\n\n
 md+='\n## Source index\n'
 Object.entries(S).forEach(([id,[org,t,n,url]],i)=>md+='\n'+(i+1)+'. '+org+' · ['+t+']('+url+') — '+n+' ('+id+')\n')
 md+='\n## Media ledger\n\nResized WebP with CSS crops. No strike footage.\n'
-for(let [id,[t,a,l]] of Object.entries(photos))md+='\n- ['+t+']('+photoURLs[id]+') · '+a+' · '+(l?'[CC '+l+'](https://creativecommons.org/licenses/'+l+'/)':'Public domain')+'\n'
+for(let [id,[t,a,l,note]] of Object.entries(photos))md+='\n- ['+t+']('+photoURLs[id]+') · '+a+' · '+(l==='cc0'?'[CC0](https://creativecommons.org/publicdomain/zero/1.0/)':l?'[CC '+l+'](https://creativecommons.org/licenses/'+l+'/)':'Public domain')+(note?'\n  '+note:'')+'\n'
 fs.writeFileSync('research/LEDGER.md',md)
 console.log(events.length+' events, '+Object.keys(S).length+' sources')

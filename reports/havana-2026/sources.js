@@ -814,5 +814,23 @@ const S = {
     "Trump threatens tariffs on countries supplying Cuba with much-needed oil",
     "30 January · the order, the Venezuelan cutoff and supplier shares from the Financial Times",
     "https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil"
+  ],
+  "ciavisitap": [
+    "AP via Chattanooga Times Free Press",
+    "CIA Director John Ratcliffe met with Raul Castro’s grandson in Havana, US and Cuban officials say",
+    "15 May · corrected version, with U.S. and Cuban accounts of the meeting",
+    "https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/"
+  ],
+  "ciavisitabc": [
+    "ABC News",
+    "CIA Director John Ratcliffe meets with top Cuban officials in Havana",
+    "14 May · CIA official’s statement and the Cuban government’s response",
+    "https://abcnews.com/International/cia-director-john-ratcliffe-meets-top-cuban-officials/story?id=132981976"
+  ],
+  "ciawarning": [
+    "Fox News",
+    "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+    "6 December · Ratcliffe’s public remarks about the May visit",
+    "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana"
   ]
 };

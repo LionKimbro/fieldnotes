@@ -118,7 +118,7 @@ function initTopics(){
     showTopic()
   })
 }
-const laneHeight=63
+const laneHeight=63,memberStep=28
 const exact = e=>e.clock.includes(':')
 const periods = {
   build: [0,2*DAY,false,'25–26 Dec'],
@@ -138,8 +138,13 @@ const midpoint=e=>interval(e).reduce((a,b)=>(a+b)/2)
 const fmt=(t,pattern)=>d3.utcFormat(pattern)(new Date(t*60000))
 const limit=(n,a,b)=>Math.min(b,Math.max(a,n))
 let leftTime, span, preset, dragging
+// The group unfolded in its track, as comma-separated event ids.
+let opened=''
+// Zooming can only separate entries by date or clock time. These have neither.
+const inseparable=list=>list.every(e=>e.date===list[0].date&&!exact(e))
 function setWindow(start,width,index=-1){
   $('#members').hidden=true
+  if(width!==span)opened=''
   span=limit(width,minSpan,storySpan)
   leftTime=limit(start,storyStart,storyEnd-span)
   preset=span===storySpan?0:index
@@ -202,13 +207,24 @@ function groupLabel(list){
 function openGroup(ids){
   const list=ids.split(',').map(byId)
   const measured=list.filter(exact)
-  const showMembers=()=>{
-    if(!list.includes(ev))jump((list.find(e=>inView(e)&&e.tags.includes(topic))||list.find(inView)||list[0]).id)
+  const listMembers=()=>{
     const el=$('#members')
     el.hidden=false
     el.innerHTML='<span class="small">In this group</span>'+list.map(e=>'<button data-go="'+e.id+'" class="'+(e===ev?'current':'')+'">'+eventDate(e)+' · '+e.short+'</button>').join('')+'<button data-dismiss="1" aria-label="Close group">×</button>'
     showTopic()
+  }
+  const showMembers=()=>{
+    if(!list.includes(ev))jump((list.find(e=>inView(e)&&e.tags.includes(topic))||list.find(inView)||list[0]).id)
+    listMembers()
     followSelection()
+  }
+  // Keep the surrounding dates in view. Small screens list the group below.
+  if(inseparable(list)){
+    if(innerWidth<=720){listMembers();return}
+    opened=opened===ids?'':ids
+    drawTimeline()
+    $('#rail [data-group="'+ids+'"]')?.focus({preventScroll:true})
+    return
   }
   if(measured.length>=2){
     if(span>54){chooseRange(nightIndex);showMembers();return}
@@ -222,20 +238,17 @@ function openGroup(ids){
     showMembers()
     return
   }
-  if(end-start===DAY&&span>2*DAY){
-    timeZoom(DAY,start+DAY/2)
-    showMembers()
-    return
-  }
   modal('<div class="kicker">'+list[0].track+' · '+stamp(list[0]).split(' · ')[0]+'</div><h2>'+groupLabel(list)+'</h2><p>These entries share a reporting window. Their order here does not establish precise timing.</p>'+list.map(e=>row(e,e.clock||eventDate(e))).join(''))
 }
 function groupItems(items,x,w,cardW){
   // Group only within a lane. A common timestamp never becomes two different times.
+  // Beyond two days, an approximate hour would only pull neighboring dates together.
+  const place=e=>span>2*DAY&&periods[e.id]?.[2]?day(e.date)+DAY/2:midpoint(e)
   const groups=[]
-  for(const e of items.slice().sort((a,b)=>midpoint(a)-midpoint(b))){
-    const center=limit(x(midpoint(e)),cardW/2+5,w-cardW/2-5)
+  for(const e of items.slice().sort((a,b)=>place(a)-place(b))){
+    const center=limit(x(place(e)),cardW/2+5,w-cardW/2-5)
     const prev=groups.at(-1)
-    if(prev&&center-prev.center<cardW+10){
+    if(prev&&center-prev.center<cardW+6){
       prev.list.push(e)
       prev.center=(prev.first+center)/2
     }else groups.push({list:[e],first:center,center})
@@ -320,8 +333,19 @@ function drawTimeline(){
   const fullStory=span===storySpan
   const headerHeight=52
   el.parentElement.style.setProperty('--axis-height',headerHeight+'px')
-  const h=headerHeight+laneHeight*lanes.length
   const x=t=>(t-leftTime)*w/span
+  // An unfolded group adds height to its own track and moves the others down.
+  const openList=opened?opened.split(',').map(byId):[]
+  const rows=[]
+  let h=headerHeight
+  for(const track of lanes){
+    const groups=groupItems(timed.filter(e=>e.track===track),x,w,cardW)
+    const extras=docked.filter(e=>e.track===track)
+    const isOpen=openList.length>2&&[...groups.map(g=>g.list),extras].some(list=>list.map(e=>e.id).join(',')===opened)
+    const height=laneHeight+(isOpen?openList.length*memberStep+7:0)
+    rows.push({track,groups,extras,top:h,height})
+    h+=height
+  }
   const {start,end}=axisWindow()
   const scale=d3.scaleUtc().domain([new Date(start*60000),new Date(end*60000)]).range([0,w])
   const ticks=fullStory ? scale.ticks(d3.utcMonth) :
@@ -343,14 +367,15 @@ function drawTimeline(){
   if(dockW)grid+='<div class="unknown" style="width:'+dockW+'px"><span>'+dockDay+'No exact time</span></div>'
   const labels=lanes.map((key,i)=>{
     const count=events.filter(e=>e.track===key&&inView(e)).length
-    return '<button data-track="'+key+'" aria-pressed="'+(only===key)+'" title="'+(only===key?'Show all tracks':'Show only '+key)+'" style="--track:'+colors[key]+'"><i class="dot"></i>'+key+'<small>'+(only===key?'×':count||'')+'</small></button>'
+    return '<button data-track="'+key+'" aria-pressed="'+(only===key)+'" title="'+(only===key?'Show all tracks':'Show only '+key)+'" style="--track:'+colors[key]+';height:'+rows[i].height+'px"><i class="dot"></i>'+key+'<small>'+(only===key?'×':count||'')+'</small></button>'
   }).join('')
   if($('#tracks').dataset.view!==labels){
     $('#tracks').innerHTML='<button id="allTracks" data-clear="1" title="Show all tracks"><strong id="axis-years"></strong>'+(only?'Show all':'Tracks')+'</button>'+labels
     $('#tracks').dataset.view=labels
   }
   function card(list,mid,y,wide,docked=false,compact=false){
-    const e=list[0],multi=list.length>1,active=list.includes(ev),timedOne=exact(e)&&!multi
+    const ids=list.map(v=>v.id).join(','),opens=list.length>1&&inseparable(list),isOpen=opens&&opened===ids
+    const e=list[0],multi=list.length>1,active=list.includes(ev)&&!isOpen,timedOne=exact(e)&&!multi
     const shown=active?ev:e
     const color=colors[e.track]
     const dates=eventDate(e)+(multi&&e.date!==list.at(-1).date?' – '+eventDate(list.at(-1)):'')
@@ -360,23 +385,29 @@ function drawTimeline(){
     if(approximate)meta=periods[e.id][3]
     if(e.id==='fox'&&close)meta='27 Dec · untimed'
     if(multi&&e.id==='build')meta='25 – '+eventDate(list.at(-1))
-    if(multi&&docked)title=shown.short
+    if(multi&&docked&&!opens)title=shown.short
     if(multi&&e.track==='Military'&&list.some(exact)&&e.date===list.at(-1).date)meta='28 Dec'
-    const key=(multi?'data-group="'+list.map(v=>v.id).join(',')+'"':'data-go="'+e.id+'"')+(approximate?' data-fade="true"':'')
-    const desc=esc((multi?'Explore '+list.length+' events · ':'')+list.map(v=>stamp(v,true)+' — '+v.short).join(' / '))
+    const key=(multi?'data-group="'+ids+'"'+(opens?' aria-expanded="'+isOpen+'"':''):'data-go="'+e.id+'"')+(approximate?' data-fade="true"':'')
+    const desc=esc((multi?(isOpen?'Close ':opens?'Show ':'Explore ')+list.length+' events · ':'')+list.map(v=>stamp(v,true)+' — '+v.short).join(' / '))
     const left=mid-wide/2
-    const box={l:left,r:left+wide,y,mid}
+    const box={l:left,r:left+wide,y,mid,half:compact?12:21}
     if(!multi)positions[e.id]=box
-    else if(list.every(exact)||list.every(v=>v.date<'2026-12-28')){
+    else if(!isOpen&&(list.every(exact)||list.every(v=>v.date<'2026-12-28'))){
       // One target for the whole group. Suppress internal arrows until expanded.
       // Mixed strike-day groups stay unlinked, or their arrows would imply an order.
       for(const item of list)positions[item.id]=box
     }
-    html+='<button '+key+' title="'+desc+'" aria-label="'+desc+'" class="moment '+(multi?'bundle ':'')+(active?'chosen ':'')+(timedOne?'precise ':'')+(docked?'no-clock ':'')+(compact?'thin':'')+'" style="--track:'+color+';left:'+left+'px;top:'+(y-(compact?12:21))+'px;width:'+wide+'px"><small>'+meta+'</small><strong>'+title+'</strong>'+(multi?'<b>'+(docked?'+'+(list.length-1):list.length)+'</b>':'')+'</button>'
+    html+='<button '+key+' title="'+desc+'" aria-label="'+desc+'" class="moment '+(multi?'bundle ':'')+(opens?'opens ':'')+(compact&&!docked&&span>14*DAY?'dated ':'')+(active?'chosen ':'')+(timedOne?'precise ':'')+(docked?'no-clock ':'')+(compact?'thin':'')+'" style="--track:'+color+';left:'+left+'px;top:'+(y-(compact?12:21))+'px;width:'+wide+'px"><small>'+meta+'</small><strong>'+title+'</strong>'+(multi?'<b>'+(docked&&!opens?'+'+(list.length-1):list.length)+'</b>':'')+'</button>'
   }
-  lanes.forEach((k,i)=>{
-    const y=headerHeight+laneHeight*(i+.5)
-    grid+='<div class="lane" style="top:'+(y-laneHeight/2)+'px;--track:'+colors[k]+'"></div>'
+  // Entries under an open group. They sit below the track's other cards.
+  function members(list,mid,y,docked){
+    const wide=docked?dockW-26:176
+    const center=docked?mid:limit(mid,wide/2+5,w-wide/2-5)
+    list.forEach((e,j)=>card([e],center,y+laneHeight/2+10+j*memberStep,wide,docked,true))
+  }
+  rows.forEach(({track:k,groups,extras,top,height})=>{
+    const y=top+laneHeight/2
+    grid+='<div class="lane" style="top:'+top+'px;height:'+height+'px;--track:'+colors[k]+'"></div>'
     const row=timed.filter(e=>e.track===k)
     for(const e of row){
       const [a,b]=interval(e),start=limit(x(a),0,w),end=limit(x(b),0,w)
@@ -390,11 +421,23 @@ function drawTimeline(){
         grid+='<i class="anchor '+(exact(e)?'point':'')+'" data-anchor="'+e.id+'" style="--track:'+colors[k]+';top:'+(y+25)+'px;left:'+anchor+'px;width:'+(!exact(e)?Math.max(3,end-start):7)+'px"></i>'
       }
     }
-    for(const group of groupItems(row,x,w,cardW))card(group.list,group.center,y,cardW)
-    const extras=docked.filter(e=>e.track===k)
+    groups.forEach(({list,center},j)=>{
+      if(list.length===2&&inseparable(list)){
+        // Show a same-day pair at once, as wide as the neighbors allow.
+        const room=[groups[j-1],groups[j+1]].filter(Boolean).map(g=>2*(Math.abs(g.center-center)-cardW/2-6))
+        const wide=limit(Math.min(...room,2*(center-3),2*(w-3-center)),cardW,176)
+        list.forEach((e,n)=>card([e],center,y+(n?10:-16),wide,false,true))
+        return
+      }
+      card(list,center,y,cardW)
+      if(opened===list.map(e=>e.id).join(',')&&height>laneHeight)members(list,center,y,false)
+    })
     if(extras.length===2&&extras[0].date===extras[1].date){
       extras.forEach((e,j)=>card([e],w+dockW/2,y+(j?14:-14),dockW-26,true,true))
-    }else if(extras.length)card(extras,w+dockW/2,y,dockW-26,true)
+    }else if(extras.length){
+      card(extras,w+dockW/2,y,dockW-26,true)
+      if(height>laneHeight&&opened===extras.map(e=>e.id).join(','))members(extras,w+dockW/2,y,true)
+    }
   })
   // Arrows are curated separately from related reading. Branch after release,
   // not after the civilian response. No minute is assigned to the return.
@@ -416,7 +459,7 @@ function drawTimeline(){
       d='M'+first+' '+p.y+' C'+mid+' '+p.y+' '+mid+' '+q.y+' '+last+' '+q.y
     }
     if(stacked){
-      const way=Math.sign(q.y-p.y),x1=Math.max(p.mid,p.r-20),x2=Math.min(q.mid,q.l+20),y1=p.y+way*23,y2=q.y-way*25,bend=(y1+y2)/2
+      const way=Math.sign(q.y-p.y),x1=Math.max(p.mid,p.r-20),x2=Math.min(q.mid,q.l+20),y1=p.y+way*(p.half+2),y2=q.y-way*(q.half+4),bend=(y1+y2)/2
       d='M'+x1+' '+y1+' C'+x1+' '+bend+' '+x2+' '+bend+' '+x2+' '+y2
     }
     const link=' data-from="'+a+'" data-to="'+b+'"'
@@ -482,9 +525,9 @@ function initTimeline(){
     if(d.group){stop();openGroup(d.group)}
     if(d.scale){scaleAroundSelection(span*(d.scale==='in' ? .5 : 2));followSelection()}
     if(d.pan)moveWindow(leftTime+Number(d.pan)*span*.65)
-    if((d.group||d.scale||d.range!==undefined)&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    if(((d.group&&!b.hasAttribute('aria-expanded'))||d.scale||d.range!==undefined)&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
       railEl.animate([{opacity:.45,transform:'scaleX(.985)'},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'})
     }
   })
-  $('#how').onclick=()=>modal('<div class="kicker">Timeline guide</div><h2>Reading the tracks</h2><p>Hover over an event or focus it with Tab to trace the preceding steps in blue and the consequences in rust. Counts include directly linked events outside the current window. Groups combine their members’ links. Background reading is excluded.</p><p>Horizontal distance measures time. Drag the grid or scroll sideways to move through time. Use the slider, + and −, or Ctrl + wheel to zoom. The strip below the chart covers the full story.</p><p>Click a numbered group to zoom in. When several accounts share a date without precise times, a list lets you choose one. Select a track name to isolate it.</p><p>Topic buttons beside the time ranges highlight related events across every track and fade the rest. Point at one to preview it, click to keep it, and click again to release it. On a group, 3/13 means that three of its 13 events match. Topics are editorial labels, and an event can have more than one.</p><p>Dots mark clock times. Thin bars mark calendar dates. Read positions from the markers below the labels. A solid band covers a reported period, including the two dates of the tanker movements. Fades indicate rough windows for morning (06–12) or afternoon (12–18) in Havana. These are editorial guides, not measured probabilities or flight durations.</p><p>At close zoom the separate right column holds events with no established hour. Arrows identify direct steps or responses. The return branch starts at release because the reporting does not place the turn relative to impact. No connection is inferred from the order of rows.</p>'+row(byId('release'),'View the release'))
+  $('#how').onclick=()=>modal('<div class="kicker">Timeline guide</div><h2>Reading the tracks</h2><p>Hover over an event or focus it with Tab to trace the preceding steps in blue and the consequences in rust. Counts include directly linked events outside the current window. Groups combine their members’ links. Background reading is excluded.</p><p>Horizontal distance measures time. Drag the grid or scroll sideways to move through time. Use the slider, + and −, or Ctrl + wheel to zoom. The strip below the chart covers the full story.</p><p>Click a numbered group to zoom in on it. When its entries share a date and have no clock times, zooming cannot separate them, so the group opens in place instead. Click it again to close it. Two entries on the same day appear together without a click. Select a track name to isolate it.</p><p>Topic buttons beside the time ranges highlight related events across every track and fade the rest. Point at one to preview it, click to keep it, and click again to release it. On a group, 3/13 means that three of its 13 events match. Topics are editorial labels, and an event can have more than one.</p><p>Dots mark clock times. Thin bars mark calendar dates. Read positions from the markers below the labels. A solid band covers a reported period, including the two dates of the tanker movements. Fades indicate rough windows for morning (06–12) or afternoon (12–18) in Havana. These are editorial guides, not measured probabilities or flight durations.</p><p>At close zoom the separate right column holds events with no established hour. Arrows identify direct steps or responses. The return branch starts at release because the reporting does not place the turn relative to impact. No connection is inferred from the order of rows.</p>'+row(byId('release'),'View the release'))
 }

@@ -1,12 +1,12 @@
+// key:[caption, credit, license, note, focal point]. A blank license means public
+// domain, cc0 is CC0, anything else is a Creative Commons path. The note says what
+// the photo does and does not show. An entry without a fitting photo has none.
 const photos = {
 jet:['F-35A Lightning II in flight · 2013','Donald R. Allen / U.S. Air Force'],
 base:['Guantánamo Bay naval station · 2010','Bill Mesta / U.S. Navy'],
 tanker:['KC-46 Pegasus tanker · 2016','Christopher Okula / U.S. Air Force'],
-city:['Havana waterfront · 2019','RenaatPeeters','by-sa/4.0'],
 port:['Havana Bay · NASA archive','NASA / U.S. government'],
 harbor:['Havana port · 2018','kuhnmi','by/2.0'],
-palace:['Palace of the Revolution · 2015','Maxence','by-sa/2.0'],
-caracas:['Caracas · 2010','Olga Berrios','by/2.0'],
 capitol:['U.S. Capitol · 2013','Martin Falbisoner','by-sa/3.0'],
 caine:['Dan Caine · 2026','Benjamin D. Applebaum / U.S. DoD'],
 donovan:['Francis Donovan · 2026','U.S. Marine Corps'],
@@ -14,14 +14,24 @@ trump:['Donald Trump · 2025','Daniel Torok / White House'],
 rubio:['Marco Rubio · 2025','U.S. Department of State'],
 un:['António Guterres · 2025','Österreichisches Außenministerium','by/2.0'],
 diaz:['Miguel Díaz-Canel · 2025','El divo de placetas','by-sa/4.0'],
-bruno:['Bruno Rodríguez · 2013','MRECIC ARG','by-sa/2.0']
+bruno:['Bruno Rodríguez · 2013','MRECIC ARG','by-sa/2.0'],
+warroom:['Ratcliffe, Trump and Rubio follow the Caracas raid from Mar-a-Lago · 3 January 2026','Molly Riley / White House','','Official White House photograph taken during the operation. It shows the U.S. side only.','50% 38%'],
+cia:['CIA director John Ratcliffe with Cuban intelligence chief Ramón Romero Curbelo · Havana, May 2026','CIA','','Published by the CIA after the May 14 meeting. Ratcliffe is on the left.','50% 22%'],
+night:['City lights in central Cuba · 15 February and 17 March 2026','CSU/CIRA & NOAA/NESDIS','','Two satellite images placed side by side, with dates added. The right-hand image was taken in the early hours after the March 16 grid failure. Clouds and other conditions can also affect how bright lights appear.','50% 45%'],
+nighttwo:['Cuba’s city lights · 19 February and 22 March 2026','CSU/CIRA & NOAA/NESDIS','','Two satellite images placed side by side, with dates added. The right-hand image was taken in the early hours after the March 21 grid failure. Clouds and other conditions can also affect how bright lights appear.','50% 40%'],
+oxygen:['Oxygen delivery at the Borrás-Marfán children’s hospital, Havana · 16 November 2026','Marcel601','cc0','Taken eight days before the WHO statement. This is not the hospital the WHO director-general visited, and the photo does not show how well supplied it was.','50% 80%'],
+prices:['Onions at 850 pesos a pound, peppers at 550 · Havana market, 17 November 2026','Marcel601','cc0','One farmers’ market in the Vedado district, a month before this report. It does not show conditions across the country.','50% 55%'],
+orange:['Orange drone in a photo released by U.S. officials · December 2026','Posted by Pete Hegseth','','Released by U.S. officials after the strike. The original photographer and date were not given, and what it shows has not been independently confirmed.','50% 60%'],
+drones:['Small aircraft in a photo released by U.S. officials · December 2026','Posted by Pete Hegseth','','Released by U.S. officials after the strike. The original photographer and date were not given, and what it shows has not been independently confirmed.','50% 52%'],
+hulls:['Boat hulls in a photo released by U.S. officials · December 2026','Posted by Pete Hegseth','','Released by U.S. officials after the strike. The New York Times matched it to a warehouse at the shipyard. The photographer, the date and the purpose of the hulls are not confirmed.','50% 70%'],
+recon:['Reconnaissance image of the shipyard, with U.S. labels · released December 2026','Posted by Donald Trump','','Released by the U.S. government and described as showing the shipyard before the strike. The labels are Washington’s, and the image does not show the attack or its damage.','50% 46%'],
+bombs:['GBU-39 training bombs under an F-15E in England · August 2006','Lance Cheung / U.S. Air Force','','The same type of bomb, on a different aircraft. These were ground-training versions, not the weapons used in Havana.','50% 38%']
 };
 const photoURLs = {
   "tanker": "https://commons.wikimedia.org/wiki/File:KC-46_Pegasus_prepares_to_refuel_C-17_%28cropped%29.jpg",
   "base": "https://commons.wikimedia.org/wiki/File:US_Navy_100506-N-8241M-191_An_aerial_view_of_Bulkeley_Hall_at_Naval_Station_Guantanamo_Bay%2C_Cuba._Bulkeley_Hall_is_the_naval_station_headquarters_and_administration_building.jpg",
   "un": "https://commons.wikimedia.org/wiki/File:Beate_Meinl-Reisinger_New-York_visit_-_March_2025_-_MGR8622_%28cropped_1%29.jpg",
   "capitol": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-  "caracas": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
   "trump": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
   "rubio": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg",
   "caine": "https://commons.wikimedia.org/wiki/File:Gen_J._Daniel_Caine_%282%29.jpg",
@@ -31,6 +41,15 @@ const photoURLs = {
   "jet": "https://commons.wikimedia.org/wiki/File:F-35A_flight_%28cropped%29.jpg",
   "port": "https://commons.wikimedia.org/wiki/File:La_Habana_Nasa.jpg",
   "harbor": "https://commons.wikimedia.org/wiki/File:Havana_Port_%2840389777970%29.jpg",
-  "city": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
-  "palace": "https://commons.wikimedia.org/wiki/File:Comit%C3%A9_Central_del_Partido_Comunista_-_Palacio_de_la_Revolucion_%2818086011665%29.jpg"
+  "warroom": "https://commons.wikimedia.org/wiki/File:P20260103MR-0139_President_Donald_Trump,_CIA_Director_John_Ratcliffe_and_Secretary_of_State_Marco_Rubio_monitor_U.S._military_operations_in_Venezuela.jpg",
+  "cia": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Romero_mit_John_Ratcliffe.jpg",
+  "night": "https://commons.wikimedia.org/wiki/File:Nighttime_View_of_Power_Blackouts_in_Cuba_(CIRA_2026-03-17_-_nolabels).gif",
+  "nighttwo": "https://commons.wikimedia.org/wiki/File:Second_Nationwide_Blackout_in_Cuba_in_a_Week_(CIRA_2026-03-22_-_nolabels).gif",
+  "oxygen": "https://commons.wikimedia.org/wiki/File:Oxygen_delivery_truck_at_Hospital_Pedi%C3%A1trico_Borr%C3%A1s-Marf%C3%A1n_Havana_2026-11-16.jpg",
+  "prices": "https://commons.wikimedia.org/wiki/File:Agromercado_17_y_K_Vedado_Havana_onions_and_peppers_prices_2026-11-17.jpg",
+  "orange": "https://commons.wikimedia.org/wiki/File:Alleged_orange_Cuban_military_drone_2026.jpg",
+  "drones": "https://commons.wikimedia.org/wiki/File:Alleged_Cuban_military_drone_2026.jpg",
+  "hulls": "https://commons.wikimedia.org/wiki/File:Alleged_Cuban_military_sea_drone_2026_-_2.jpg",
+  "recon": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_La_Habana_Naval_Shipyard.jpg",
+  "bombs": "https://commons.wikimedia.org/wiki/File:SDB3.jpg"
 };

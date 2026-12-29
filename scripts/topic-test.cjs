@@ -53,6 +53,8 @@ const {chromium}=require('../.work/node_modules/playwright-core')
     }
     await p.click('[data-range="0"]')
     await p.click('#rail [data-group*="ration"]')
+    // The zoom can leave the pointer over a card, and the hover trace wins there.
+    await away()
     assert.ok(await p.locator('#members [data-topical=no]').count())
     assert.equal(await agrees('embargo'),'ok')
     await button('embargo').click()

@@ -114,6 +114,7 @@ Miguel Díaz-Canel acknowledged discussions with the U.S. government as oil supp
 
 A U.S. delegation visited Havana on April 10 to press for economic changes. On May 14, CIA director John Ratcliffe met senior officials there. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
 
+- The CIA director’s visit in May → 2026-05-14 / CIA director meets Cuba’s intelligence chief in Havana
 - Economic setting → 2026-01-29 / Oil suppliers face a tariff threat
 - Security concerns surface → 2026-05-17 / A drone threat enters public debate
 
@@ -263,6 +264,21 @@ Accounts differ on when the Russian oil ran out: AP later put it at the end of A
 - Hospitals two days later → 2026-05-15 / UN and WHO describe hospitals suspending operations
 - Drone allegations four days later → 2026-05-17 / A drone threat enters public debate
 - Protests peak in June → 2026-06-30 / Protests reach a 2026 high in June
+
+## 2026-05-14  — CIA director meets Cuba’s intelligence chief in Havana
+
+On the record · Diplomacy · ciavisit
+
+CIA director John Ratcliffe met senior Cuban officials in Havana on May 14. They included Interior Minister Lázaro Álvarez Casas, the head of Cuban intelligence, and Raúl Guillermo Rodríguez Castro, a grandson of Raúl Castro. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [ABC News](https://abcnews.com/International/cia-director-john-ratcliffe-meets-top-cuban-officials/story?id=132981976)
+
+A CIA official said Ratcliffe brought a message from Trump: the United States would engage on economic and security issues, but only if Cuba made “fundamental changes.” Cuba said Washington had asked for the meeting, and that it showed the island was no threat to U.S. security. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [ABC News](https://abcnews.com/International/cia-director-john-ratcliffe-meets-top-cuban-officials/story?id=132981976)
+
+In December, Ratcliffe said he had warned the Cubans not to let what happened to Nicolás Maduro happen to them. [Fox News](https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana)
+
+- Talks confirmed in March → 2026-03-13 / Havana confirms talks with Washington
+- Fuel runs out a day earlier → 2026-05-13 / Protests spread in Havana as Cuba reports no diesel or fuel oil
+- The raid Ratcliffe later cited → 2026-01-03 / A major Cuban ally falls
+- Drone allegations three days later → 2026-05-17 / A drone threat enters public debate
 
 ## 2026-05-15  — UN and WHO describe hospitals suspending operations
 
@@ -1255,6 +1271,12 @@ Condemned the strike and urged diplomacy and restraint by both sides. [United Na
 
 136. Al Jazeera · [Trump threatens tariffs on countries supplying Cuba with much-needed oil](https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil) — 30 January · the order, the Venezuelan cutoff and supplier shares from the Financial Times (tariffoil)
 
+137. AP via Chattanooga Times Free Press · [CIA Director John Ratcliffe met with Raul Castro’s grandson in Havana, US and Cuban officials say](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) — 15 May · corrected version, with U.S. and Cuban accounts of the meeting (ciavisitap)
+
+138. ABC News · [CIA Director John Ratcliffe meets with top Cuban officials in Havana](https://abcnews.com/International/cia-director-john-ratcliffe-meets-top-cuban-officials/story?id=132981976) — 14 May · CIA official’s statement and the Cuban government’s response (ciavisitabc)
+
+139. Fox News · [CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana](https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana) — 6 December · Ratcliffe’s public remarks about the May visit (ciawarning)
+
 ## Media ledger
 
 Resized WebP with CSS crops. No strike footage.
@@ -1265,15 +1287,9 @@ Resized WebP with CSS crops. No strike footage.
 
 - [KC-46 Pegasus tanker · 2016](https://commons.wikimedia.org/wiki/File:KC-46_Pegasus_prepares_to_refuel_C-17_%28cropped%29.jpg) · Christopher Okula / U.S. Air Force · Public domain
 
-- [Havana waterfront · 2019](https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg) · RenaatPeeters · [CC by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-
 - [Havana Bay · NASA archive](https://commons.wikimedia.org/wiki/File:La_Habana_Nasa.jpg) · NASA / U.S. government · Public domain
 
 - [Havana port · 2018](https://commons.wikimedia.org/wiki/File:Havana_Port_%2840389777970%29.jpg) · kuhnmi · [CC by/2.0](https://creativecommons.org/licenses/by/2.0/)
-
-- [Palace of the Revolution · 2015](https://commons.wikimedia.org/wiki/File:Comit%C3%A9_Central_del_Partido_Comunista_-_Palacio_de_la_Revolucion_%2818086011665%29.jpg) · Maxence · [CC by-sa/2.0](https://creativecommons.org/licenses/by-sa/2.0/)
-
-- [Caracas · 2010](https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg) · Olga Berrios · [CC by/2.0](https://creativecommons.org/licenses/by/2.0/)
 
 - [U.S. Capitol · 2013](https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG) · Martin Falbisoner · [CC by-sa/3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
@@ -1290,3 +1306,36 @@ Resized WebP with CSS crops. No strike footage.
 - [Miguel Díaz-Canel · 2025](https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg) · El divo de placetas · [CC by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 - [Bruno Rodríguez · 2013](https://commons.wikimedia.org/wiki/File:Bruno_Rodriguez_Parrilla_%288592488549%29_%28cropped%29.jpg) · MRECIC ARG · [CC by-sa/2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+
+- [Ratcliffe, Trump and Rubio follow the Caracas raid from Mar-a-Lago · 3 January 2026](https://commons.wikimedia.org/wiki/File:P20260103MR-0139_President_Donald_Trump,_CIA_Director_John_Ratcliffe_and_Secretary_of_State_Marco_Rubio_monitor_U.S._military_operations_in_Venezuela.jpg) · Molly Riley / White House · Public domain
+  Official White House photograph taken during the operation. It shows the U.S. side only.
+
+- [CIA director John Ratcliffe with Cuban intelligence chief Ramón Romero Curbelo · Havana, May 2026](https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Romero_mit_John_Ratcliffe.jpg) · CIA · Public domain
+  Published by the CIA after the May 14 meeting. Ratcliffe is on the left.
+
+- [City lights in central Cuba · 15 February and 17 March 2026](https://commons.wikimedia.org/wiki/File:Nighttime_View_of_Power_Blackouts_in_Cuba_(CIRA_2026-03-17_-_nolabels).gif) · CSU/CIRA & NOAA/NESDIS · Public domain
+  Two satellite images placed side by side, with dates added. The right-hand image was taken in the early hours after the March 16 grid failure. Clouds and other conditions can also affect how bright lights appear.
+
+- [Cuba’s city lights · 19 February and 22 March 2026](https://commons.wikimedia.org/wiki/File:Second_Nationwide_Blackout_in_Cuba_in_a_Week_(CIRA_2026-03-22_-_nolabels).gif) · CSU/CIRA & NOAA/NESDIS · Public domain
+  Two satellite images placed side by side, with dates added. The right-hand image was taken in the early hours after the March 21 grid failure. Clouds and other conditions can also affect how bright lights appear.
+
+- [Oxygen delivery at the Borrás-Marfán children’s hospital, Havana · 16 November 2026](https://commons.wikimedia.org/wiki/File:Oxygen_delivery_truck_at_Hospital_Pedi%C3%A1trico_Borr%C3%A1s-Marf%C3%A1n_Havana_2026-11-16.jpg) · Marcel601 · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+  Taken eight days before the WHO statement. This is not the hospital the WHO director-general visited, and the photo does not show how well supplied it was.
+
+- [Onions at 850 pesos a pound, peppers at 550 · Havana market, 17 November 2026](https://commons.wikimedia.org/wiki/File:Agromercado_17_y_K_Vedado_Havana_onions_and_peppers_prices_2026-11-17.jpg) · Marcel601 · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+  One farmers’ market in the Vedado district, a month before this report. It does not show conditions across the country.
+
+- [Orange drone in a photo released by U.S. officials · December 2026](https://commons.wikimedia.org/wiki/File:Alleged_orange_Cuban_military_drone_2026.jpg) · Posted by Pete Hegseth · Public domain
+  Released by U.S. officials after the strike. The original photographer and date were not given, and what it shows has not been independently confirmed.
+
+- [Small aircraft in a photo released by U.S. officials · December 2026](https://commons.wikimedia.org/wiki/File:Alleged_Cuban_military_drone_2026.jpg) · Posted by Pete Hegseth · Public domain
+  Released by U.S. officials after the strike. The original photographer and date were not given, and what it shows has not been independently confirmed.
+
+- [Boat hulls in a photo released by U.S. officials · December 2026](https://commons.wikimedia.org/wiki/File:Alleged_Cuban_military_sea_drone_2026_-_2.jpg) · Posted by Pete Hegseth · Public domain
+  Released by U.S. officials after the strike. The New York Times matched it to a warehouse at the shipyard. The photographer, the date and the purpose of the hulls are not confirmed.
+
+- [Reconnaissance image of the shipyard, with U.S. labels · released December 2026](https://commons.wikimedia.org/wiki/File:Photograph_of_the_La_Habana_Naval_Shipyard.jpg) · Posted by Donald Trump · Public domain
+  Released by the U.S. government and described as showing the shipyard before the strike. The labels are Washington’s, and the image does not show the attack or its damage.
+
+- [GBU-39 training bombs under an F-15E in England · August 2006](https://commons.wikimedia.org/wiki/File:SDB3.jpg) · Lance Cheung / U.S. Air Force · Public domain
+  The same type of bomb, on a different aircraft. These were ground-training versions, not the weapons used in Havana.
