@@ -1,6 +1,6 @@
 # Research ledger · 29 December 2026
 
-Reporting cutoff: 13:11 UTC. Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Dates marked Reporting or Analysis identify publication or assessment. Cross-links are editorial.
+Reporting cutoff: 29 December 2026, end of day for statements, talks and the Security Council; 13:11 UTC for other entries. Claim labels are defined in events.js. Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Dates marked Reporting or Analysis identify publication or assessment. Cross-links are editorial.
 
 ## 2025-06-30  — Washington restricts military-linked trade
 
@@ -14,7 +14,7 @@ It also called for tighter enforcement of travel rules. These measures put the m
 
 ## 2026-01-03  — A major Cuban ally falls
 
-Reported · Military · caracas
+White House · Anadolu · Military · caracas
 
 U.S. forces seized Venezuelan president Nicolás Maduro in Caracas. Cuba said 32 of its military and security personnel died during the operation. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
@@ -83,7 +83,7 @@ Aviation fuel shortages and interruptions to international travel added to the p
 
 ## 2026-02-17  — Fuel shortages interrupt refuse collection
 
-Reported · Civilian · waste
+Al Jazeera · UN account · Civilian · waste
 
 Fuel shortages left refuse collection trucks idle. Accumulating household rubbish in Havana and other towns raised sanitation concerns among residents. [Al Jazeera](https://www.aljazeera.com/news/2026/2/17/waste-piles-up-in-cuba-as-us-imposed-fuel-blockade-halts-collection-trucks)
 
@@ -95,7 +95,7 @@ The crisis extended beyond electricity and transport: municipal services depende
 
 ## 2026-02-20 Reporting — Tankers encounter a tightening fuel blockade
 
-Reported · Policy · shipping
+New York Times · Reuters · Policy · shipping
 
 The New York Times reported that tankers seeking oil for Cuba had failed to obtain cargo or had encountered U.S. interception, while traditional suppliers withheld shipments. Estimates by oil researchers suggested the island’s reserves could run critically low by mid-March. [The New York Times](https://www.nytimes.com/2026/02/20/world/americas/cuba-oil-blockade-trump.html) · [UNAM · Observatorio Latinoamericano de Geopolítica](https://geopolitica.iiec.unam.mx/node/2236)
 
@@ -108,7 +108,7 @@ This was a forecast made in February. The later Russian tanker delivery and priv
 
 ## 2026-03-13  — Havana confirms talks with Washington
 
-On the record · Diplomacy · talks
+Both governments, via Anadolu · Diplomacy · talks
 
 Miguel Díaz-Canel acknowledged discussions with the U.S. government as oil supplies dwindled. Three days later, Trump spoke publicly about taking control of Cuba. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
 
@@ -120,7 +120,7 @@ A U.S. delegation visited Havana on April 10 to press for economic changes. On M
 
 ## 2026-03-13 Night — Residents protest power cuts and shortages
 
-Reported · Civilian · protests
+elTOQUE · Reuters · Civilian · protests
 
 Protests began in Morón, central Cuba, on the night of March 13. Cuban independent outlet elTOQUE reported demands for political freedom as well as anger over electricity and shortages. Demonstrators reached the local Communist Party offices; footage showed property being burned. [elTOQUE](https://eltoque.com/protestas-en-moron-incendian-sede-del-partido-comunista)
 
@@ -171,7 +171,7 @@ Reports count March’s failures differently. OnCuba and EFE list two nationwide
 
 ## 2026-03-24  — An international aid convoy reaches Havana by sea
 
-Reported · Civilian · convoy
+AP report · Civilian · convoy
 
 The first of three expected ships from the Our America Convoy arrived from Mexico on March 24. AP reported solar panels, bicycles, food and medicine aboard. More than 650 people from 33 countries took part in the wider convoy, organized by international activists. [Associated Press via WLRN](https://www.wlrn.org/americas/2026-03-24/aid-vessel-arrives-in-havana-as-cubas-economic-and-energy-crises-deepen)
 
@@ -198,7 +198,7 @@ The accompanying needs assessment described shortages affecting health care, wat
 
 ## 2026-03-31  — Russian crude reaches Matanzas under an exception
 
-Reported · Policy · tankerrelief
+RTVE · Reuters · Policy · tankerrelief
 
 A sanctioned Russian tanker, Anatoly Kolodkin, reached Matanzas on March 31 with an estimated 740,000 barrels of crude according to RTVE. Washington had allowed the shipment through amid the fuel emergency. [RTVE](https://www.rtve.es/noticias/20260331/petrolero-ruso-100000-toneladas-crudo-llega-cuba-permiso-eeuu/17005536.shtml)
 
@@ -232,7 +232,7 @@ The interview documents the government’s publicly stated military posture. Act
 
 - May intelligence claim → 2026-05-17 / A drone threat enters public debate
 - Public material on Cuban drone technology → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
-- December invasion warning → 2026-12-19 / Díaz-Canel warns against invasion
+- December invasion warning → 2026-12-19 / Díaz-Canel promises “hell on earth” for any invader
 
 ## 2026-04-13  — Cuba’s president tours the shipyard later struck by U.S. bombs
 
@@ -251,7 +251,7 @@ After the December strike, Trump said drones were being built and tested there. 
 
 ## 2026-05-13 Night — Protests spread in Havana as Cuba reports no diesel or fuel oil
 
-Reported · Civilian · mayprotest
+Reuters · AP · AFP · Civilian · mayprotest
 
 Energy Minister Vicente de la O Levy said Cuba had “absolutely no” fuel oil or diesel. Some Havana districts were without power for 20 to 22 hours a day, he said. [Reuters via Yahoo News](https://www.yahoo.com/news/articles/cuba-run-diesel-fuel-oil-005822381.html)
 
@@ -267,7 +267,7 @@ Accounts differ on when the Russian oil ran out: AP later put it at the end of A
 
 ## 2026-05-14  — CIA director meets Cuba’s intelligence chief in Havana
 
-On the record · Diplomacy · ciavisit
+CIA and Cuban accounts · Diplomacy · ciavisit
 
 CIA director John Ratcliffe met senior Cuban officials in Havana on May 14. They included Interior Minister Lázaro Álvarez Casas, the head of Cuban intelligence, and Raúl Guillermo Rodríguez Castro, a grandson of Raúl Castro. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [ABC News](https://abcnews.com/International/cia-director-john-ratcliffe-meets-top-cuban-officials/story?id=132981976)
 
@@ -483,7 +483,7 @@ The news headline says people skip meals daily. The survey question, as describe
 
 ## 2026-09-01  — Schools reopen with teachers, uniforms and food in short supply
 
-Reported · Civilian · schoolopen
+EFE · AP · Civilian · schoolopen
 
 About 1.4 million students were due back on September 1. Education Minister Naima Trujillo said 73% of teaching needs were covered; about 3,000 teachers were being brought from eastern provinces to Havana. [EFE via Swissinfo](https://www.swissinfo.ch/spa/cuba-comenzar%C3%A1-el-curso-escolar-con-falta-de-profesores-y-dificultades-tremendas/91966677) · [Associated Press via KSAT](https://www.ksat.com/business/2026/09/01/schools-reopen-across-cuba-as-fuel-water-and-power-shortages-persist/)
 
@@ -536,7 +536,7 @@ Both reports rely on the same estimate, so they do not confirm each other. The f
 
 ## 2026-09-30 Reporting — Havana’s water system deteriorates amid power cuts
 
-Reported · Civilian · water
+Reuters report · Civilian · water
 
 Reuters reported households going days or weeks without piped water, as electricity cuts impaired water pumping in Havana. Residents and health workers described illness and difficulties maintaining basic hygiene. [Reuters via Internazionale](https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/viruses-run-rampant-across-havana-as-water-power-fails)
 
@@ -590,7 +590,7 @@ Official figures cited in the coverage put about 2.5 million people under water 
 
 ## 2026-11-12  — Trump puts force on the table
 
-Reported remarks · Policy · nov
+Trump interview, via Anadolu · Policy · nov
 
 In an interview with Salem News Channel, Trump said he would consider military action against Cuba before his term ended. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
 
@@ -625,6 +625,39 @@ Sociologist Mayra Espina estimated that more than 1.3 million people are economi
 - Food production in December → 2026-12-19 / Fuel restrictions deepen the collapse in food production
 - WHO visit the same week → 2026-11-24 / WHO warns of severe pressures on Cuban health care
 
+## 2026-12-04  — A Canadian stunt pilot drops leaflets over Havana
+
+AP, CBS and Miami Herald · Civilian · leaflets
+
+**Corroborated · Florida sheriff, Cuban government, video.** Canadian pilot Steven Edwin Mylrea flew a small amphibious plane low over central Havana and dropped leaflets calling for free elections and free speech. He took off from Summerland Key, Florida, and made a belly landing there on his return. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [CBS News Miami](https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/) · [Associated Press via Yahoo News](https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html)
+
+**Reported · Miami Herald, CBC, Detroit News.** The Miami Herald described him as a “37-year-old Canadian adventurer from Ontario known on social media for his stunts.” CBC and The Detroit News had covered his voyage in a homemade houseboat months earlier. Videos appear on the YouTube channel of the Mexicali Educators Society, which he directs. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [CBC via Yahoo News Canada](https://ca.news.yahoo.com/inside-neverlanding-homemade-houseboat-captivated-001104116.html) · [The Detroit News via Yahoo News](https://www.yahoo.com/news/articles/canadians-houseboat-voyage-starting-anew-014958639.html) · [YouTube · Mexicali Educators Society](https://www.youtube.com/@MexicaliEducatorsSociety)
+
+**Disputed · Was Washington involved?.** He could have had official ties, but nothing public shows any to the CIA or the U.S. military. The State Department denied involvement. Mylrea had written online that he had a U.S. “green light,” without saying from whom. [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned) · [CubaHeadlines](https://www.cubaheadlines.com/articles/347777) · [Drop Site News with Belly of the Beast](https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea)
+
+**Disputed · What the leaflets said about Trump.** The Miami Herald and Drop Site reported a leaflet crediting the drop to Trump. Al Jazeera, citing CiberCuba, reported a note saying the flight had no link to Trump or the CIA. More than one leaflet was dropped. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [Drop Site News with Belly of the Beast](https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned) · [CBS News Miami](https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/)
+
+**One side’s account · Cuban government.** Díaz-Canel called the flight a flagrant violation of Cuban airspace and a counterrevolutionary provocation. [CubaHeadlines](https://www.cubaheadlines.com/articles/347777) · [Associated Press via Yahoo News](https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html)
+
+- Cuba’s warning four days later → 2026-12-08 / Cuba says it has the means to stop another flight
+- Rubio cites the flight after the strike → 2026-12-28 / Washington argues it acted to prevent a threat
+
+## 2026-12-08  — Cuba says it has the means to stop another flight
+
+Cuban foreign ministry · Diplomacy · airwarning
+
+**On record · Cuban foreign ministry.** The ministry said it would not tolerate impunity for such flights. It said Cuba had “la capacidad y los medios” to prevent them, meaning the ability and the means, and would confront any attempt to breach its national security. It also said it wanted to avoid dangerous incidents. [Cuban Foreign Ministry](https://cubaminrex.cu/es/no-se-tolerara-la-impunidad-ante-la-violacion-del-espacio-aereo-cubano) · [Bruno Rodríguez on X](https://x.com/BrunoRguezP/status/2130340655385784597)
+
+**On record · Cuban foreign ministry.** Cuba said it had raised the flight with the U.S. and Canadian governments, and that U.S. rules required Washington to investigate. [Cuban Foreign Ministry](https://cubaminrex.cu/es/no-se-tolerara-la-impunidad-ante-la-violacion-del-espacio-aereo-cubano) · [Bruno Rodríguez on X](https://x.com/BrunoRguezP/status/2130340655385784597) · [Associated Press via Yahoo News](https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html)
+
+**Reported · AP.** The State Department confirmed contact with Cuba on maritime and aviation matters but did not answer the complaint directly. Homeland Security was investigating the flight. [Associated Press via Yahoo News](https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html)
+
+**Disputed · Was this a threat to shoot?.** After the strike, Rubio said Cuba had threatened to shoot down a civilian plane. The ministry’s text does not say that, though readers may see it as implied. [Rev · transcript](https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes) · [Cuban Foreign Ministry](https://cubaminrex.cu/es/no-se-tolerara-la-impunidad-ante-la-violacion-del-espacio-aereo-cubano)
+
+- The flight → 2026-12-04 / A Canadian stunt pilot drops leaflets over Havana
+- A stronger warning → 2026-12-19 / Díaz-Canel promises “hell on earth” for any invader
+- How Washington used it later → 2026-12-28 / Washington argues it acted to prevent a threat
+
 ## 2026-12-17  — Cuban prime minister describes the year’s fuel shortage
 
 Official figures via reporting · Policy · marrero
@@ -650,15 +683,21 @@ A 2026 study of 415 adults found unusually high levels of depression, anxiety an
 - WHO warning in November → 2026-11-24 / WHO warns of severe pressures on Cuban health care
 - Fuel deficit reported the same day → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
 
-## 2026-12-19  — Díaz-Canel warns against invasion
+## 2026-12-19  — Díaz-Canel promises “hell on earth” for any invader
 
-Public warning · Diplomacy · dec19
+Díaz-Canel · official transcript · Diplomacy · dec19
 
-Cuba’s president warned that decades of preparation would make an invasion costly. By then, fuel, medicine and food shortages and blackouts were widespread. [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/)
+**On record · Díaz-Canel, official transcript.** In a speech to the National Assembly, Cuba’s president promised “el infierno en la tierra para cualquier invasor”: hell on earth for any invader. He said attackers would be left gathering the dust of Cuba’s blood-soaked soil, if they survived. [Tribuna de La Habana · official transcript](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/) · [Diario de Yucatán with EFE](https://www.yucatan.com.mx/mundo/2026/12/19/cuba-sera-el-infierno-en-la-tierra-para-cualquier-invasor-responde-diaz-canel-a-trump.html)
 
-The warning addressed a possible invasion. The December 28 operation described by U.S. officials was an airstrike. [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
+**On record · Díaz-Canel, official transcript.** In the same speech he said Cuba was a threat to nobody and did not want a confrontation, which would be bloody for both sides. He said the two governments had been in direct contact during the year and that dialogue was still possible. [Tribuna de La Habana · official transcript](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/)
 
-- Renewed warning → 2026-12-26 / Havana says it has prepared
+**Reported · Diario de Yucatán with EFE.** The speech followed Trump’s remark a day earlier that something very dramatic would happen in Cuba within two years, or sooner. [Diario de Yucatán with EFE](https://www.yucatan.com.mx/mundo/2026/12/19/cuba-sera-el-infierno-en-la-tierra-para-cualquier-invasor-responde-diaz-canel-a-trump.html)
+
+The threat was conditional: it described what would happen to an invading force. The December 28 operation was an airstrike. [Tribuna de La Habana · official transcript](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
+
+- Earlier warning about airspace → 2026-12-08 / Cuba says it has the means to stop another flight
+- A week later → 2026-12-26 / Havana says it has prepared
+- The day before the strike → 2026-12-27 / Díaz-Canel says Cuba does not want war but does not fear it
 - What happened → 2026-12-28 / Bombs strike the naval shipyard
 
 ## 2026-12-19 Reporting — Fuel restrictions deepen the collapse in food production
@@ -692,9 +731,9 @@ Coordinator Pablo Ruiz Hiebra expected the economy to shrink by more than 10% in
 
 ## 2026-12-22  — Trump names a possible trigger
 
-Reported remarks · Policy · dec22
+Trump to Politico, via Anadolu · Policy · dec22
 
-Trump told Politico there was no immediate need to intervene, but left open the use of force if Cuba was developing weapons that threatened U.S. interests. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
+**Reported · Politico, via Anadolu.** Trump told Politico there was no immediate need to intervene, but left open the use of force if Cuba was developing weapons that threatened U.S. interests. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497)
 
 That condition foreshadowed the argument Washington made after the strike. It does not establish when the decision was made. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
@@ -715,9 +754,9 @@ The letter also noted uncertainty in the volume of U.S. fuel exports after revis
 
 ## 2026-12-24  — Trump suggests a decision is weeks away
 
-Interview · Policy · review
+Trump to NBC News · Policy · review
 
-In a Christmas Eve interview with NBC News, Trump said the administration would decide within weeks whether military action was necessary. [WLRN](https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks)
+**Reported · NBC News.** In a Christmas Eve interview with NBC News, Trump said the administration would decide within weeks whether military action was necessary. [WLRN](https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks)
 
 Less than four days separated the interview date from the strike. The interview did not specify a date for action. [WLRN](https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
@@ -726,9 +765,9 @@ Less than four days separated the interview date from the strike. The interview 
 
 ## 2026-12-25 25–26 Dec — Refueling aircraft move to Florida
 
-Flight reporting · Military · build
+AFP flight data, via WPLG · Military · build
 
-WPLG, citing AFP’s review of public flight data, reported that at least 22 U.S. military tankers moved to Florida on Friday and Saturday. [WPLG Local 10](https://www.local10.com/news/world/2026/12/28/us-military-strikes-in-cuba-here-is-official-operational-timeline/) · [RTVE](https://amp.rtve.es/noticias/20261228/ataque-eeuu-cuba-mapas-imagenes/17376819.shtml)
+**Reported · AFP flight data, via WPLG.** WPLG, citing AFP’s review of public flight data, reported that at least 22 U.S. military tankers moved to Florida on Friday and Saturday. [WPLG Local 10](https://www.local10.com/news/world/2026/12/28/us-military-strikes-in-cuba-here-is-official-operational-timeline/) · [RTVE](https://amp.rtve.es/noticias/20261228/ataque-eeuu-cuba-mapas-imagenes/17376819.shtml)
 
 This movement alone cannot identify which aircraft took part or where the strike fighters took off. [WPLG Local 10](https://www.local10.com/news/world/2026/12/28/us-military-strikes-in-cuba-here-is-official-operational-timeline/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
@@ -737,18 +776,20 @@ This movement alone cannot identify which aircraft took part or where the strike
 
 ## 2026-12-26  — Havana says it has prepared
 
-Public warning · Diplomacy · alert
+Díaz-Canel, via Granma · Diplomacy · alert
 
-Díaz-Canel said Cuba had been preparing for a possible attack and would resist. He characterized the danger of aggression as ongoing. [EFE](https://efe.com/mundo/2026-12-26/legisladores-eeuu-pronunciamiento-contra-ataque-cuba/) · [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/)
+**Reported · Granma, via AFP and EFE.** Díaz-Canel told local delegates in Santa Clara that there was a latent danger of attack and that Cuba had been preparing for it. “Aquí no va a haber rendición ni sorpresas,” he said: there will be no surrender here, and no surprises. [AFP via Yahoo Noticias](https://es-us.noticias.yahoo.com/d%C3%ADaz-canel-advierte-cuba-rendir%C3%A1-021247543.html) · [EFE](https://efe.com/mundo/2026-12-26/legisladores-eeuu-pronunciamiento-contra-ataque-cuba/) · [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/)
 
-In the United States, Republican senator Bill Cassidy had publicly questioned whether the administration had shown Congress that Cuba posed a significant risk. [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/)
+**Reported · TIME.** In the United States, Republican senator Bill Cassidy had publicly questioned whether the administration had shown Congress that Cuba posed a significant risk. [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/)
 
+- The speech a week earlier → 2026-12-19 / Díaz-Canel promises “hell on earth” for any invader
+- The next day’s message → 2026-12-27 / Díaz-Canel says Cuba does not want war but does not fear it
 - Diplomatic response → 2026-12-28 / Cuba breaks diplomatic ties
 - Congressional scrutiny → 2026-12-28 / Lawmakers challenge the decision
 
 ## 2026-12-26  — Dominican authorities seize Cuba-bound diesel
 
-Reported seizure · Policy · seizure
+Dominican authorities, via AP · Policy · seizure
 
 Dominican authorities announced the seizure of about 70,000 gallons of diesel from a vessel bound for Cuba that had docked at Haina, citing improperly documented cargo. [Associated Press](https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4)
 
@@ -760,33 +801,65 @@ The incident illustrates continuing pressure on Cuba’s fuel supply two days be
 
 ## 2026-12-27  — “We have a chance to free Cuba”
 
-Reported quotation · Policy · fox
+Trump to Fox News · Policy · fox
 
-Trump used those words in a phone call with Fox’s Trey Yingst. He complained that Cuba was building missiles and drones. The published accounts omit Yingst’s exact question. [Fox News via AOL](https://www.aol.com/articles/trump-says-us-chance-free-213704000.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us)
+**Reported · Fox News and The Guardian.** Trump used those words in a phone call with Fox’s Trey Yingst. He complained that Cuba was building missiles and drones. The published accounts omit Yingst’s exact question. [Fox News via AOL](https://www.aol.com/articles/trump-says-us-chance-free-213704000.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us)
 
-On Christmas Eve Trump had expressed uncertainty about weapons production. What changed his assessment in three days is unclear. No specific Cuban action is established as the trigger. [Radio Pa’ Cuba](https://blog.radiopacuba.org/en/trump-cuba-misiles-drones-sin-prueba) · [The Guardian](https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us)
+**Disputed.** On Christmas Eve Trump had expressed uncertainty about weapons production. What changed his assessment in three days is unclear. No specific Cuban action is established as the trigger. [Radio Pa’ Cuba](https://blog.radiopacuba.org/en/trump-cuba-misiles-drones-sin-prueba) · [The Guardian](https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us)
 
 - Earlier question about intervention → 2026-03-16 / Trump muses about taking Cuba
 - Three days earlier → 2026-12-24 / Trump suggests a decision is weeks away
 - The original drone story → 2026-05-17 / A drone threat enters public debate
 - Monday’s justification → 2026-12-28 / Washington argues it acted to prevent a threat
 
+## 2026-12-27 Afternoon — Díaz-Canel says Cuba does not want war but does not fear it
+
+Díaz-Canel on X · Diplomacy · statement
+
+**On record · Díaz-Canel on X.** At 14:40 in Havana, about 12 hours before the strike, he began a four-part message saying Cuba was not a threat to the United States and never would be. He said Cuba was willing to build a respectful relationship. [Miguel Díaz-Canel on X](https://x.com/DiazCanelB/status/2137257298149970333)
+
+**On record · Díaz-Canel on X.** It ended: “No queremos la guerra, pero no la tememos.” We do not want war, but we do not fear it. He said Cuba would defend itself if attacked. [Miguel Díaz-Canel on X](https://x.com/DiazCanelB/status/2137257298149970333)
+
+**Reported · The Hill and La Jornada.** Both papers covered the message the same day. In every official Cuban warning we found from December 19 to 27, force was described as an answer to an attack or invasion. [The Hill](https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/) · [La Jornada](https://www.jornada.com.mx/noticia/2026/12/27/mundo/ataque-militar-de-eu-careceria-de-legitimidad-y-legalidad-diazcanel-agradece-solidaridad-internacional-con-cuba) · [Tribuna de La Habana · official transcript](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/) · [AFP via Yahoo Noticias](https://es-us.noticias.yahoo.com/d%C3%ADaz-canel-advierte-cuba-rendir%C3%A1-021247543.html)
+
+- The harsher speech → 2026-12-19 / Díaz-Canel promises “hell on earth” for any invader
+- Trump’s words the same day → 2026-12-27 / “We have a chance to free Cuba”
+- Was there contact that night? → 2026-12-27 / Did Washington and Havana talk before the strike?
+- His message after the strike → 2026-12-28 / Díaz-Canel says Cuba will defend itself but avoid escalation
+
 ## 2026-12-27 Afternoon — Intelligence and tanker flights begin
 
-U.S. account · Military · support
+U.S. military account · Military · support
 
-Gen. Dan Caine said the first aircraft launched Sunday afternoon included intelligence aircraft and KC-135 and KC-46 tankers. The U.S. sought a final assessment of the site. [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/) · [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/)
+**One side’s account · U.S. military.** Gen. Dan Caine said the first aircraft launched Sunday afternoon included intelligence aircraft and KC-135 and KC-46 tankers. The U.S. sought a final assessment of the site. [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/) · [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/)
 
-A Marine general set up a command team at Guantánamo Bay. Protecting that base and preparing for a possible embassy evacuation were separate objectives. No fighter departure from that base is established. [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
+**One side’s account · U.S. officials.** A Marine general set up a command team at Guantánamo Bay. Protecting that base and preparing for a possible embassy evacuation were separate objectives. No fighter departure from that base is established. [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
 - Preceding movements → 2026-12-25 / Refueling aircraft move to Florida
 - Final order → 2026-12-28 / Trump gives the execution order
 
+## 2026-12-27 Overnight — Did Washington and Havana talk before the strike?
+
+Disputed by the two governments · Diplomacy · contact
+
+**One side’s account · Trump and Caine.** Trump said Rubio had spoken with Cuban leaders “as recently as last night.” He also told The Wall Street Journal that Cuba had been warned of the strike. Caine cited advance notice, and said Southern Command’s chief was in close contact with his Cuban counterpart. [Rev · transcript](https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes) · [Ynet with news agencies](https://www.ynetnews.com/article/bj00kafyzqg) · [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say)
+
+**One side’s account · Cuban government.** Cuba’s UN ambassador Ernesto Soberón Guzmán denied any conversation before, during or after the attack. Foreign Minister Bruno Rodríguez said the State Department’s account was a lie. [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/cubas-un-ambassador-denies-trumps-claim-of-pre-strike-talks) · [CiberCuba, quoting Cubadebate](https://www.cibercuba.com/noticias/2026-12-28-u1-e74-s27061-nid349363-bruno-rodriguez-desmiente-conversaciones-washington-tras)
+
+**Reported · CBS News, unnamed officials.** U.S. officials spoke with Cuban officials to explain that the strikes were localized. CBS did not name them or say how they spoke. [CBS News](https://www.cbsnews.com/news/cuba-us-military-strikes/)
+
+**Disputed.** Neither government has published a record. A one-way warning, a military call and a negotiation are different things, so both sides may be describing part of what happened. [Rev · transcript](https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes) · [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/cubas-un-ambassador-denies-trumps-claim-of-pre-strike-talks) · [CBS News](https://www.cbsnews.com/news/cuba-us-military-strikes/)
+
+- Cuba’s public message that afternoon → 2026-12-27 / Díaz-Canel says Cuba does not want war but does not fear it
+- Caine’s claim of advance notice → 2026-12-28 / Explosions wake the neighborhood
+- Trump’s next claim → 2026-12-28 / Trump says Cuba wants to talk. Cuba denies any talks
+- A reported call after the strike → 2026-12-29 / Rubio reportedly called Raúl Castro’s grandson after the strike
+
 ## 2026-12-28 02:25 — Trump gives the execution order
 
-U.S. account · Military · order
+U.S. military account · Military · order
 
-According to Joint Chiefs chairman Dan Caine, President Trump gave the order to Gen. Francis Donovan, head of U.S. Southern Command, at 01:25 U.S. Eastern time. [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/)
+**One side’s account · U.S. military.** According to Joint Chiefs chairman Dan Caine, President Trump gave the order to Gen. Francis Donovan, head of U.S. Southern Command, at 01:25 U.S. Eastern time. [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/)
 
 The order came 32 minutes before the reported impact. Support flights were already underway. The map indicates the target area, not the location of either man. [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
@@ -796,26 +869,26 @@ The order came 32 minutes before the reported impact. Support flights were alrea
 
 ## 2026-12-28 02:48 — Four F-35As release glide bombs
 
-U.S. account · Military · release
+U.S. military account · Military · release
 
-Four U.S. Air Force F-35A fighters released Small Diameter Bombs at 01:48 Eastern, according to Air & Space Forces. Trump put the total at 32 bombs. [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/) · [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/)
+**One side’s account · U.S. military.** Four U.S. Air Force F-35A fighters released Small Diameter Bombs at 01:48 Eastern, according to Air & Space Forces. Trump put the total at 32 bombs. [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/) · [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/)
 
 The bomb was the GBU-39, a GPS-guided glide bomb in the 250-pound class. The Air Force gives its range as more than 46 miles and says its small size reduces the likelihood of collateral damage. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [U.S. Air Force](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104573/gbu-39b-small-diameter-bomb-weapon-system/)
 
-U.S. officials told CBS the fighters struck from outside Cuban airspace. Reuters reports U.S. departure bases but no names. Takeoff times and the route remain unknown. [CBS News](https://www.cbsnews.com/news/cuba-us-military-strikes/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
+**One side’s account · U.S. officials.** U.S. officials told CBS the fighters struck from outside Cuban airspace. Reuters reports U.S. departure bases but no names. Takeoff times and the route remain unknown. [CBS News](https://www.cbsnews.com/news/cuba-us-military-strikes/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
 - Authorization → 2026-12-28 / Trump gives the execution order
 - Nine minutes later → 2026-12-28 / Bombs strike the naval shipyard
 
 ## 2026-12-28 02:57 — Bombs strike the naval shipyard
 
-Corroborated · Military · impact
+Corroborated · AP, EFE, both governments · Military · impact
 
-U.S. bombs hit the Casablanca side of Havana Bay. AP journalists saw debris; EFE observed law enforcement and emergency vehicles near the shipyard. Cuban reporting and open-source geolocation cited by elTOQUE identify the facility as the Granma Military Industrial Enterprise. [RTVE](https://amp.rtve.es/noticias/20261228/ataque-eeuu-cuba-mapas-imagenes/17376819.shtml) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5) · [EFE](https://efe.com/mundo/2026-12-28/trump-estados-unidos-ataque-precision-cuba/) · [elTOQUE](https://eltoque.com/minuto-a-minuto/ataque-de-estados-unidos-a-cuba-ultimas-noticias-en-vivo/dw8cxepy) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
+**Corroborated · AP and EFE at the scene, both governments.** U.S. bombs hit the Casablanca side of Havana Bay. AP journalists saw debris; EFE observed law enforcement and emergency vehicles near the shipyard. Cuban reporting and open-source geolocation cited by elTOQUE identify the facility as the Granma Military Industrial Enterprise. [RTVE](https://amp.rtve.es/noticias/20261228/ataque-eeuu-cuba-mapas-imagenes/17376819.shtml) · [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5) · [EFE](https://efe.com/mundo/2026-12-28/trump-estados-unidos-ataque-precision-cuba/) · [elTOQUE](https://eltoque.com/minuto-a-minuto/ataque-de-estados-unidos-a-cuba-ultimas-noticias-en-vivo/dw8cxepy) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
 
-The Cuban government acknowledged damage to a military enterprise, one injury and a fire. No deaths have been reported. The U.S. says four F-35As armed with GBU-39 bombs struck four warehouse units. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [Periódico Cubano](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say)
+**One side’s account · Cuban government on casualties, U.S. on weapons.** The Cuban government acknowledged damage to a military enterprise, one injury and a fire. No deaths have been reported. The U.S. says four F-35As armed with GBU-39 bombs struck four warehouse units. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [Periódico Cubano](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014) · [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say)
 
-The Washington Post counted one building destroyed and at least seven others damaged, according to CiberCuba. The New York Times also counted at least eight damaged or destroyed. Satellite images show the roofs beside the destroyed building still in place. What the buildings held when they were hit remains unverified. [CiberCuba](https://www.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349447-imagenes-satelitales-revelan-al-menos-ocho-edificios) · [The New York Times via The Seattle Times](https://www.seattletimes.com/nation-world/satellite-images-show-at-least-8-buildings-in-cuba-facility-were-damaged-or-destroyed/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
+**Reported · Washington Post and New York Times satellite review.** The Washington Post counted one building destroyed and at least seven others damaged, according to CiberCuba. The New York Times also counted at least eight damaged or destroyed. Satellite images show the roofs beside the destroyed building still in place. What the buildings held when they were hit remains unverified. [CiberCuba](https://www.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349447-imagenes-satelitales-revelan-al-menos-ocho-edificios) · [The New York Times via The Seattle Times](https://www.seattletimes.com/nation-world/satellite-images-show-at-least-8-buildings-in-cuba-facility-were-damaged-or-destroyed/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
 - The same plant in April → 2026-04-13 / Cuba’s president tours the shipyard later struck by U.S. bombs
 - Nine minutes earlier → 2026-12-28 / Four F-35As release glide bombs
@@ -826,52 +899,88 @@ The Washington Post counted one building destroyed and at least seven others dam
 
 ## 2026-12-28 After impact — Explosions wake the neighborhood
 
-Eyewitnesses · Civilian · damage
+Residents, via AP · Civilian · damage
 
-Teacher Niurbis Maura de la Cruz told AP about waking to explosions. Some residents reported shattered windows. Authorities kept people away from the damaged shipyard. [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
+**Reported · AP and residents.** Teacher Niurbis Maura de la Cruz told AP about waking to explosions. Some residents reported shattered windows. Authorities kept people away from the damaged shipyard. [Associated Press](https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5)
 
-Cuba’s government reported one injury and said firefighters had extinguished a fire caused by the explosions. IPS Cuba published local photographs of the damaged site and described diminished activity in the city, with reports of police surveillance and threats against opponents. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [IPS Cuba](https://www.ipscuba.net/multimedia/galeria-24-horas-tras-el-ataque-militar-de-estados-unidos-a-cuba/)
+**One side’s account · Cuban government.** Cuba’s government reported one injury and said firefighters had extinguished a fire caused by the explosions. IPS Cuba published local photographs of the damaged site and described diminished activity in the city, with reports of police surveillance and threats against opponents. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929) · [IPS Cuba](https://www.ipscuba.net/multimedia/galeria-24-horas-tras-el-ataque-militar-de-estados-unidos-a-cuba/)
 
-The one reported injury was to a guard at the plant, who was treated in hospital for a small fragment wound to the thigh, according to Cuban state media. No deaths have been reported. We found no independent casualty count. [Periódico Cubano](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/)
+**One side’s account · Cuban state media.** The one reported injury was to a guard at the plant, who was treated in hospital for a small fragment wound to the thigh, according to Cuban state media. No deaths have been reported. We found no independent casualty count. [Periódico Cubano](https://www.periodicocubano.com/identifican-a-la-persona-que-resulto-herida-durante-el-bombardeo-en-la-habana/)
 
-Gen. Dan Caine said bad weather and advance notice to the Cubans kept casualties low. Cuba’s UN ambassador disputed that the two governments had communicated around the attack. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac)
+**Disputed · U.S. military and Cuba’s UN envoy.** Gen. Dan Caine said bad weather and advance notice to the Cubans kept casualties low. Cuba’s UN ambassador disputed that the two governments had communicated around the attack. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac)
 
 - Reported strike area → 2026-12-28 / Bombs strike the naval shipyard
 - Wider disruption → 2026-12-28 / Air travel across the region is disrupted
 
 ## 2026-12-28 After release — U.S. reports no return fire
 
-U.S. account · Military · return
+U.S. military account · Military · return
 
-Caine said no U.S. aircraft or ships came under fire. An American official told Reuters that the attacking aircraft returned to bases in the United States. [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
+**One side’s account · U.S. military.** Caine said no U.S. aircraft or ships came under fire. An American official told Reuters that the attacking aircraft returned to bases in the United States. [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
-Caine said A-10s and F-15Es remained available to respond. Air & Space Forces reported they were outside sovereign Cuban airspace. Their tracks are not established here. [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/)
+**One side’s account · U.S. military.** Caine said A-10s and F-15Es remained available to respond. Air & Space Forces reported they were outside sovereign Cuban airspace. Their tracks are not established here. [Air & Space Forces](https://www.airandspaceforces.com/us-strikes-cuba-drone-site/)
 
 - Strike aircraft → 2026-12-28 / Four F-35As release glide bombs
 - Defensive preparations → 2026-12-27 / Intelligence and tanker flights begin
 
 ## 2026-12-28 Monday — Cuba breaks diplomatic ties
 
-Official response · Diplomacy · break
+Cuban government · Diplomacy · break
 
-Foreign Minister Bruno Rodríguez announced the diplomatic break and said a deadline would be imposed for U.S. diplomats to leave. He also announced suspension of flights returning deported Cubans from the United States, according to IPS Cuba’s report of his press conference. [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
+**Reported · IPS Cuba and AP.** Foreign Minister Bruno Rodríguez announced the diplomatic break and said a deadline would be imposed for U.S. diplomats to leave. He also announced suspension of flights returning deported Cubans from the United States, according to IPS Cuba’s report of his press conference. [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
 
-In a presidential statement Díaz-Canel said Cuba would avoid escalation while reserving its right to defend itself. He condemned the strike and denied having acquired or developed weapons intended to attack U.S. territory. [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
+**On record · Díaz-Canel.** In a presidential statement Díaz-Canel said Cuba would avoid escalation while reserving its right to defend itself. He condemned the strike and denied having acquired or developed weapons intended to attack U.S. territory. [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
 
-The official Revolutionary Government declaration explicitly connected the strike to the fuel blockade and described both as part of the U.S. pressure campaign. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
+**On record · Cuban government.** The official Revolutionary Government declaration explicitly connected the strike to the fuel blockade and described both as part of the U.S. pressure campaign. [Granma · Cuban Revolutionary Government](https://www.granma.cu/cuba/2026-12-28/declaracion-del-gobierno-revolucionario-28-12-2026-06-12-54) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
 
 - Immediate trigger → 2026-12-28 / Bombs strike the naval shipyard
 - U.S. justification → 2026-12-28 / Washington argues it acted to prevent a threat
 - International response → 2026-12-28 / Guterres calls for restraint
 
+## 2026-12-28 Early morning — Trump says Cuba wants to talk. Cuba denies any talks
+
+Trump’s claim · Cuba denies talks · Diplomacy · readytalk
+
+**Reported · Politico, from a call with Trump.** About two hours after the strike, Politico’s Dasha Burns posted that Trump had told her Cuba was “ready to talk.” Asked if Cuba had responded, he said only that it wanted to talk. [Dasha Burns, Politico, on X](https://x.com/DashaBurns/status/2137474315356385709) · [ANI](https://www.aninews.in/news/world/us/trump-says-cuba-is-ready-to-talk-following-us-military-strikes20261228152532/) · [Mediaite](https://www.mediaite.com/media/news/trump-says-cuba-is-ready-to-talk-in-flurry-of-calls-to-reporters-after-strikes/)
+
+**One side’s account · Trump, via Fox News.** Fox’s Bret Baier said Trump told him that Cuban officials had told Rubio they “want peace.” We could open only the summary of the Fox clip, so the wording comes from a partisan site that covered it. [Fox News](https://www.fox.com/watch/clip/fmc-dukj5n5yubnij3ze/bret-baier-shares-details-of-phone-call-with-president-trump-after-cuba-strike) · [Trending Politics](https://trendingpoliticsnews.com/new-cuba-wants-peace-after-us-strikes-hammer-havana-jrupp/)
+
+**One side’s account · Cuban government.** Cuba’s foreign minister and UN ambassador denied that any talks were taking place. Díaz-Canel said Cuba was open to dialogue between equals, which is not the same as confirming talks. [CiberCuba, quoting Cubadebate](https://www.cibercuba.com/noticias/2026-12-28-u1-e74-s27061-nid349363-bruno-rodriguez-desmiente-conversaciones-washington-tras) · [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/cubas-un-ambassador-denies-trumps-claim-of-pre-strike-talks) · [La Jornada](https://www.jornada.com.mx/noticia/2026/12/28/mundo/diazcanel-afirma-que-cuba-nunca-atacara-a-eu-pero-no-renunciara-a-defenderse)
+
+**Reported · AP.** The next day Trump said Rubio was in contact with Cuba daily, even hourly. Rubio declined to say with whom. [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+- The dispute over earlier contact → 2026-12-27 / Did Washington and Havana talk before the strike?
+- What Havana said publicly → 2026-12-28 / Díaz-Canel says Cuba will defend itself but avoid escalation
+- The one call reported in detail → 2026-12-29 / Rubio reportedly called Raúl Castro’s grandson after the strike
+
+## 2026-12-28 Morning — Díaz-Canel says Cuba will defend itself but avoid escalation
+
+Díaz-Canel on X · Diplomacy · reply
+
+**On record · Díaz-Canel on X.** In 13 posts from 07:03 Havana time, he described a limited strike with one person injured and said Cuba’s forces were fully ready for combat. He said Cuba would answer any aggression with force, in self-defense, and would do everything possible to avoid escalation. [Miguel Díaz-Canel on X](https://x.com/DiazCanelB/status/2137504800149278968)
+
+**On record · Díaz-Canel on X.** He said Cuba had not acquired or developed offensive weapons to attack U.S. territory. The White House says the opposite, and neither claim has been independently settled. [Miguel Díaz-Canel on X](https://x.com/DiazCanelB/status/2137504800149278968) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
+
+**Reported · La Jornada and EFE.** In a video message he said Cuba would never attack the United States but would never give up its right to defend itself. [La Jornada](https://www.jornada.com.mx/noticia/2026/12/28/mundo/diazcanel-afirma-que-cuba-nunca-atacara-a-eu-pero-no-renunciara-a-defenderse) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/)
+
+**Reported · CiberCuba.** Later he told a crowd: “No one surrenders here, damn it!” [CiberCuba](https://en.cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349430-diaz-canel-advierte-eeuu-tras-ataque-cuba-infierno)
+
+- His message the day before → 2026-12-27 / Díaz-Canel says Cuba does not want war but does not fear it
+- Diplomatic break → 2026-12-28 / Cuba breaks diplomatic ties
+- Washington’s argument → 2026-12-28 / Washington argues it acted to prevent a threat
+- Trump’s claim about talks → 2026-12-28 / Trump says Cuba wants to talk. Cuba denies any talks
+
 ## 2026-12-28 Morning — Washington argues it acted to prevent a threat
 
-Disputed claim · Policy · case
+Disputed claim · White House · Policy · case
 
-At Mar-a-Lago, Trump cited missiles, aerial drones and underwater systems. The White House said the facility threatened Florida and shipping and claimed all targeted weapons were destroyed. [TIME](https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
+**One side’s account · Trump and the White House.** At Mar-a-Lago, Trump cited missiles, aerial drones and underwater systems. The White House said the facility threatened Florida and shipping and claimed all targeted weapons were destroyed. [TIME](https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
-Trump acknowledged there was no explicit evidence of a plan to attack. Cuba denied acquiring or making offensive weapons for an attack on U.S. territory, while affirming its right to armed defense. [Axios](https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) · [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu)
+**Disputed · Washington and Havana.** Trump acknowledged there was no explicit evidence of a plan to attack. Cuba denied acquiring or making offensive weapons for an attack on U.S. territory, while affirming its right to armed defense. [Axios](https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe) · [EFE](https://efe.com/mundo/2026-12-28/diaz-canel-cuba-gobierno-reaccion-ataque-eeuu/) · [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu)
 
+**One side’s account · Rubio.** Rubio said Cuba had threatened, two weeks earlier, to shoot down a civilian plane that dropped leaflets. The foreign ministry’s December 8 statement said Cuba had the means to stop such flights. It did not mention shooting one down, and we found no Cuban statement that did. [Rev · transcript](https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes) · [Cuban Foreign Ministry](https://cubaminrex.cu/es/no-se-tolerara-la-impunidad-ante-la-violacion-del-espacio-aereo-cubano)
+
+- What Cuba said on December 8 → 2026-12-08 / Cuba says it has the means to stop another flight
 - The naval craft in the photos → 2026-12-28 / What the photos show of Cuba’s sea drones
 - Earlier condition → 2026-12-22 / Trump names a possible trigger
 - Earlier evidence of drones → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
@@ -880,35 +989,35 @@ Trump acknowledged there was no explicit evidence of a plan to attack. Cuba deni
 
 ## 2026-12-28 Monday — Guterres calls for restraint
 
-UN statement · Diplomacy · un
+UN transcript · Cuban envoy · Diplomacy · un
 
-UN Secretary-General António Guterres condemned the attack as a violation of international law, invoked the UN Charter’s restrictions on force and urged both governments to de-escalate. [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac)
+**On record · Guterres, UN transcript.** UN Secretary-General António Guterres condemned the attack as a violation of international law, invoked the UN Charter’s restrictions on force and urged both governments to de-escalate. [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac)
 
-Cuba’s UN ambassador Ernesto Soberón Guzmán requested an emergency Security Council meeting and condemned the strike. He also disputed that Cuba and the United States had communicated around the attack. [Europa Press](https://www.europapress.es/internacional/noticia-cuba-pide-reunion-emergencia-consejo-seguridad-ataque-eeuu-20261228190518.html)
+**Reported · Europa Press.** Cuba’s UN ambassador Ernesto Soberón Guzmán requested an emergency Security Council meeting and condemned the strike. He also disputed that Cuba and the United States had communicated around the attack. [Europa Press](https://www.europapress.es/internacional/noticia-cuba-pide-reunion-emergencia-consejo-seguridad-ataque-eeuu-20261228190518.html)
 
-Legal scholars interviewed by AP challenged the justification for self-defense. These are legal assessments. No judicial ruling is presented here. [Associated Press](https://apnews.com/article/66c0a0a5470fffeb65057ccc18973f9d)
+**Reported · Legal scholars, via AP.** Legal scholars interviewed by AP challenged the justification for self-defense. These are legal assessments. No judicial ruling is presented here. [Associated Press](https://apnews.com/article/66c0a0a5470fffeb65057ccc18973f9d)
 
 - Washington’s case → 2026-12-28 / Washington argues it acted to prevent a threat
 - Diplomatic rupture → 2026-12-28 / Cuba breaks diplomatic ties
 
 ## 2026-12-28 Monday — Air travel across the region is disrupted
 
-Reported · Civilian · flights
+AP report · Civilian · flights
 
-AP reported that the FAA extended restrictions on U.S. flights in Cuban airspace to 09:00 Eastern on Tuesday, December 29. Delays affected travel elsewhere in the Caribbean as well. [Associated Press](https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217)
+**Reported · AP.** AP reported that the FAA extended restrictions on U.S. flights in Cuban airspace to 09:00 Eastern on Tuesday, December 29. Delays affected travel elsewhere in the Caribbean as well. [Associated Press](https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217)
 
-European authorities advised airlines to avoid the airspace through January 4. These were notices reported on December 28, not live flight guidance. [Associated Press](https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217)
+**Reported · AP.** European authorities advised airlines to avoid the airspace through January 4. These were notices reported on December 28, not live flight guidance. [Associated Press](https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217)
 
 - Trigger → 2026-12-28 / Bombs strike the naval shipyard
 - Local impact → 2026-12-28 / Explosions wake the neighborhood
 
 ## 2026-12-28 Monday — Lawmakers challenge the decision
 
-Political response · Policy · congress
+Lawmakers, via AP · Policy · congress
 
-After a briefing by Secretary of State Marco Rubio, senior congressional Democrats including Jim Himes said they had seen no evidence of an imminent threat justifying the strikes. [Associated Press](https://apnews.com/article/b5540521c7609e205c7ba5189b07be83)
+**Reported · AP.** After a briefing by Secretary of State Marco Rubio, senior congressional Democrats including Jim Himes said they had seen no evidence of an imminent threat justifying the strikes. [Associated Press](https://apnews.com/article/b5540521c7609e205c7ba5189b07be83)
 
-Democrats sought limits on further action. Some Republicans also questioned the lack of prior authorization, while others backed the president. [Associated Press](https://apnews.com/article/da87cb60597ba79caf5ae149faf7d02a) · [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [Axios](https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe)
+**Reported · AP and Axios.** Democrats sought limits on further action. Some Republicans also questioned the lack of prior authorization, while others backed the president. [Associated Press](https://apnews.com/article/da87cb60597ba79caf5ae149faf7d02a) · [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [Axios](https://www.axios.com/newsletters/axios-pm-3227e498-253f-4bfa-9057-8c5bfabfa9fe)
 
 - Pre-strike concerns → 2026-12-26 / Havana says it has prepared
 - What has been made public → 2026-12-28 / What do the published images show?
@@ -917,23 +1026,23 @@ Democrats sought limits on further action. Some Republicans also questioned the 
 
 Open question · Policy · evidence
 
-U.S. officials released photographs of small fixed-wing aircraft, maritime craft and a torpedo-like object. El País identified potentially attack-capable aircraft and roughly a hundred naval hulls in those images. The pictures provide some evidence of possible weapon development, but their operational status and locations at the moment of attack remain unclear. [El País](https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
+**Reported · El País and AP, on U.S. photos.** U.S. officials released photographs of small fixed-wing aircraft, maritime craft and a torpedo-like object. El País identified potentially attack-capable aircraft and roughly a hundred naval hulls in those images. The pictures provide some evidence of possible weapon development, but their operational status and locations at the moment of attack remain unclear. [El País](https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40)
 
-Trump posted eleven different images. Marco Rubio and Pete Hegseth each reposted four of them. Two are overhead views labeled as the shipyard. For the others, officials have not said who took them, when or where, or how Washington got them. The New York Times matched a photo of dozens of hulls to a shipyard warehouse. We found no confirmed location for the winged drones or the underwater craft in the indoor photos. [Trump’s Truth](https://www.trumpstruth.org/statuses/44108) · [The War Zone](https://www.twz.com/news-features/were-cubas-drones-really-a-threat) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html) · [DroneXL](https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/)
+**On record · Posts by Trump, Rubio and Hegseth.** Trump posted eleven different images. Marco Rubio and Pete Hegseth each reposted four of them. Two are overhead views labeled as the shipyard. For the others, officials have not said who took them, when or where, or how Washington got them. The New York Times matched a photo of dozens of hulls to a shipyard warehouse. We found no confirmed location for the winged drones or the underwater craft in the indoor photos. [Trump’s Truth](https://www.trumpstruth.org/statuses/44108) · [The War Zone](https://www.twz.com/news-features/were-cubas-drones-really-a-threat) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html) · [DroneXL](https://dronexl.co/2026/12/28/us-strikes-cuba-drone-program/)
 
-Weapons specialists consulted by AP and defense officials interviewed by ABC News questioned the sophistication and reach of the weapons depicted. A February inventory by the International Institute for Strategic Studies omitted the alleged drone systems, according to El País. An incomplete public inventory cannot establish absence. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557) · [El País](https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html)
+**Reported · Specialists, via AP, ABC and El País.** Weapons specialists consulted by AP and defense officials interviewed by ABC News questioned the sophistication and reach of the weapons depicted. A February inventory by the International Institute for Strategic Studies omitted the alleged drone systems, according to El País. An incomplete public inventory cannot establish absence. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557) · [El País](https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html)
 
-Estimates of aerial range conflict. Norwegian drone researcher Richard Hann identified the orange aircraft as a Skywalker X8, a hobby model he said has a 20-mile range. Samuel Bendett of the Center for Naval Analyses estimated that the drones could fly up to 62 miles, more if launched from boats. Other published figures for the X8 run from about 18 miles to more than 200, depending on speed, flight time and payload. [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html) · [DroneXL](https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/)
+**Disputed · Specialists disagree on range.** Estimates of aerial range conflict. Norwegian drone researcher Richard Hann identified the orange aircraft as a Skywalker X8, a hobby model he said has a 20-mile range. Samuel Bendett of the Center for Naval Analyses estimated that the drones could fly up to 62 miles, more if launched from boats. Other published figures for the X8 run from about 18 miles to more than 200, depending on speed, flight time and payload. [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html) · [DroneXL](https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/)
 
-Palmer Luckey, founder of the drone maker Anduril, says every drone shown could reach the United States. Fabian Hoffmann of the Norwegian Institute for Defence Studies said a heavily adapted X8 might, but he saw no evidence of one. [DroneXL](https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/)
+**Disputed · Could they reach the United States?.** Palmer Luckey, founder of the drone maker Anduril, says every drone shown could reach the United States. Fabian Hoffmann of the Norwegian Institute for Defence Studies said a heavily adapted X8 might, but he saw no evidence of one. [DroneXL](https://dronexl.co/2026/12/29/cuba-hobby-drone-skywalker-x8-range-palmer-luckey-bet/)
 
 Key West is about 90 miles from the nearest part of Cuba, and about 103 from Havana by our measurement. Carrying explosives would shorten a drone’s range, one expert said. Several analysts considered Guantánamo Bay a more realistic target. [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html)
 
-CNN reported that four people familiar with U.S. intelligence described Cuba’s own drones as rudimentary and doubted they could be guided to a target in the United States. One said Russia had also supplied several attack drones. We read this through other outlets because CNN’s page was unavailable. [Ukrainska Pravda via Yahoo News](https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html)
+**Reported · CNN, unnamed sources.** CNN reported that four people familiar with U.S. intelligence described Cuba’s own drones as rudimentary and doubted they could be guided to a target in the United States. One said Russia had also supplied several attack drones. We read this through other outlets because CNN’s page was unavailable. [Ukrainska Pravda via Yahoo News](https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html)
 
-Cuban public imagery predating the strike documents drones used for surveillance and a firefighting demonstration, with independent Cuban analysis identifying apparent military adaptation. It provides a different evidentiary basis from the undisclosed U.S. intelligence. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Presidencia de Cuba](https://www.presidencia.gob.cu/es/noticias/meteoro-2025-ejercicio-de-prevencion-con-rigor-y-disciplina/) · [La Nación (Costa Rica)](https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/)
+**On record · Cuban images from before the strike.** Cuban public imagery predating the strike documents drones used for surveillance and a firefighting demonstration, with independent Cuban analysis identifying apparent military adaptation. It provides a different evidentiary basis from the undisclosed U.S. intelligence. [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Presidencia de Cuba](https://www.presidencia.gob.cu/es/noticias/meteoro-2025-ejercicio-de-prevencion-con-rigor-y-disciplina/) · [La Nación (Costa Rica)](https://www.nacion.com/el-mundo/realmente-cuba-fabricaba-drones-de-ataque-el/3NUKGS5S7VGXHFR764IVEZ3LBA/story/)
 
-No independently validated inventory establishes the alleged quantities or the presence of operational long-range missiles and drones at Casablanca. The photographs and early reporting do not establish an imminent attack, a strike plan, or complete destruction of the claimed arsenal. [Factchequeado](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557)
+**Disputed · Washington’s wider claims.** No independently validated inventory establishes the alleged quantities or the presence of operational long-range missiles and drones at Casablanca. The photographs and early reporting do not establish an imminent attack, a strike plan, or complete destruction of the claimed arsenal. [Factchequeado](https://factchequeado.com/teexplicamos/20261228/que-sabemos-del-programa-de-drones-de-cuba/) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/) · [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [ABC News](https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557)
 
 - Boats and underwater craft → 2026-12-28 / What the photos show of Cuba’s sea drones
 - Cuban footage predating the strike → 2026-05-22 / Cuban imagery documents unmanned aircraft before the strike
@@ -946,11 +1055,11 @@ No independently validated inventory establishes the alleged quantities or the p
 
 U.S. photos · expert analysis · Military · seadrones
 
-Photos released by Washington show dozens of small boat hulls. USNI News, the U.S. Naval Institute’s news service, said they appeared to be mid-assembly, without engines or payloads. The New York Times matched a photo of dozens of hulls to a warehouse at the site using satellite images. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html)
+**Reported · USNI News and New York Times, on U.S. photos.** Photos released by Washington show dozens of small boat hulls. USNI News, the U.S. Naval Institute’s news service, said they appeared to be mid-assembly, without engines or payloads. The New York Times matched a photo of dozens of hulls to a warehouse at the site using satellite images. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [The New York Times via El Diario de Juárez](https://diario.mx/el-paso/2026/dec/28/ponen-en-duda-amenaza-de-los-drones-cubanos-1155023.html)
 
-Naval drone specialist Chris Rawley said the boats were far smaller than Ukraine’s ship-sinking drones. He thought a swarm could disrupt a port but was unlikely to sink a ship. Mark Cancian of CSIS said speedboats could be a threat in nearby waters, but noted no public evidence of a testing program. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html)
+**Reported · Specialists, via USNI News and Stars and Stripes.** Naval drone specialist Chris Rawley said the boats were far smaller than Ukraine’s ship-sinking drones. He thought a swarm could disrupt a port but was unlikely to sink a ship. Mark Cancian of CSIS said speedboats could be a threat in nearby waters, but noted no public evidence of a testing program. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html)
 
-Another image shows an underwater craft on a truck. Analyst H I Sutton called it basic: about the size of a torpedo, probably slow and short-range, and able to attack ships at anchor or in port. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say)
+**Reported · Analyst, via USNI News.** Another image shows an underwater craft on a truck. Analyst H I Sutton called it basic: about the size of a torpedo, probably slow and short-range, and able to attack ships at anchor or in port. [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say)
 
 Cuba has built unusual naval craft before, including a midget submarine and a torpedo-carrying vehicle for divers. We found no public reporting of Cuban military surface drones from before the strike. Nothing public shows that these craft were operational. [USNI News](https://news.usni.org/2021/05/17/new-photos-reveal-details-of-cubas-tiny-lethal-attack-submarine) · [USNI News](https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say) · [Stars and Stripes](https://www.stripes.com/theaters/americas/2026-12-28/analysis-cuba-strikes-drones-23886339.html)
 
@@ -959,13 +1068,45 @@ Cuba has built unusual naval craft before, including a midget submarine and a to
 - The U.S. argument → 2026-12-28 / Washington argues it acted to prevent a threat
 - Where the bombs fell → 2026-12-28 / Bombs strike the naval shipyard
 
+## 2026-12-29  — The Security Council meets on the strike but takes no action
+
+UN News · AP · NPR · Diplomacy · council
+
+**On record · UN News.** Guterres told the council that the “force of law must prevail over the law of force.” China and Russia condemned the strike. The council took no action. [UN News](https://news.un.org/en/story/2026/12/1169085) · [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+**Reported · NPR.** Britain said it had not seen evidence that would justify the strike. France also remained critical. Some Latin American governments close to Trump, including Argentina and Colombia, welcomed it. [NPR](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack)
+
+**One side’s account · United States.** Ambassador Mike Waltz said Cuba was stockpiling explosive drone boats. He conceded that intelligence is not always perfect, but said Trump would not wait for an attack. [NPR](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack) · [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+**One side’s account · Cuba.** Ambassador Ernesto Soberón Guzmán said Cuba had no offensive weapons to attack the United States and again denied any talks with Washington. [NPR](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack) · [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+- Cuba’s request for the meeting → 2026-12-28 / Guterres calls for restraint
+- The dispute over talks → 2026-12-27 / Did Washington and Havana talk before the strike?
+- What the public evidence shows → 2026-12-28 / What do the published images show?
+
+## 2026-12-29 Reporting — Rubio reportedly called Raúl Castro’s grandson after the strike
+
+New York Times and Bloomberg, unnamed sources · Diplomacy · call
+
+**Reported · New York Times, via CiberCuba.** Rubio spoke with Raúl Guillermo Rodríguez Castro on Monday, after the strike. The call was brief, with little substance. The U.S. still wanted a deal and could use force again. [CiberCuba, relaying The New York Times](https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares)
+
+**Reported · Bloomberg, via Investing.com.** Bloomberg also reported a call after the strike. The State Department declined to comment. We could not open either original article. [Bloomberg via Investing.com](https://www.investing.com/news/economy-news/rubio-spoke-with-castros-grandson-after-cuba-strike-bloomberg-reports-5107010)
+
+**Disputed.** The Times said they had not spoken again by Tuesday afternoon, while Trump described daily and hourly contact. Cuba denies any talks. [CiberCuba, relaying The New York Times](https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares) · [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+**Reported · Washington Post, via CiberCuba.** Three days before the strike, the Post reported that Washington had broken off talks with him because he had limited influence inside the government. [CiberCuba, relaying The Washington Post](https://en.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349206-eeuu-dejo-negociar-cangrejo-escaso-poder-dentro)
+
+- He met the CIA director in May → 2026-05-14 / CIA director meets Cuba’s intelligence chief in Havana
+- Was there contact before the strike? → 2026-12-27 / Did Washington and Havana talk before the strike?
+- Trump’s claim about talks → 2026-12-28 / Trump says Cuba wants to talk. Cuba denies any talks
+
 ## 2026-12-29 Analysis — What else might explain the timing?
 
-Interpretation · Policy · motives
+Interpretation · AP, Axios · Policy · motives
 
-AP reported that some analysts saw pressure for concessions or a change of government as possible motives. Axios cited unnamed people close to Trump who connected his thinking to Venezuela. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [Axios](https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change)
+**Reported · AP and Axios, some sources unnamed.** AP reported that some analysts saw pressure for concessions or a change of government as possible motives. Axios cited unnamed people close to Trump who connected his thinking to Venezuela. [Associated Press](https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40) · [Axios](https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change)
 
-These accounts suggest other objectives but cannot establish a decisive private motive. The public rationale focused on military capability. Why December 28 specifically remains open. [Axios](https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
+**Disputed.** These accounts suggest other objectives but cannot establish a decisive private motive. The public rationale focused on military capability. Why December 28 specifically remains open. [Axios](https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
 - Venezuelan precedent → 2026-01-03 / A major Cuban ally falls
 - Year-long fuel pressure → 2026-01-29 / Oil suppliers face a tariff threat
@@ -989,19 +1130,129 @@ Briefed the press on timing and aircraft. He identified Donovan as the recipient
 
 **Marco Rubio** · U.S. secretary of state
 
-Briefed legislators. Senator Chris Coons said Rubio described previous warnings to Cuba about drones. [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [Associated Press](https://apnews.com/article/b5540521c7609e205c7ba5189b07be83)
+Briefed legislators and argued Washington’s case. Trump says he is in contact with Cuba, which Cuba denies. The New York Times and Bloomberg reported a call with Raúl Castro’s grandson after the strike. [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [Associated Press](https://apnews.com/article/b5540521c7609e205c7ba5189b07be83) · [Rev · transcript](https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes) · [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/cubas-un-ambassador-denies-trumps-claim-of-pre-strike-talks) · [CiberCuba, relaying The New York Times](https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares) · [Bloomberg via Investing.com](https://www.investing.com/news/economy-news/rubio-spoke-with-castros-grandson-after-cuba-strike-bloomberg-reports-5107010)
+
+**Pete Hegseth** · U.S. defense secretary
+
+Announced that the strike had destroyed offensive weapons and reposted four of the released photos. [Ynet with news agencies](https://www.ynetnews.com/article/bj00kafyzqg) · [Trump’s Truth](https://www.trumpstruth.org/statuses/44108)
+
+**John Ratcliffe** · CIA director
+
+Met senior Cuban officials in Havana in May. He later said he had warned them not to share Nicolás Maduro’s fate. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [Fox News](https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana)
+
+**Mike Waltz** · U.S. ambassador to the UN
+
+Defended the strike at the Security Council on December 29. [NPR](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack) · [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+**Jim Himes** · U.S. representative · Democrat
+
+Said he had seen no evidence of an imminent threat that justified the strike. [Associated Press](https://apnews.com/article/b5540521c7609e205c7ba5189b07be83)
+
+**Chris Coons** · U.S. senator · Democrat
+
+Relayed Rubio’s account of earlier U.S. warnings to Cuba about drones. [Associated Press](https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1) · [Associated Press](https://apnews.com/article/b5540521c7609e205c7ba5189b07be83)
+
+**Bill Cassidy** · U.S. senator · Republican
+
+Questioned before the strike whether Congress had been shown that Cuba was a significant risk. [TIME](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/)
+
+**Elizabeth Warren** · U.S. senator · Democrat
+
+Asked the Treasury Department in December to assess how U.S. policy affected fuel and civilian services in Cuba. [U.S. Senate · Elizabeth Warren](https://www.banking.senate.gov/wp-content/uploads/2026/12/12.22.26-Letter-to-US-Browne-re-Cuba.pdf)
 
 **Miguel Díaz-Canel** · President of Cuba
 
-Announced emergency preparations during the fuel crisis, described Cuba’s defense doctrine and denied hostile intentions in May. After the strike he acknowledged damage and one injury and condemned the operation. [Canal Caribe · Cuban state television](https://www.youtube.com/watch?v=noQQJJ6ZhVA) · [EFE](https://efe.com/mundo/2026-02-07/gobierno-cuba-cierre-hoteles-turistas-desabastecimiento-combustible/) · [Granma · Cuban Communist Party](https://www.granma.cu/cuba/2026-04-12/en-el-concepto-de-los-revolucionarios-no-esta-rendirnos) · [CBS News](https://www.cbsnews.com/news/cuba-president-poses-no-threat-us-military-drones/) · [El 19 Digital · via Presidencia de Cuba](https://www.el19digital.com/articulos/ver/185757-declaraciones-del-presidente-de-cuba-ante-el-artero-ataque-militar-de-eeuu) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
+Promised to resist any invasion and denied that Cuba threatens the United States. After the strike he acknowledged damage and one injury, condemned the operation and said Cuba would avoid escalation. [Tribuna de La Habana · official transcript](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/) · [Miguel Díaz-Canel on X](https://x.com/DiazCanelB/status/2137257298149970333) · [Miguel Díaz-Canel on X](https://x.com/DiazCanelB/status/2137504800149278968) · [UyPress · reproduces Granma](https://www.uypress.net/Internacionales/Declaracion-Cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz-uc158929)
+
+**Manuel Marrero Cruz** · Prime minister of Cuba
+
+Told the National Assembly in December that Cuba had obtained only 7 percent of the fuel it needed since late January. [Bloomberg Línea](https://www.bloomberglinea.com/mundo/estados-unidos/presion-de-eeuu-deja-a-cuba-sin-el-93-del-combustible-que-necesita-y-con-danos-por-us8000-millones/)
 
 **Bruno Rodríguez** · Cuban foreign minister
 
-Challenged the drone allegations in May, denounced the fuel blockade at the UN in October, and announced the break in diplomatic ties in December. [Bruno Rodríguez · official X account](https://x.com/BrunoRguezP/status/2056091264831942854) · [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Bruno Rodríguez · United Nations](https://estatements.un.org/estatements/10.0010/20261028100000000/gvfQTEIWbQtxrtF/CvSvaKXtseJqYzI_nyc_en.pdf#page=1) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
+Challenged the drone allegations in May, denounced the fuel blockade at the UN in October, and announced the break in diplomatic ties in December. He denies any talks with Washington. [Bruno Rodríguez · official X account](https://x.com/BrunoRguezP/status/2056091264831942854) · [elTOQUE](https://eltoque.com/los-drones-de-las-far-quien-los-fabrica-cuanto-cuestan) · [Bruno Rodríguez · United Nations](https://estatements.un.org/estatements/10.0010/20261028100000000/gvfQTEIWbQtxrtF/CvSvaKXtseJqYzI_nyc_en.pdf#page=1) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/) · [CiberCuba, quoting Cubadebate](https://www.cibercuba.com/noticias/2026-12-28-u1-e74-s27061-nid349363-bruno-rodriguez-desmiente-conversaciones-washington-tras)
+
+**Ernesto Soberón Guzmán** · Cuban ambassador to the UN
+
+Asked for the emergency Security Council meeting and denied any contact with Washington before, during or after the strike. [Europa Press](https://www.europapress.es/internacional/noticia-cuba-pide-reunion-emergencia-consejo-seguridad-ataque-eeuu-20261228190518.html) · [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/cubas-un-ambassador-denies-trumps-claim-of-pre-strike-talks) · [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+**Lázaro Álvarez Casas** · Cuban interior minister
+
+Took part in the May meeting with the CIA director in Havana. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [ABC News](https://abcnews.com/International/cia-director-john-ratcliffe-meets-top-cuban-officials/story?id=132981976)
+
+**Ramón Romero Curbelo** · Head of Cuban intelligence
+
+Took part in the May meeting with the CIA director. He appears in the photo the CIA published. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [ABC News](https://abcnews.com/International/cia-director-john-ratcliffe-meets-top-cuban-officials/story?id=132981976)
+
+**Raúl Castro** · Former president of Cuba
+
+Led Cuba from 2008 to 2018. The United States indicted him in 2026 over the 1996 downing of two planes flown by Brothers to the Rescue. His grandson has been a go-between with Washington. [Drop Site News with Belly of the Beast](https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea) · [CiberCuba, relaying The New York Times](https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares)
+
+**Raúl Guillermo Rodríguez Castro** · Raúl Castro’s grandson · go-between with Washington
+
+An Interior Ministry officer who has led his grandfather’s security. He is not known to hold a formal government post, but he met the CIA director in May and reportedly spoke with Rubio after the strike. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [CiberCuba, relaying The New York Times](https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares) · [CiberCuba, relaying The Washington Post](https://en.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349206-eeuu-dejo-negociar-cangrejo-escaso-poder-dentro)
+
+**Steven Edwin Mylrea** · Canadian pilot and online adventurer
+
+Flew from Summerland Key to Havana and dropped political leaflets on December 4. He was known for online stunts, including a voyage in a homemade houseboat. He says he supports Trump. No link to the CIA or U.S. military has been established, and the State Department denies one. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [CBC via Yahoo News Canada](https://ca.news.yahoo.com/inside-neverlanding-homemade-houseboat-captivated-001104116.html) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned)
 
 **António Guterres** · UN secretary-general
 
-Condemned the strike and urged diplomacy and restraint by both sides. [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac)
+Condemned the strike and urged diplomacy and restraint by both sides. [United Nations](https://transcripts.un.org/en/asset/k15/k15qcy0gac) · [UN News](https://news.un.org/en/story/2026/12/1169085)
+
+**Tedros Adhanom Ghebreyesus** · WHO director-general
+
+Visited Cuba in November and warned that fuel shortages and sanctions were straining health care. [World Health Organization](https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-press-conference---24-november-2026)
+
+## Organizations
+
+**U.S. Southern Command** · U.S. military command for Latin America
+
+Led the strike and the flights that supported it. [U.S. Southern Command](https://www.southcom.mil/About/Leadership/Bio-Article-View/Article/4398122/gen-francis-l-donovan/) · [Defense News](https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/)
+
+**CIA** · U.S. foreign intelligence agency
+
+Its director met Cuban officials in Havana in May. Cuban suspicion about the leaflet flight touched on it too, but no link has been shown. [AP via Chattanooga Times Free Press](https://www.timesfreepress.com/news/2026/may/15/cia-director-john-ratcliffe-met-with-raul-castros-grandson-in-havana-us-and-cuban-officials-say/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned)
+
+**U.S. State Department** · U.S. foreign ministry
+
+Published the July drone assessment and handles contact with Cuba. It denied any role in the leaflet flight. [U.S. Department of State](https://www.state.gov/wp-content/uploads/2026/07/Cuba-Report.pdf#page=94) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned)
+
+**Granma Military Industrial Enterprise** · Cuban military shipyard in Casablanca
+
+The site struck on December 28. State media had toured it in April. It is unrelated to the newspaper of the same name. [elTOQUE](https://eltoque.com/minuto-a-minuto/ataque-de-estados-unidos-a-cuba-ultimas-noticias-en-vivo/dw8cxepy) · [Radio Rebelde](https://www.radiorebelde.cu/visita-diaz-canel-empresa-militar-industrial-granma-13042026/)
+
+**Cuban foreign ministry** · Known by its initials, MINREX
+
+Issued the December 8 airspace warning and announced the break in ties. [Cuban Foreign Ministry](https://cubaminrex.cu/es/no-se-tolerara-la-impunidad-ante-la-violacion-del-espacio-aereo-cubano) · [IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/primeras-declaraciones-oficiales-sobre-ataque-estadounidense-a-cuba/)
+
+**UN Security Council** · UN body responsible for peace and security
+
+Met on December 29 at Cuba’s request and took no action. [UN News](https://news.un.org/en/story/2026/12/1169085) · [Associated Press via KSAT](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/)
+
+**UN General Assembly** · All UN member states
+
+Voted in October for an end to the U.S. embargo. [United Nations General Assembly](https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf)
+
+**World Health Organization** · UN health agency
+
+Reported on the effects of shortages on hospitals and patients. [World Health Organization](https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-press-conference---24-november-2026)
+
+**OCHA** · UN humanitarian office
+
+Coordinates aid and publishes the needs figures used here. [OCHA](https://www.unocha.org/publications/report/cuba/cuba-united-nations-plan-action-monthly-monitoring-august-2026)
+
+**Cubalex** · Cuban legal rights group working from abroad
+
+Counts protests. Its totals differ from those of other monitors. [Cubalex](https://cubalex.org/informe/cuba-en-cifras-corte-mensual-de-represion-octubre-2026/)
+
+**Observatorio Cubano de Conflictos** · Cuban conflict monitor based abroad
+
+Counts protests and complaints with its own method, so its totals should not be added to those of Cubalex. [Martí Noticias](https://www.martinoticias.com/a/apagones-inseguridad-y-represi%C3%B3n-marcan-las-denuncias-en-cuba-durante-octubre/483297.html)
+
+**Mexicali Educators Society** · Group directed by Steven Edwin Mylrea
+
+The plane used in the leaflet flight was registered to it. Its YouTube channel carries videos of his travels. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [YouTube · Mexicali Educators Society](https://www.youtube.com/@MexicaliEducatorsSociety)
 
 ## Source index
 
@@ -1293,6 +1544,76 @@ Condemned the strike and urged diplomacy and restraint by both sides. [United Na
 
 144. Trump’s Truth · [Archive of Donald Trump’s Truth Social posts](https://www.trumpstruth.org/statuses/44108) — 28 December, 07:05–07:08 UTC · third-party archive of the original image posts (trumpphotos)
 
+145. Miami Herald via Yahoo News · [Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) — 4 December · identifies the pilot, his plane and his account of the flight (herald)
+
+146. CBS News Miami · [Plane carrying man and dog lands in Florida Keys after dropping leaflets over Cuba, deputies say](https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/) — 4–5 December · sheriff’s account and leaflet texts (cbsleaflet)
+
+147. Al Jazeera · [Mystery planes over Havana: What happened and why is Cuba concerned?](https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned) — 4 December · State Department denial; relays CiberCuba on one leaflet (pilotjazeera)
+
+148. Drop Site News with Belly of the Beast · [MAGA Fanatic With a “Messiah Complex”: The Pilot Who Invaded Cuba’s Airspace](https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea) — 6 December · left-leaning outlets; quotes the pilot’s posts and a leaflet (dropsite)
+
+149. CBC via Yahoo News Canada · [Inside the Neverlanding, the homemade houseboat that has captivated fans](https://ca.news.yahoo.com/inside-neverlanding-homemade-houseboat-captivated-001104116.html) — 3 December 2025 · interview with the pilot, a year before the flight (houseboatcbc)
+
+150. The Detroit News via Yahoo News · [Canadian’s houseboat voyage starting anew in Port Austin?](https://www.yahoo.com/news/articles/canadians-houseboat-voyage-starting-anew-014958639.html) — 26 March 2026 · earlier coverage of the pilot (houseboatnews)
+
+151. YouTube · Mexicali Educators Society · [Channel of the society the pilot directs](https://www.youtube.com/@MexicaliEducatorsSociety) — The pilot’s own material, not independent reporting (pilotvideo)
+
+152. CubaHeadlines · [A Canadian Adventure: Marco Rubio Denies U.S. Involvement in Leaflet Drop Over Havana](https://www.cubaheadlines.com/articles/347777) — December · outlet critical of the Cuban government; Rubio’s year-end briefing and Cuban reaction (rubiopilot)
+
+153. Associated Press via Yahoo News · [Cuba calls on US to prevent unauthorized incursions into its airspace](https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html) — 8 December · Cuban statement and State Department reply (apairspace)
+
+154. Cuban Foreign Ministry · [No se tolerará la impunidad ante la violación del espacio aéreo cubano](https://cubaminrex.cu/es/no-se-tolerara-la-impunidad-ante-la-violacion-del-espacio-aereo-cubano) — 8 December · official text in Spanish, read in full (minrex)
+
+155. Bruno Rodríguez on X · [Post sharing the foreign ministry’s airspace statement](https://x.com/BrunoRguezP/status/2130340655385784597) — 8 December · original post in Spanish (brunopost)
+
+156. Tribuna de La Habana · official transcript · [El pueblo cubano es el único dueño de su destino](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/) — 19 December · stenographic text of Díaz-Canel’s speech, in Spanish (speech)
+
+157. Diario de Yucatán with EFE · [Cuba será “el infierno en la tierra” para cualquier invasor, responde Díaz-Canel a Trump](https://www.yucatan.com.mx/mundo/2026/12/19/cuba-sera-el-infierno-en-la-tierra-para-cualquier-invasor-responde-diaz-canel-a-trump.html) — 19 December · the speech and the Trump remark it followed (speechefe)
+
+158. AFP via Yahoo Noticias · [Díaz-Canel advierte que Cuba no se rendirá ante una eventual agresión militar de Estados Unidos](https://es-us.noticias.yahoo.com/d%C3%ADaz-canel-advierte-cuba-rendir%C3%A1-021247543.html) — 26 December · quotes the Granma report of the meeting (alertafp)
+
+159. Miguel Díaz-Canel on X · [Four-part message on relations with the United States](https://x.com/DiazCanelB/status/2137257298149970333) — 27 December, 14:40 Havana time · original posts in Spanish; link opens part two (dcbefore)
+
+160. The Hill · [Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’](https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/) — 27 December · report of the message on X (hillbefore)
+
+161. La Jornada · [Ataque militar de EU a Cuba carecería de legitimidad y legalidad: Díaz-Canel; agradece solidaridad internacional](https://www.jornada.com.mx/noticia/2026/12/27/mundo/ataque-militar-de-eu-careceria-de-legitimidad-y-legalidad-diazcanel-agradece-solidaridad-internacional-con-cuba) — 27 December · Mexican daily’s report of the message (jornadabefore)
+
+162. Rev · transcript · [Trump Holds Press Conference on Cuba Strikes](https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes) — 28 December · full transcript of Trump, Rubio, Hegseth and Caine (rev)
+
+163. Ynet with news agencies · [US strikes Cuba; Trump reveals advance warning, vows crushing response if Havana retaliates](https://www.ynetnews.com/article/bj00kafyzqg) — 28 December · relays Trump’s Wall Street Journal interview, original not opened (noticeynet)
+
+164. Bloomberg Government · [Cuba’s UN Ambassador Denies Trump’s Claim of Pre-Strike Talks](https://news.bgov.com/bloomberg-government-news/cubas-un-ambassador-denies-trumps-claim-of-pre-strike-talks) — 28 December · Soberón’s denial (bgov)
+
+165. CiberCuba, quoting Cubadebate · [Bruno Rodríguez desmiente conversaciones con Washington tras el ataque en La Habana](https://www.cibercuba.com/noticias/2026-12-28-u1-e74-s27061-nid349363-bruno-rodriguez-desmiente-conversaciones-washington-tras) — 28 December · outlet critical of the Cuban government, quoting state media (brunodenial)
+
+166. Dasha Burns, Politico, on X · [Post on a phone call with Trump after the strike](https://x.com/DashaBurns/status/2137474315356385709) — 28 December, 05:02 Havana time · original post (burns)
+
+167. ANI · [Trump says Cuba is “ready to talk” following US military strikes](https://www.aninews.in/news/world/us/trump-says-cuba-is-ready-to-talk-following-us-military-strikes20261228152532/) — 28 December · relays Politico’s interview (readyani)
+
+168. Mediaite · [Trump Says Cuba Is ‘Ready to Talk’ in Flurry of Calls to Reporters After Strikes](https://www.mediaite.com/media/news/trump-says-cuba-is-ready-to-talk-in-flurry-of-calls-to-reporters-after-strikes/) — 28 December · collects Trump’s calls to reporters (readymediaite)
+
+169. Fox News · [Bret Baier shares details of phone call with President Trump after Cuba strike](https://www.fox.com/watch/clip/fmc-dukj5n5yubnij3ze/bret-baier-shares-details-of-phone-call-with-president-trump-after-cuba-strike) — 28 December · only the clip’s summary was available without a subscription (baierclip)
+
+170. Trending Politics · [NEW: Cuba ‘Wants Peace’ After US Strikes Hammer Havana](https://trendingpoliticsnews.com/new-cuba-wants-peace-after-us-strikes-hammer-havana-jrupp/) — 28 December · partisan pro-Trump site describing the Fox segment (peacetrending)
+
+171. Miguel Díaz-Canel on X · [Thirteen-part message after the strike](https://x.com/DiazCanelB/status/2137504800149278968) — 28 December, 07:03 Havana time · original posts in Spanish (dcafter)
+
+172. La Jornada · [Díaz-Canel afirma que Cuba nunca atacará a EU, pero no renunciará a defenderse](https://www.jornada.com.mx/noticia/2026/12/28/mundo/diazcanel-afirma-que-cuba-nunca-atacara-a-eu-pero-no-renunciara-a-defenderse) — 28 December · report of the video message (jornadareply)
+
+173. CiberCuba · [Díaz-Canel warns the U.S. after the attack on Cuba: “The hell their military would face.”](https://en.cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349430-diaz-canel-advierte-eeuu-tras-ataque-cuba-infierno) — 29 December · outlet critical of the Cuban government; quotes his speech (rally)
+
+174. UN News · [Security Council LIVE: US attack on Cuba](https://news.un.org/en/story/2026/12/1169085) — 29 December · the UN’s own summary of the meeting (councilun)
+
+175. NPR · [U.S. defends Cuba strikes during U.N. Security Council emergency meeting](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack) — 29 December · statements by several governments (councilnpr)
+
+176. Associated Press via KSAT · [The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action](https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/) — 29 December · running report on the meeting and the reported talks (councilap)
+
+177. CiberCuba, relaying The New York Times · [Marco Rubio habló con el nieto de Raúl Castro tras el ataque a La Habana, revela The New York Times](https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares) — 29 December · secondhand; the Times article could not be opened (calltimes)
+
+178. Bloomberg via Investing.com · [Rubio spoke with Castro’s grandson after Cuba strike, Bloomberg reports](https://www.investing.com/news/economy-news/rubio-spoke-with-castros-grandson-after-cuba-strike-bloomberg-reports-5107010) — 29 December · secondhand; the original could not be opened (callbloomberg)
+
+179. CiberCuba, relaying The Washington Post · [Report that the U.S. stopped negotiating with Raúl Castro’s grandson](https://en.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349206-eeuu-dejo-negociar-cangrejo-escaso-poder-dentro) — 26 December · secondhand, our description of the headline; the Post article of December 25 was not opened (nietopost)
+
 ## Media ledger
 
 Resized WebP with CSS crops. No strike footage.
@@ -1322,6 +1643,33 @@ Resized WebP with CSS crops. No strike footage.
 - [Miguel Díaz-Canel · 2025](https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg) · El divo de placetas · [CC by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 - [Bruno Rodríguez · 2013](https://commons.wikimedia.org/wiki/File:Bruno_Rodriguez_Parrilla_%288592488549%29_%28cropped%29.jpg) · MRECIC ARG · [CC by-sa/2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+
+- [Steven Edwin Mylrea after landing in Florida · 4 December 2026](https://commons.wikimedia.org/wiki/File:Steven_Edwin_Mylrea_2026.jpg) · Monroe County Sheriff’s Office · Public domain
+  A frame from sheriff’s video, taken shortly after he returned from Havana.
+
+- [Raúl Guillermo Rodríguez Castro · 2015](https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Guillermo_Rodr%C3%ADguez_Castro_in_2015.jpg) · Presidencia de la República Mexicana · [CC by/2.0](https://creativecommons.org/licenses/by/2.0/)
+  Taken during Raúl Castro’s state visit to Mexico, eleven years before the reported call.
+
+- [Raúl Castro · 2015](https://commons.wikimedia.org/wiki/File:Raul-castro-2015_%28cropped%29%282%29.jpg) · Presidential Executive Office of Russia · [CC by/4.0](https://creativecommons.org/licenses/by/4.0/)
+
+- [John Ratcliffe · official portrait, 2025](https://commons.wikimedia.org/wiki/File:Official_Portrait_of_CIA_Director_John_Ratcliffe.webp) · CIA · Public domain
+
+- [Pete Hegseth · 2025](https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg) · U.S. Department of Defense · Public domain
+
+- [Mike Waltz · 2025](https://commons.wikimedia.org/wiki/File:Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg) · U.S. Mission to the United Nations · Public domain
+  Official portrait. It was not taken at the December 29 meeting.
+
+- [Manuel Marrero Cruz · 2022](https://commons.wikimedia.org/wiki/File:Manuel_Marrero_Cruz_before_the_funeral_of_Shinzo_Abe.jpg) · Cabinet Public Affairs Office, Japan · [CC by/4.0](https://creativecommons.org/licenses/by/4.0/)
+
+- [Jim Himes · official portrait](https://commons.wikimedia.org/wiki/File:Jim_Himes_Official_Portrait%2C_117th_Congress.jpg) · U.S. House of Representatives · Public domain
+
+- [Chris Coons · 2024](https://commons.wikimedia.org/wiki/File:Chris_Coons_2024.jpg) · U.S. Embassy in the Philippines · Public domain
+
+- [Bill Cassidy · official portrait, 2015](https://commons.wikimedia.org/wiki/File:Bill_Cassidy_official_Senate_photo.jpg) · United States Congress · Public domain
+
+- [Elizabeth Warren · 2020](https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_%2849375200863%29_%28cropped%29.jpg) · Gage Skidmore · [CC by-sa/2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+
+- [Tedros Adhanom Ghebreyesus · 2025](https://commons.wikimedia.org/wiki/File:Tedros_Adhanom_Ghebreyesus_September_2025.jpg) · Derek French / European Commission · [CC by/4.0](https://creativecommons.org/licenses/by/4.0/)
 
 - [Ratcliffe, Trump and Rubio follow the Caracas raid from Mar-a-Lago · 3 January 2026](https://commons.wikimedia.org/wiki/File:P20260103MR-0139_President_Donald_Trump,_CIA_Director_John_Ratcliffe_and_Secretary_of_State_Marco_Rubio_monitor_U.S._military_operations_in_Venezuela.jpg) · Molly Riley / White House · Public domain
   Official White House photograph taken during the operation. It shows the U.S. side only.

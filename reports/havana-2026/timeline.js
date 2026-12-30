@@ -21,7 +21,8 @@ const directLinks=[
   ['caracas','ultimatum'],['ultimatum','energy'],['energy','ration'],['energy','humanitarian'],['energy','embargovote'],
   ['support','release'],['order','release'],['release','impact'],
   ...['damage','break','un','flights','congress','case','motives'].map(id=>['impact',id]),
-  ['case','evidence'],['release','return']
+  ['case','evidence'],['release','return'],
+  ['leaflets','airwarning'],['impact','reply'],['impact','readytalk'],['impact','call'],['un','council']
 ]
 function chainFrom(ids,reverse){
   const visited=new Set(ids)

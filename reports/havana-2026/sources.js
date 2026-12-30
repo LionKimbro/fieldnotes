@@ -862,5 +862,215 @@ const S = {
     "Archive of Donald Trump’s Truth Social posts",
     "28 December, 07:05–07:08 UTC · third-party archive of the original image posts",
     "https://www.trumpstruth.org/statuses/44108"
+  ],
+  "herald": [
+    "Miami Herald via Yahoo News",
+    "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys",
+    "4 December · identifies the pilot, his plane and his account of the flight",
+    "https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html"
+  ],
+  "cbsleaflet": [
+    "CBS News Miami",
+    "Plane carrying man and dog lands in Florida Keys after dropping leaflets over Cuba, deputies say",
+    "4–5 December · sheriff’s account and leaflet texts",
+    "https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/"
+  ],
+  "pilotjazeera": [
+    "Al Jazeera",
+    "Mystery planes over Havana: What happened and why is Cuba concerned?",
+    "4 December · State Department denial; relays CiberCuba on one leaflet",
+    "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned"
+  ],
+  "dropsite": [
+    "Drop Site News with Belly of the Beast",
+    "MAGA Fanatic With a “Messiah Complex”: The Pilot Who Invaded Cuba’s Airspace",
+    "6 December · left-leaning outlets; quotes the pilot’s posts and a leaflet",
+    "https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea"
+  ],
+  "houseboatcbc": [
+    "CBC via Yahoo News Canada",
+    "Inside the Neverlanding, the homemade houseboat that has captivated fans",
+    "3 December 2025 · interview with the pilot, a year before the flight",
+    "https://ca.news.yahoo.com/inside-neverlanding-homemade-houseboat-captivated-001104116.html"
+  ],
+  "houseboatnews": [
+    "The Detroit News via Yahoo News",
+    "Canadian’s houseboat voyage starting anew in Port Austin?",
+    "26 March 2026 · earlier coverage of the pilot",
+    "https://www.yahoo.com/news/articles/canadians-houseboat-voyage-starting-anew-014958639.html"
+  ],
+  "pilotvideo": [
+    "YouTube · Mexicali Educators Society",
+    "Channel of the society the pilot directs",
+    "The pilot’s own material, not independent reporting",
+    "https://www.youtube.com/@MexicaliEducatorsSociety"
+  ],
+  "rubiopilot": [
+    "CubaHeadlines",
+    "A Canadian Adventure: Marco Rubio Denies U.S. Involvement in Leaflet Drop Over Havana",
+    "December · outlet critical of the Cuban government; Rubio’s year-end briefing and Cuban reaction",
+    "https://www.cubaheadlines.com/articles/347777"
+  ],
+  "apairspace": [
+    "Associated Press via Yahoo News",
+    "Cuba calls on US to prevent unauthorized incursions into its airspace",
+    "8 December · Cuban statement and State Department reply",
+    "https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html"
+  ],
+  "minrex": [
+    "Cuban Foreign Ministry",
+    "No se tolerará la impunidad ante la violación del espacio aéreo cubano",
+    "8 December · official text in Spanish, read in full",
+    "https://cubaminrex.cu/es/no-se-tolerara-la-impunidad-ante-la-violacion-del-espacio-aereo-cubano"
+  ],
+  "brunopost": [
+    "Bruno Rodríguez on X",
+    "Post sharing the foreign ministry’s airspace statement",
+    "8 December · original post in Spanish",
+    "https://x.com/BrunoRguezP/status/2130340655385784597"
+  ],
+  "speech": [
+    "Tribuna de La Habana · official transcript",
+    "El pueblo cubano es el único dueño de su destino",
+    "19 December · stenographic text of Díaz-Canel’s speech, in Spanish",
+    "https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/"
+  ],
+  "speechefe": [
+    "Diario de Yucatán with EFE",
+    "Cuba será “el infierno en la tierra” para cualquier invasor, responde Díaz-Canel a Trump",
+    "19 December · the speech and the Trump remark it followed",
+    "https://www.yucatan.com.mx/mundo/2026/12/19/cuba-sera-el-infierno-en-la-tierra-para-cualquier-invasor-responde-diaz-canel-a-trump.html"
+  ],
+  "alertafp": [
+    "AFP via Yahoo Noticias",
+    "Díaz-Canel advierte que Cuba no se rendirá ante una eventual agresión militar de Estados Unidos",
+    "26 December · quotes the Granma report of the meeting",
+    "https://es-us.noticias.yahoo.com/d%C3%ADaz-canel-advierte-cuba-rendir%C3%A1-021247543.html"
+  ],
+  "dcbefore": [
+    "Miguel Díaz-Canel on X",
+    "Four-part message on relations with the United States",
+    "27 December, 14:40 Havana time · original posts in Spanish; link opens part two",
+    "https://x.com/DiazCanelB/status/2137257298149970333"
+  ],
+  "hillbefore": [
+    "The Hill",
+    "Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’",
+    "27 December · report of the message on X",
+    "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/"
+  ],
+  "jornadabefore": [
+    "La Jornada",
+    "Ataque militar de EU a Cuba carecería de legitimidad y legalidad: Díaz-Canel; agradece solidaridad internacional",
+    "27 December · Mexican daily’s report of the message",
+    "https://www.jornada.com.mx/noticia/2026/12/27/mundo/ataque-militar-de-eu-careceria-de-legitimidad-y-legalidad-diazcanel-agradece-solidaridad-internacional-con-cuba"
+  ],
+  "rev": [
+    "Rev · transcript",
+    "Trump Holds Press Conference on Cuba Strikes",
+    "28 December · full transcript of Trump, Rubio, Hegseth and Caine",
+    "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+  ],
+  "noticeynet": [
+    "Ynet with news agencies",
+    "US strikes Cuba; Trump reveals advance warning, vows crushing response if Havana retaliates",
+    "28 December · relays Trump’s Wall Street Journal interview, original not opened",
+    "https://www.ynetnews.com/article/bj00kafyzqg"
+  ],
+  "bgov": [
+    "Bloomberg Government",
+    "Cuba’s UN Ambassador Denies Trump’s Claim of Pre-Strike Talks",
+    "28 December · Soberón’s denial",
+    "https://news.bgov.com/bloomberg-government-news/cubas-un-ambassador-denies-trumps-claim-of-pre-strike-talks"
+  ],
+  "brunodenial": [
+    "CiberCuba, quoting Cubadebate",
+    "Bruno Rodríguez desmiente conversaciones con Washington tras el ataque en La Habana",
+    "28 December · outlet critical of the Cuban government, quoting state media",
+    "https://www.cibercuba.com/noticias/2026-12-28-u1-e74-s27061-nid349363-bruno-rodriguez-desmiente-conversaciones-washington-tras"
+  ],
+  "burns": [
+    "Dasha Burns, Politico, on X",
+    "Post on a phone call with Trump after the strike",
+    "28 December, 05:02 Havana time · original post",
+    "https://x.com/DashaBurns/status/2137474315356385709"
+  ],
+  "readyani": [
+    "ANI",
+    "Trump says Cuba is “ready to talk” following US military strikes",
+    "28 December · relays Politico’s interview",
+    "https://www.aninews.in/news/world/us/trump-says-cuba-is-ready-to-talk-following-us-military-strikes20261228152532/"
+  ],
+  "readymediaite": [
+    "Mediaite",
+    "Trump Says Cuba Is ‘Ready to Talk’ in Flurry of Calls to Reporters After Strikes",
+    "28 December · collects Trump’s calls to reporters",
+    "https://www.mediaite.com/media/news/trump-says-cuba-is-ready-to-talk-in-flurry-of-calls-to-reporters-after-strikes/"
+  ],
+  "baierclip": [
+    "Fox News",
+    "Bret Baier shares details of phone call with President Trump after Cuba strike",
+    "28 December · only the clip’s summary was available without a subscription",
+    "https://www.fox.com/watch/clip/fmc-dukj5n5yubnij3ze/bret-baier-shares-details-of-phone-call-with-president-trump-after-cuba-strike"
+  ],
+  "peacetrending": [
+    "Trending Politics",
+    "NEW: Cuba ‘Wants Peace’ After US Strikes Hammer Havana",
+    "28 December · partisan pro-Trump site describing the Fox segment",
+    "https://trendingpoliticsnews.com/new-cuba-wants-peace-after-us-strikes-hammer-havana-jrupp/"
+  ],
+  "dcafter": [
+    "Miguel Díaz-Canel on X",
+    "Thirteen-part message after the strike",
+    "28 December, 07:03 Havana time · original posts in Spanish",
+    "https://x.com/DiazCanelB/status/2137504800149278968"
+  ],
+  "jornadareply": [
+    "La Jornada",
+    "Díaz-Canel afirma que Cuba nunca atacará a EU, pero no renunciará a defenderse",
+    "28 December · report of the video message",
+    "https://www.jornada.com.mx/noticia/2026/12/28/mundo/diazcanel-afirma-que-cuba-nunca-atacara-a-eu-pero-no-renunciara-a-defenderse"
+  ],
+  "rally": [
+    "CiberCuba",
+    "Díaz-Canel warns the U.S. after the attack on Cuba: “The hell their military would face.”",
+    "29 December · outlet critical of the Cuban government; quotes his speech",
+    "https://en.cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349430-diaz-canel-advierte-eeuu-tras-ataque-cuba-infierno"
+  ],
+  "councilun": [
+    "UN News",
+    "Security Council LIVE: US attack on Cuba",
+    "29 December · the UN’s own summary of the meeting",
+    "https://news.un.org/en/story/2026/12/1169085"
+  ],
+  "councilnpr": [
+    "NPR",
+    "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+    "29 December · statements by several governments",
+    "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+  ],
+  "councilap": [
+    "Associated Press via KSAT",
+    "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action",
+    "29 December · running report on the meeting and the reported talks",
+    "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/"
+  ],
+  "calltimes": [
+    "CiberCuba, relaying The New York Times",
+    "Marco Rubio habló con el nieto de Raúl Castro tras el ataque a La Habana, revela The New York Times",
+    "29 December · secondhand; the Times article could not be opened",
+    "https://www.cibercuba.com/noticias/2026-12-29-u1-e135253-s27061-nid349565-rubio-advirtio-cangrejo-posibles-acciones-militares"
+  ],
+  "callbloomberg": [
+    "Bloomberg via Investing.com",
+    "Rubio spoke with Castro’s grandson after Cuba strike, Bloomberg reports",
+    "29 December · secondhand; the original could not be opened",
+    "https://www.investing.com/news/economy-news/rubio-spoke-with-castros-grandson-after-cuba-strike-bloomberg-reports-5107010"
+  ],
+  "nietopost": [
+    "CiberCuba, relaying The Washington Post",
+    "Report that the U.S. stopped negotiating with Raúl Castro’s grandson",
+    "26 December · secondhand, our description of the headline; the Post article of December 25 was not opened",
+    "https://en.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349206-eeuu-dejo-negociar-cangrejo-escaso-poder-dentro"
   ]
 };

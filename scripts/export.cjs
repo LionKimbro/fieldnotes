@@ -1,14 +1,15 @@
 // Run from repo root with Node. The report itself needs no server or dependencies.
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path')
 process.chdir(path.join(__dirname,'../reports/havana-2026'))
-const {events,people,S,photos,photoURLs,released}=vm.runInNewContext(['sources','events','photos'].map(n=>fs.readFileSync(n+'.js','utf8')).join('\n')+'\n;({events,people,S,photos,photoURLs,released})')
+const {events,people,groups,certainty,splitClaim,S,photos,photoURLs,released}=vm.runInNewContext(['sources','events','photos'].map(n=>fs.readFileSync(n+'.js','utf8')).join('\n')+'\n;({events,people,groups,certainty,splitClaim,S,photos,photoURLs,released})')
 function cited(t){
  return t.replace(/\[([a-z ]+)\]/g,(_,keys)=>' '+keys.split(' ').map(k=>'['+S[k][0]+']('+S[k][3]+')').join(' · '))
 }
-let md='# Research ledger · 29 December 2026\n\nReporting cutoff: 13:11 UTC. Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Dates marked Reporting or Analysis identify publication or assessment. Cross-links are editorial.\n'
+const labeled=c=>{const {level,who,text}=splitClaim(c);return (level?'**'+certainty[level][0]+(who?' · '+who:'')+'.** ':'')+cited(text)}
+let md='# Research ledger · 29 December 2026\n\nReporting cutoff: 29 December 2026, end of day for statements, talks and the Security Council; 13:11 UTC for other entries. Claim labels are defined in events.js. Read alongside HANDOFF.md. Timed entries use Havana local time. Untimed events on one date have no asserted order. Dates marked Reporting or Analysis identify publication or assessment. Cross-links are editorial.\n'
 for(const e of events){
  if(e.image&&(!photos[e.image]||!fs.existsSync('assets/'+e.image+'.webp')))throw Error(e.image)
- md+='\n## '+e.date+' '+e.clock+' — '+e.title+'\n\n'+e.status+' · '+e.track+' · '+e.id+'\n\n'+e.copy.map(cited).join('\n\n')+'\n\n'
+ md+='\n## '+e.date+' '+e.clock+' — '+e.title+'\n\n'+e.status+' · '+e.track+' · '+e.id+'\n\n'+e.copy.map(labeled).join('\n\n')+'\n\n'
  for(let [id,why] of Object.entries(e.links)){
  let target=events.find(x=>x.id===id)
  md+='- '+why+' → '+target.date+' / '+target.title+'\n'
@@ -16,6 +17,8 @@ for(const e of events){
 }
 md+='\n## Roles\n'
 for(let [who,role,t] of Object.values(people))md+='\n**'+who+'** · '+role+'\n\n'+cited(t)+'\n'
+md+='\n## Organizations\n'
+for(let [name,kind,t] of Object.values(groups))md+='\n**'+name+'** · '+kind+'\n\n'+cited(t)+'\n'
 md+='\n## Source index\n'
 Object.entries(S).forEach(([id,[org,t,n,url]],i)=>md+='\n'+(i+1)+'. '+org+' · ['+t+']('+url+') — '+n+' ('+id+')\n')
 for(const id of Object.keys(released))if(!photos[id]||!photoURLs[id]||!fs.existsSync('assets/'+id+'.webp'))throw Error(id)

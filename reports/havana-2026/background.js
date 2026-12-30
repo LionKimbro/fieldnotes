@@ -13,17 +13,26 @@ const reading = {
   diaz: ['Miguel_Díaz-Canel'],
   bruno: ['Bruno_Rodríguez_Parrilla','Foreign_relations_of_Cuba'],
   un: ['António_Guterres'],
-  'John Ratcliffe': ['John_Ratcliffe'],
+  ratcliffe: ['John_Ratcliffe'],
+  hegseth: ['Pete_Hegseth'],
+  waltz: ['Mike_Waltz'],
+  himes: ['Jim_Himes'],
+  coons: ['Chris_Coons'],
+  cassidy: ['Bill_Cassidy'],
+  warren: ['Elizabeth_Warren'],
+  marrero: ['Manuel_Marrero_Cruz'],
+  raul: ['Raúl_Castro'],
+  nieto: ['Raúl_Guillermo_Rodríguez_Castro',null],
+  mylrea: ['Steven_Mylrea',null],
+  tedros: ['Tedros_Adhanom_Ghebreyesus'],
   'Nicolás Maduro': ['Nicolás_Maduro'],
-  'Bill Cassidy': ['Bill_Cassidy'],
-  'Jim Himes': ['Jim_Himes'],
-  'Chris Coons': ['Chris_Coons'],
   'Trey Yingst': ['Trey_Yingst']
 }
 const aircraft=['KC-135','KC-46','F-35A','A-10','F-15E']
 const bombs=['GBU-39']
 const aircraftPhotos={jet:'F-35A',tanker:'KC-46'}
 function readingLinks(key, full=false,index=reading){
+  if(!index[key])return '' // No article found for some officials.
   const [wiki,grok=wiki]=index[key]
   return [['Grokipedia',grok,'https://grokipedia.com/page/'],['Wikipedia',wiki,'https://en.wikipedia.org/wiki/']].filter(([,slug])=>slug).map(([publisher,slug,base])=>{
     const name=slug==='casablanca_havana'?'Casablanca, Havana':slug.replaceAll('_',' '), related=key==='bruno'&&publisher==='Grokipedia'
@@ -40,6 +49,7 @@ const placeReading={
   gtmo:['Guantánamo_Bay'],
   palm:['Palm_Beach,_Florida'],
   keys:['Key_West,_Florida','Key_West'],
+  summerland:['Summerland_Key,_Florida',null],
   fl:['Florida'],
   caracas:['Caracas'],
   tehran:['Tehran'],
@@ -63,12 +73,12 @@ const placeReading={
 const harborSites=['Casablanca','Havana Bay']
 const localTopics={
   hav: [...harborSites,'Old Havana','U.S. embassy in Havana','Cuba'],
-  gtmo:['Guantánamo naval base','Cuba'],palm:['Mar-a-Lago','fl'],keys:['fl'],
+  gtmo:['Guantánamo naval base','Cuba'],palm:['Mar-a-Lago','fl'],keys:['fl'],summerland:['fl'],
   ny:['UN headquarters'],dc:['White House','Oval Office','U.S. Capitol'],
   caracas:['Venezuela'],tehran:['Iran']
 }
 const eventSites={
-  march:['Oval Office'],drones:['Guantánamo naval base'],
+  council:['UN headquarters'],march:['Oval Office'],drones:['Guantánamo naval base'],
   support:['Guantánamo naval base','U.S. embassy in Havana'],
   order:harborSites,release:harborSites,impact:harborSites,damage:harborSites,
   return:['Guantánamo naval base'],case:['Mar-a-Lago'],un:['UN headquarters'],
@@ -123,10 +133,11 @@ function otherReading(content){
 }
 // Match the first mention per profile in each article. Do this before adding
 // citations, so titles and link attributes remain plain text.
+const nameKeys=Object.fromEntries(Object.entries(nameForms).flatMap(([id,forms])=>forms.map(f=>[f,id])))
+const namePattern=new RegExp(Object.keys(nameKeys).sort((a,b)=>b.length-a.length).join('|'),'g')
 function lifeLinks(text,seen){
-  const names={Trump:'trump',Donovan:'donovan',Caine:'caine',Rubio:'rubio','Díaz-Canel':'diaz',Rodríguez:'bruno',Guterres:'un'}
-  return text.replace(/(?:Donald )?Trump|(?:Francis )?Donovan|(?:Dan )?Caine|(?:Marco )?Rubio|(?:Miguel )?Díaz-Canel|(?:Bruno )?Rodríguez|(?:António )?Guterres/g,name=>{
-    const id=names[name.split(' ').at(-1)]
+  return text.replace(namePattern,name=>{
+    const id=nameKeys[name]
     if(seen.has(id))return name
     seen.add(id)
     return '<button class="inline-person" data-person="'+id+'" title="View profile · '+people[id][0]+'">'+name+'</button>'

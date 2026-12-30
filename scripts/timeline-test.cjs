@@ -128,7 +128,7 @@ const {chromium} = require('../.work/node_modules/playwright-core')
       if(!$('#rail .chosen'))throw Error('Not visible '+e.id)
       for(const subject of all('#focus .subject')){
         const linkCount=subject.querySelectorAll('.read-link').length
-        const verifiedWikipediaOnly=['Morón','Matanzas','Haina'].includes(subject.querySelector('button')?.textContent)
+        const verifiedWikipediaOnly=['Morón','Matanzas','Haina','Summerland Key'].includes(subject.querySelector('button')?.textContent)
         if(linkCount!==(verifiedWikipediaOnly?1:2))throw Error(e.id)
         count++
       }
@@ -136,7 +136,8 @@ const {chromium} = require('../.work/node_modules/playwright-core')
     }
     for(const key of Object.keys(people)){
       person(key)
-      if(all('dialog .profile-links a').length!==2)throw Error(key)
+      const slugs=reading[key]||[],expected=(slugs.length?slugs.length===1?2:slugs.filter(Boolean).length:0)+(key==='mylrea')
+      if(all('dialog .profile-links a').length!==expected||!!photos[key]!==!!$('dialog .namecard img'))throw Error(key)
       dialog.close()
     }
     return count
@@ -158,8 +159,8 @@ const {chromium} = require('../.work/node_modules/playwright-core')
   await p.waitForSelector('#rail [aria-expanded=false]')
   const week=()=>p.evaluate(()=>[leftTime,span,$('#rail').offsetHeight])
   const [from,length,tall]=await week()
-  for(const id of ['dec22','senatefuel','break','un','damage','flights'])assert.equal(await p.locator('#rail [data-go="'+id+'"]').count(),1,id)
-  await p.click('#rail [aria-expanded=false]')
+  for(const id of ['dec22','senatefuel','statement','contact','council','call','damage','flights'])assert.equal(await p.locator('#rail [data-go="'+id+'"]').count(),1,id)
+  await p.click('#rail [data-group*="congress"]')
   const after=await week()
   assert.deepEqual(after.slice(0,2),[from,length],'opening a group must not zoom')
   assert.ok(after[2]>tall)
@@ -180,10 +181,31 @@ const {chromium} = require('../.work/node_modules/playwright-core')
   await p.setViewportSize({width:390,height:844})
   await go(2)
   const phone=await week()
-  await p.locator('#rail [aria-expanded]').click()
+  await p.locator('#rail [data-group*="congress"]').click()
   assert.deepEqual(await week(),phone)
   assert.ok(await p.locator('#members [data-go="congress"]').isVisible())
   await p.setViewportSize({width:1410,height:970})
+  // Claims in the strike story carry labels, and no status leaves out who reports it.
+  const claims=await p.evaluate(()=>{
+    const bad=events.filter(e=>/^(Reported|Public warning|Reported remarks)$/.test(e.status)).map(e=>'Bare status '+e.id)
+    for(const e of events){
+      jump(e.id)
+      const wanted=e.copy.filter(c=>c.startsWith('{')).length
+      if(all('#focus .cert').length!==wanted||$('#focus').textContent.includes('{'))bad.push('Labels '+e.id)
+      if(e.date>='2026-12-04'&&e.tags.includes('attack')&&!wanted)bad.push('Unlabeled '+e.id)
+    }
+    const listed=Object.values(directory).flatMap(([,roles])=>roles.flatMap(([,who])=>who)).sort()
+    if(listed.join()!==Object.keys(people).sort().join())bad.push('People page is missing someone')
+    jump('contact')
+    if($('#focus').querySelectorAll('[data-person="bruno"]').length!==1)bad.push('Foreign minister link')
+    jump('call')
+    if($('#focus [data-person="bruno"]'))bad.push('Rodríguez Castro linked to the foreign minister')
+    switchView('People')
+    for(const k of Object.keys(groups)){organization(k);if(!$('dialog .row')||!$('dialog .ref'))bad.push('Organization '+k);dialog.close()}
+    switchView('Timeline')
+    return bad
+  })
+  assert.deepEqual(claims,[])
   // Every photo loads, has a caption and a note where needed, and none is generic filler.
   const pictures=await p.evaluate(async()=>{
     const bad=[]

@@ -2,7 +2,7 @@
 
 This edition now lives in `reports/havana-2026/`. Run the export and browser tests from the repository root. The older map and photo acquisition scripts were written for the former root layout and need their paths updated before reuse. The site build is described in the root README.
 
-Open [index.html](index.html) directly in a modern browser. No install, network connection, remote map service or server is required to explore. External sources open online. This edition was expanded on 29 December, with a reporting cutoff of 2026-12-29 13:11 UTC. It covers June 2025 through December 29, 2026. The first pass had an evidence cutoff of 10:41 UTC and is preserved in Git history.
+Open [index.html](index.html) directly in a modern browser. No install, network connection, remote map service or server is required to explore. External sources open online. This edition was expanded on 29 December, with a reporting cutoff of 29 December 2026. Statements, talks and the Security Council were followed to the end of that day; other entries were last checked at 13:11 UTC. It covers June 2025 through December 29, 2026. The first pass had an evidence cutoff of 10:41 UTC and is preserved in Git history.
 
 ## Start here next time
 
@@ -93,6 +93,19 @@ Access limits: OCHA's August monitoring report, the ReliefWeb situation report, 
 Left out as unverified or too weakly sourced: detainee totals for the May protests, individual dengue deaths, claims that hospitals evacuated intensive care units, convoy tonnage, and a 900,000-person food emergency figure whose source page could not be opened.
 
 No arrows were added to directLinks. The new entries use related links only, since the reporting describes several overlapping causes. Next leads: primary OCHA monthly reports, original UNE notices for each blackout, Cuban health ministry data and more reporting from outside Havana.
+
+## Statements, contacts and people · December 29
+
+Eight entries were added: leaflets, airwarning, statement, contact, readytalk, reply, council and call. dec19 was rewritten from the official transcript. The edition has 80 events and 179 sources.
+
+- Claim labels: a paragraph can open with {level:who}, for example {side:Trump}. Levels are in the certainty object in events.js. "On record" means the original was read; it never means the content is true. Entries tagged Attack from December 4 on must have at least one label. Always name who reports or claims something. Never use a bare "Reported" status.
+- People: each profile belongs in people, nameForms and directory. A portrait is optional; initials appear without one. No free portrait was found for Soberón, Álvarez Casas or Romero Curbelo. Organizations are in groups.
+- Rodríguez Castro and Bruno Rodríguez are different people. nameForms matches longer names first.
+- Rubio said Cuba threatened to shoot down a civilian plane. The December 8 text does not say so. Seek the State Department's basis for this.
+- Not opened: the New York Times and Bloomberg reports of the Rubio call, the Washington Post report of December 25, the Wall Street Journal interview, the full Baier clip and the transcript of the Cuban foreign minister's press conference. All are cited secondhand and marked.
+- A post's time on X comes from its ID, converted to Havana time.
+- Left out: a video's claim that Cuba issued threats hours before the attack. The December 27 posts do not support it. Mylrea's later arrest is also omitted as irrelevant.
+- Next leads: detentions of opposition figures after the strike, reopening of airspace on December 29–30, any published record of contact.
 
 ## Timeline revision · December 29
 
