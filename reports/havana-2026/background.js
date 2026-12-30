@@ -1,4 +1,6 @@
-// Encyclopedia links are for orientation. The numbered evidence keys live in sources.js.
+// Encyclopedia links are for orientation. Each entry is [Wikipedia, Grokipedia], or one
+// slug when both match. null means no article: list it in PENDING-LINKS.md as well.
+// The numbered evidence keys live in sources.js.
 const reading = {
   'KC-135': ['Boeing_KC-135_Stratotanker'],
   'KC-46': ['Boeing_KC-46_Pegasus'],
@@ -6,12 +8,18 @@ const reading = {
   'A-10': ['Fairchild_Republic_A-10_Thunderbolt_II'],
   'F-15E': ['McDonnell_Douglas_F-15E_Strike_Eagle'],
   'GBU-39': ['GBU-39_Small_Diameter_Bomb'],
+  'Amphibious aircraft': ['Amphibious_aircraft'],
+  'Ultralight aircraft': ['Ultralight_aviation'],
+  'Aerial drones': ['Unmanned_aerial_vehicle'],
+  'Sea drones': ['Unmanned_surface_vehicle'],
+  'Underwater drones': ['Unmanned_underwater_vehicle'],
+  'Midget submarines': ['Midget_submarine'],
   trump: ['Donald_Trump'],
   rubio: ['Marco_Rubio'],
   caine: ['Dan_Caine','Daniel_Caine'],
   donovan: ['Francis_Donovan_(general)','Francis_L._Donovan'],
   diaz: ['Miguel_Díaz-Canel'],
-  bruno: ['Bruno_Rodríguez_Parrilla','Foreign_relations_of_Cuba'],
+  bruno: ['Bruno_Rodríguez_Parrilla'],
   un: ['António_Guterres'],
   ratcliffe: ['John_Ratcliffe'],
   hegseth: ['Pete_Hegseth'],
@@ -28,16 +36,25 @@ const reading = {
   'Nicolás Maduro': ['Nicolás_Maduro'],
   'Trey Yingst': ['Trey_Yingst']
 }
-const aircraft=['KC-135','KC-46','F-35A','A-10','F-15E']
+const aircraft=['KC-135','KC-46','F-35A','A-10','F-15E','Amphibious aircraft','Ultralight aircraft']
 const bombs=['GBU-39']
+const drones=['Aerial drones','Sea drones','Underwater drones','Midget submarines']
+// Some equipment is described in words rather than by its name in the guide.
+const mentions={
+  'Amphibious aircraft':/amphibious/i,'Ultralight aircraft':/ultralight/i,
+  'Aerial drones':/(?<!sea |underwater |surface |ship-sinking )\bdrones?\b(?! boat)/i,
+  'Sea drones':/drone boats?|boat hulls|sea drones?|surface drones?|naval hulls/i,
+  'Underwater drones':/underwater (craft|systems|vehicle)|torpedo-like/i,'Midget submarines':/midget submarine/i
+}
+const mentioned=(k,content)=>mentions[k]?mentions[k].test(content):content.includes(k)
 const aircraftPhotos={jet:'F-35A',tanker:'KC-46'}
 function readingLinks(key, full=false,index=reading){
   if(!index[key])return '' // No article found for some officials.
   const [wiki,grok=wiki]=index[key]
   return [['Grokipedia',grok,'https://grokipedia.com/page/'],['Wikipedia',wiki,'https://en.wikipedia.org/wiki/']].filter(([,slug])=>slug).map(([publisher,slug,base])=>{
-    const name=slug==='casablanca_havana'?'Casablanca, Havana':slug.replaceAll('_',' '), related=key==='bruno'&&publisher==='Grokipedia'
+    const name=slug==='casablanca_havana'?'Casablanca, Havana':slug==='summerland_key'?'Summerland Key':slug.replaceAll('_',' ')
     const label=publisher+' · '+name
-    return '<a class="read-link" href="'+base+encodeURIComponent(slug)+'" '+ext+' aria-label="'+label+'" data-publisher="'+publisher+'" data-article="'+name+'"><i aria-hidden="true">'+publisher[0]+'</i>'+(full?(related?'Grokipedia · Cuban foreign relations':publisher)+' ↗':'')+'</a>'
+    return '<a class="read-link" href="'+base+encodeURIComponent(slug)+'" '+ext+' aria-label="'+label+'" data-publisher="'+publisher+'" data-article="'+name+'"><i aria-hidden="true">'+publisher[0]+'</i>'+(full?publisher+' ↗':'')+'</a>'
   }).join('')
 }
 // Article subjects can be more specific than the map. Don't invent an exact
@@ -49,13 +66,13 @@ const placeReading={
   gtmo:['Guantánamo_Bay'],
   palm:['Palm_Beach,_Florida'],
   keys:['Key_West,_Florida','Key_West'],
-  summerland:['Summerland_Key,_Florida',null],
+  summerland:['Summerland_Key,_Florida','summerland_key'],
   fl:['Florida'],
   caracas:['Caracas'],
   tehran:['Tehran'],
   moron:['Morón,_Cuba',null],
-  matanzas:['Matanzas',null],
-  haina:['Bajos_de_Haina',null],
+  matanzas:['Matanzas'],
+  haina:['Bajos_de_Haina'],
   'Casablanca':['Casablanca,_Havana','casablanca_havana'],
   'Havana Bay':['Havana_Harbor'],
   'Old Havana':['Old_Havana'],
@@ -67,6 +84,10 @@ const placeReading={
   'UN headquarters':['Headquarters_of_the_United_Nations'],
   'U.S. Capitol':['United_States_Capitol'],
   'Palace of the Revolution':['Palace_of_the_Revolution'],
+  Miami:['Miami'],
+  'South Korea':['South_Korea'],
+  'Santa Clara':['Santa_Clara,_Cuba'],
+  'Cabañas':['Cabañas,_Cuba',null],
   Cuba:['Cuba'],Venezuela:['Venezuela'],Iran:['Iran'],
   'United States':['United_States'],Caribbean:['Caribbean']
 }
@@ -104,7 +125,7 @@ function placeGuide(keys,allowMap=true){
 }
 function eventGeography(e,content){
   // Newspaper names are not places in the story.
-  content=content.replace(/Washington Post|New York Times/g,'')
+  content=content.replace(/Washington Post|New York Times|Miami Herald/g,'')
   const keys=[...(eventSites[e.id]||[]),...e.places]
   for(const [k,[name]] of Object.entries(locations)){
     if(content.includes(name))keys.push(k)
@@ -117,17 +138,20 @@ function eventGeography(e,content){
   return placeGuide(keys)
 }
 function aircraftReading(content,photo){
-  return equipmentGuide('Aircraft guide',aircraft.filter(k=>content.includes(k)||aircraftPhotos[photo]===k))
+  return equipmentGuide('Aircraft guide',aircraft.filter(k=>mentioned(k,content)||aircraftPhotos[photo]===k))
 }
 function bombReading(content){
   return equipmentGuide('Bomb guide',bombs.filter(k=>content.includes(k)))
+}
+function droneReading(content){
+  return equipmentGuide('Drone guide',drones.filter(k=>mentioned(k,content)))
 }
 function equipmentGuide(title,keys){
   if(!keys.length)return ''
   return '<div class="reading"><span class="small">'+title+'</span>'+keys.map(k=>'<span class="subject">'+k+readingLinks(k,keys.length===1)+'</span>').join('')+'</div>'
 }
 function otherReading(content){
-  const keys=Object.keys(reading).filter(k=>!people[k]&&!aircraft.includes(k)&&!bombs.includes(k)&&content.includes(k))
+  const keys=Object.keys(reading).filter(k=>!people[k]&&!aircraft.includes(k)&&!bombs.includes(k)&&!drones.includes(k)&&content.includes(k))
   if(!keys.length)return ''
   return '<div class="reading"><span class="small">Background</span>'+keys.map(k=>'<span class="subject">'+k+readingLinks(k)+'</span>').join('')+'</div>'
 }

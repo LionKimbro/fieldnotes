@@ -94,7 +94,7 @@ function focus(){
  let k=ev.image
  let time=stamp(ev,true)
  const seen=new Set(),content=ev.title+' '+ev.copy.map(c=>splitClaim(c).text).join(' ')
- $('#focus').innerHTML='<div class="fade"><div class="meta"><span>'+time+'</span><span class="tag '+(/claim|question|assessment|Interpretation|disputed|unnamed/i.test(ev.status)?'caution':'')+'">'+ev.status+'</span></div><h2>'+ev.title+'</h2>'+photoFrame(k)+ev.copy.map(t=>claim(t,seen)).join('')+aircraftReading(content,k)+bombReading(content)+eventGeography(ev,content)+otherReading(content)+'</div>'
+ $('#focus').innerHTML='<div class="fade"><div class="meta"><span>'+time+'</span><span class="tag '+(/claim|question|assessment|Interpretation|disputed|unnamed/i.test(ev.status)?'caution':'')+'">'+ev.status+'</span></div><h2>'+ev.title+'</h2>'+photoFrame(k)+ev.copy.map(t=>claim(t,seen)).join('')+aircraftReading(content,k)+bombReading(content)+droneReading(content)+eventGeography(ev,content)+otherReading(content)+'</div>'
  $('#context').innerHTML='<div><h3>Connected events</h3>'+Object.entries(ev.links).map(([key,val])=>row(byId(key),val)).join('')+'</div><div><h3>'+(ev.people.length?'People involved':'Places')+'</h3>'+(ev.people.length?ev.people.map(face):ev.places.map(locationButton)).join('')+'</div>'
 }
 function stop(){clearInterval(timer);timer=null;$('#play').innerHTML='▶';$('#play').setAttribute('aria-label','Play timeline')}

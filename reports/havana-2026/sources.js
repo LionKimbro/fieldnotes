@@ -1090,5 +1090,35 @@ const S = {
     "Voting record for A/RES/79/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba",
     "30 October 2024 · official tally",
     "https://digitallibrary.un.org/record/4064910?ln=en"
+  ],
+  "planeregister": [
+    "Marketplane · Canadian register data",
+    "C-ILYU: 2020 TRUE CENTRE Flying Boat",
+    "Copy of the public register. We checked the details against Transport Canada’s own record, which is not linked because it shows a postal address",
+    "https://www.marketplane.ca/registry/C-ILYU"
+  ],
+  "koreavideo": [
+    "White House · video",
+    "President Trump Participates in a Working Visit with the President of the Republic of Korea",
+    "18 December 2026 · the Cuba questions begin at 11:06",
+    "https://www.youtube.com/watch?v=v2iU51awX_c&t=666s"
+  ],
+  "koreatranscript": [
+    "Roll Call · Factba.se transcript",
+    "Remarks: Donald Trump Holds a Bilat with Lee Jae Myung of South Korea, December 18, 2026",
+    "Independent transcript of the same event",
+    "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-lee-jae-myung-south-korea-mar-a-lago-december-18-2026/"
+  ],
+  "dramaticafp": [
+    "AFP via Canadian Affairs",
+    "Trump predicts ‘very dramatic’ events in Cuba",
+    "The remarks, and what he said at the G20 summit that week",
+    "https://www.canadianaffairs.news/2026/12/19/trump-predicts-very-dramatic-events-in-cuba/"
+  ],
+  "dramaticefe": [
+    "EFE via El Heraldo",
+    "Trump asegura que algo “muy dramático” ocurrirá en Cuba antes de dos años",
+    "Spanish-language report with his December 12 comment and the reported military plans",
+    "https://www.elheraldo.co/mundo/2026/12/18/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos/"
   ]
 };

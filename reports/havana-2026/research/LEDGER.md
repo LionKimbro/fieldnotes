@@ -631,7 +631,9 @@ Sociologist Mayra Espina estimated that more than 1.3 million people are economi
 
 AP, CBS and Miami Herald · Civilian · leaflets
 
-**Corroborated · Florida sheriff, Cuban government, video.** Canadian pilot Steven Edwin Mylrea flew a small amphibious plane low over central Havana and dropped leaflets calling for free elections and free speech. He took off from Summerland Key, Florida, and made a belly landing there on his return. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [CBS News Miami](https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/) · [Associated Press via Yahoo News](https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html)
+**Corroborated · Florida sheriff, Cuban government, video.** Canadian pilot Steven Edwin Mylrea flew a small amphibious ultralight plane low over central Havana and dropped leaflets calling for free elections and free speech. He took off from Summerland Key, Florida, and made a belly landing there on his return. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [CBS News Miami](https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/) · [Associated Press via Yahoo News](https://www.yahoo.com/news/us/articles/cuba-calls-us-prevent-unauthorized-194552044.html)
+
+**On record · Canadian aircraft register.** The plane, C-ILYU, is registered as a True Centre Flying Boat, built in Canada in 2020 with two seats and one engine. It is the only one on the register, and has belonged to the Mexicali Educators Society since January 2026. [Marketplane · Canadian register data](https://www.marketplane.ca/registry/C-ILYU)
 
 **Reported · Miami Herald, CBC, Detroit News.** The Miami Herald described him as a “37-year-old Canadian adventurer from Ontario known on social media for his stunts.” CBC and The Detroit News had covered his voyage in a homemade houseboat months earlier. Videos appear on the YouTube channel of the Mexicali Educators Society, which he directs. [Miami Herald via Yahoo News](https://www.yahoo.com/news/world/articles/small-plane-flies-over-havana-163811971.html) · [CBC via Yahoo News Canada](https://ca.news.yahoo.com/inside-neverlanding-homemade-houseboat-captivated-001104116.html) · [The Detroit News via Yahoo News](https://www.yahoo.com/news/articles/canadians-houseboat-voyage-starting-anew-014958639.html) · [YouTube · Mexicali Educators Society](https://www.youtube.com/@MexicaliEducatorsSociety)
 
@@ -685,6 +687,23 @@ A 2026 study of 415 adults found unusually high levels of depression, anxiety an
 - WHO warning in November → 2026-11-24 / WHO warns of severe pressures on Cuban health care
 - Fuel deficit reported the same day → 2026-12-17 / Cuban prime minister describes the year’s fuel shortage
 
+## 2026-12-18  — Trump predicts something “very dramatic and positive” in Cuba
+
+Trump · White House video · Policy · dramatic
+
+**On record · Trump, White House video.** At Mar-a-Lago, during a visit by South Korea’s president, a reporter asked how an operation to topple Cuba’s government would affect Americans. Trump said he did not want to discuss it, then added: “there are some that are going to topple. They’re not going to have a choice but to topple, but you’ll be seeing the results as opposed to talk.” [White House · video](https://www.youtube.com/watch?v=v2iU51awX_c&t=666s) · [Roll Call · Factba.se transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-lee-jae-myung-south-korea-mar-a-lago-december-18-2026/)
+
+**On record · Trump, White House video.** Asked whether he had found someone in Havana to work with, as in Venezuela, he said “we have people that want to work,” but called them “sort of hostile.” Moments later he said: “I think something very dramatic and positive will happen with Cuba before two years. It may go faster than that.” [White House · video](https://www.youtube.com/watch?v=v2iU51awX_c&t=666s) · [Roll Call · Factba.se transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-lee-jae-myung-south-korea-mar-a-lago-december-18-2026/)
+
+**Reported · AFP and EFE.** Three days earlier, at the G20 summit in Miami, he had said something would happen with Cuba over the next two years. On December 12 he had said his administration was not “yet” thinking about military action. U.S. media were by then reporting on military plans. [AFP via Canadian Affairs](https://www.canadianaffairs.news/2026/12/19/trump-predicts-very-dramatic-events-in-cuba/) · [EFE via El Heraldo](https://www.elheraldo.co/mundo/2026/12/18/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos/)
+
+This was a prediction, not an announced decision, and he did not say what the event would be. The strike came ten days later. [Roll Call · Factba.se transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-lee-jae-myung-south-korea-mar-a-lago-december-18-2026/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
+
+- Díaz-Canel’s speech the next day → 2026-12-19 / Díaz-Canel promises “hell on earth” for any invader
+- A possible trigger, four days later → 2026-12-22 / Trump names a possible trigger
+- A decision “within weeks” → 2026-12-24 / Trump suggests a decision is weeks away
+- The order to strike → 2026-12-28 / Trump gives the execution order
+
 ## 2026-12-19  — Díaz-Canel promises “hell on earth” for any invader
 
 Díaz-Canel · official transcript · Diplomacy · dec19
@@ -693,10 +712,11 @@ Díaz-Canel · official transcript · Diplomacy · dec19
 
 **On record · Díaz-Canel, official transcript.** In the same speech he said Cuba was a threat to nobody and did not want a confrontation, which would be bloody for both sides. He said the two governments had been in direct contact during the year and that dialogue was still possible. [Tribuna de La Habana · official transcript](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/)
 
-**Reported · Diario de Yucatán with EFE.** The speech followed Trump’s remark a day earlier that something very dramatic would happen in Cuba within two years, or sooner. [Diario de Yucatán with EFE](https://www.yucatan.com.mx/mundo/2026/12/19/cuba-sera-el-infierno-en-la-tierra-para-cualquier-invasor-responde-diaz-canel-a-trump.html)
+**Reported · Diario de Yucatán with EFE.** The paper presented the speech as a reply to Trump, who had predicted a day earlier that “something very dramatic and positive” would happen with Cuba before two years, or sooner. [Diario de Yucatán with EFE](https://www.yucatan.com.mx/mundo/2026/12/19/cuba-sera-el-infierno-en-la-tierra-para-cualquier-invasor-responde-diaz-canel-a-trump.html) · [Roll Call · Factba.se transcript](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-lee-jae-myung-south-korea-mar-a-lago-december-18-2026/)
 
 The threat was conditional: it described what would happen to an invading force. The December 28 operation was an airstrike. [Tribuna de La Habana · official transcript](https://www.tribuna.cu/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/) · [Reuters via Investing.com](https://www.investing.com/news/world-news/us-prepared-for-cuba-retaliation-that-never-came-5105014)
 
+- Trump’s remark the day before → 2026-12-18 / Trump predicts something “very dramatic and positive” in Cuba
 - Earlier warning about airspace → 2026-12-08 / Cuba says it has the means to stop another flight
 - A week later → 2026-12-26 / Havana says it has prepared
 - The day before the strike → 2026-12-27 / Díaz-Canel says Cuba does not want war but does not fear it
@@ -739,6 +759,7 @@ Trump to Politico, via Anadolu · Policy · dec22
 
 That condition foreshadowed the argument Washington made after the strike. It does not establish when the decision was made. [Anadolu](https://www.aa.com.tr/en/americas/timeline-sanctions-to-strikes-how-trump-escalated-us-pressure-on-cuba/4173497) · [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/)
 
+- His prediction four days earlier → 2026-12-18 / Trump predicts something “very dramatic and positive” in Cuba
 - Public timetable → 2026-12-24 / Trump suggests a decision is weeks away
 - Rationale after the strike → 2026-12-28 / Washington argues it acted to prevent a threat
 
@@ -1622,6 +1643,16 @@ The plane used in the leaflet flight was registered to it. Its YouTube channel c
 
 182. UN Digital Library · voting data · [Voting record for A/RES/79/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba](https://digitallibrary.un.org/record/4064910?ln=en) — 30 October 2024 · official tally (embargotallyearlier)
 
+183. Marketplane · Canadian register data · [C-ILYU: 2020 TRUE CENTRE Flying Boat](https://www.marketplane.ca/registry/C-ILYU) — Copy of the public register. We checked the details against Transport Canada’s own record, which is not linked because it shows a postal address (planeregister)
+
+184. White House · video · [President Trump Participates in a Working Visit with the President of the Republic of Korea](https://www.youtube.com/watch?v=v2iU51awX_c&t=666s) — 18 December 2026 · the Cuba questions begin at 11:06 (koreavideo)
+
+185. Roll Call · Factba.se transcript · [Remarks: Donald Trump Holds a Bilat with Lee Jae Myung of South Korea, December 18, 2026](https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-lee-jae-myung-south-korea-mar-a-lago-december-18-2026/) — Independent transcript of the same event (koreatranscript)
+
+186. AFP via Canadian Affairs · [Trump predicts ‘very dramatic’ events in Cuba](https://www.canadianaffairs.news/2026/12/19/trump-predicts-very-dramatic-events-in-cuba/) — The remarks, and what he said at the G20 summit that week (dramaticafp)
+
+187. EFE via El Heraldo · [Trump asegura que algo “muy dramático” ocurrirá en Cuba antes de dos años](https://www.elheraldo.co/mundo/2026/12/18/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos/) — Spanish-language report with his December 12 comment and the reported military plans (dramaticefe)
+
 ## Media ledger
 
 Resized WebP with CSS crops. No strike footage.
@@ -1678,6 +1709,9 @@ Resized WebP with CSS crops. No strike footage.
 - [Elizabeth Warren · 2020](https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_%2849375200863%29_%28cropped%29.jpg) · Gage Skidmore · [CC by-sa/2.0](https://creativecommons.org/licenses/by-sa/2.0/)
 
 - [Tedros Adhanom Ghebreyesus · 2025](https://commons.wikimedia.org/wiki/File:Tedros_Adhanom_Ghebreyesus_September_2025.jpg) · Derek French / European Commission · [CC by/4.0](https://creativecommons.org/licenses/by/4.0/)
+
+- [Trump answers a Cuba question at Mar-a-Lago · 18 December 2026](https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Working_Visit_with_the_President_of_the_Republic_of_Korea.webm) · The White House · Public domain
+  Still from the official White House video, about 11 minutes 35 seconds in, as Trump says “there are some that are going to topple.” Marco Rubio is second from right. We cropped out the banner at the bottom.
 
 - [Ratcliffe, Trump and Rubio follow the Caracas raid from Mar-a-Lago · 3 January 2026](https://commons.wikimedia.org/wiki/File:P20260103MR-0139_President_Donald_Trump,_CIA_Director_John_Ratcliffe_and_Secretary_of_State_Marco_Rubio_monitor_U.S._military_operations_in_Venezuela.jpg) · Molly Riley / White House · Public domain
   Official White House photograph taken during the operation. It shows the U.S. side only.

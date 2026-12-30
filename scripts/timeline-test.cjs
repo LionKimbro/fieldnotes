@@ -128,7 +128,7 @@ const {chromium} = require('../.work/node_modules/playwright-core')
       if(!$('#rail .chosen'))throw Error('Not visible '+e.id)
       for(const subject of all('#focus .subject')){
         const linkCount=subject.querySelectorAll('.read-link').length
-        const verifiedWikipediaOnly=['Morón','Matanzas','Haina','Summerland Key'].includes(subject.querySelector('button')?.textContent)
+        const verifiedWikipediaOnly=['Morón','Cabañas'].some(name=>subject.textContent.startsWith(name))
         if(linkCount!==(verifiedWikipediaOnly?1:2))throw Error(e.id)
         count++
       }
@@ -206,6 +206,26 @@ const {chromium} = require('../.work/node_modules/playwright-core')
     return bad
   })
   assert.deepEqual(claims,[])
+  // House rules in CLAUDE.md: regional maps share their pins, and missing articles are listed.
+  const maps=await p.evaluate(()=>{
+    const seen={},bad=[]
+    for(const e of events){
+      jump(e.id)
+      if(exhibit)continue
+      mapAt('region',e.pins)
+      const pins=all('#labels [data-location]').map(b=>b.dataset.location).sort().join()
+      const frame=e.pins.some(k=>['dc','ny','caracas'].includes(k))?'wide':'near'
+      if((seen[frame]??=pins)!==pins)bad.push(e.id+' '+pins)
+    }
+    return bad
+  })
+  assert.deepEqual(maps,[])
+  const missing=await p.evaluate(()=>[
+    ...Object.keys(people).filter(k=>!reading[k]||reading[k][1]===null).map(k=>people[k][0]),
+    ...Object.keys(placeReading).filter(k=>placeReading[k][1]===null).map(k=>locations[k]?.[0]||k)
+  ])
+  const pending=require('node:fs').readFileSync('PENDING-LINKS.md','utf8')
+  for(const name of missing)assert.ok(pending.includes(name.replace('Steven Edwin','Steven')),'Add to PENDING-LINKS.md: '+name)
   // Every photo loads, has a caption and a note where needed, and none is generic filler.
   const pictures=await p.evaluate(async()=>{
     const bad=[]

@@ -6,6 +6,8 @@ Open [index.html](index.html) directly in a modern browser. No install, network 
 
 ## Start here next time
 
+House rules that apply to every entry are in [CLAUDE.md](../../CLAUDE.md). Missing encyclopedia articles are in [PENDING-LINKS.md](../../PENDING-LINKS.md).
+
 Read [the linked evidence ledger](research/LEDGER.md). Source IDs in sources.js are stable. Append new entries to preserve the numeric citation order. events.js holds the chronology, profile notes, place keys and labeled related-event links. Each paragraph ends with its sources in brackets. Add entries in narrative order. Keep the difference between dates of publication and occurrence explicit. For an update, change the cutoff in index.html and app.js and the ledger heading in scripts/export.cjs. Keep a dated snapshot first. Run `node scripts/export.cjs` from this folder to regenerate the ledger and check references. The event fragment in the URL supports links such as index.html#fox, #march, #release, #impact and #evidence.
 
 The opening view centers on the impact. Arrow keys step through the story or the isolated track. Choose Full story for the policy background, or click a track name to isolate it. Click again to clear. The timeline uses a linear time axis and an overview of the entire reporting period. Drag the grid, use horizontal scrolling or Shift-wheel, or drag the overview. Numbered groups zoom to their contents. Untimed entries on December 28 are grouped editorially. The map accepts drag, buttons and Shift-wheel. Government seats and regional pins provide context. They should never be read as the exact position of an official, a flight or a vessel.
@@ -96,8 +98,9 @@ No arrows were added to directLinks. The new entries use related links only, sin
 
 ## Statements, contacts and people · December 29
 
-Eight entries were added: leaflets, airwarning, statement, contact, readytalk, reply, council and call. dec19 was rewritten from the official transcript. The edition has 80 events and 182 sources, including the UN voting records added to embargovote.
+Eight entries were added: leaflets, airwarning, statement, contact, readytalk, reply, council and call. dec19 was rewritten from the official transcript. The edition has 81 events and 187 sources, including the UN voting records added to embargovote.
 
+- dramatic (December 18) was added later. Quotes were checked against the White House video captions and the Roll Call transcript; its photo is a frame from that public domain video.
 - Claim labels: a paragraph can open with {level:who}, for example {side:Trump}. Levels are in the certainty object in events.js. "On record" means the original was read; it never means the content is true. Entries tagged Attack from December 4 on must have at least one label. Always name who reports or claims something. Never use a bare "Reported" status.
 - People: each profile belongs in people, nameForms and directory. A portrait is optional; initials appear without one. No free portrait was found for Soberón, Álvarez Casas or Romero Curbelo. Organizations are in groups.
 - Rodríguez Castro and Bruno Rodríguez are different people. nameForms matches longer names first.
@@ -113,7 +116,7 @@ The design experiment moved the timeline above the map. The original evidence cu
 
 The Two days preset shows estimated morning and afternoon windows. Gradient intensity is an editorial timing cue, not a probability or a measured flight duration. The 25–26 December band covers two dates of reporting. The clock switch uses the known December offsets. When adding future dates, update the story bounds, presets, periods, clock handling, related links and arrows. Test whether new same-day events can be reached without introducing a clock time.
 
-Encyclopedia URLs are in background.js. They are supplemental reading and do not count toward the evidence index. Both publishers’ page titles were checked for all five aircraft. The F-35A uses the family entry. Grokipedia lists Dan Caine as Daniel Caine. No standalone Grokipedia biography for Bruno Rodríguez Parrilla was found. The explicitly labeled Cuban foreign relations article mentions him and his announcement. His Wikipedia link is biographical. Public figures without full profiles have supplemental links when named. Keep the subject names and aircraft aliases in sync with the copy. The links and supporting notes are in [Background reading](research/BACKGROUND.md).
+Encyclopedia URLs are in background.js. They are supplemental reading and do not count toward the evidence index. Both publishers’ page titles were checked for all five aircraft. The F-35A uses the family entry. Grokipedia lists Dan Caine as Daniel Caine. Bruno Rodríguez Parrilla now has a Grokipedia biography, which replaced the foreign relations article. His Wikipedia link is biographical. Public figures without full profiles have supplemental links when named. Keep the subject names and aircraft aliases in sync with the copy. The links and supporting notes are in [Background reading](research/BACKGROUND.md).
 
 Run `node scripts/timeline-test.cjs` for the chart checks. They use the same local Playwright and Edge setup as the original smoke test. The added runtime files are timeline.js, timeline.css and background.js. Keep them beside index.html.
 

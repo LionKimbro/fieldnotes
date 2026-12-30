@@ -5,8 +5,9 @@ const locations={
  dc:['Washington, D.C.',-77.04,38.9,'U.S. policy and Congress'],
  ny:['New York',-74,40.75,'United Nations headquarters'],
  palm:['Palm Beach',-80.04,26.69,'Mar-a-Lago briefing'],
- keys:['Key West',-81.78,24.56,'Possible target in the May allegation'],
+ // Before Key West, so that Key West stays on top where the two pins overlap.
  summerland:['Summerland Key',-81.44,24.66,'Takeoff and landing point of the December 4 leaflet flight'],
+ keys:['Key West',-81.78,24.56,'Possible target in the May allegation'],
  fl:['Florida',-81.8,28.6,'Regional context for reported aircraft movements'],
  caracas:['Caracas',-66.9,10.49,'January raid and Venezuelan oil supply'],
  tehran:['Tehran',51.39,35.69,'Iran, named in a U.S. intelligence assessment'],
@@ -117,7 +118,8 @@ function draw(){
  ctx.beginPath();path(cuba);ctx.fillStyle='#91ada7';ctx.fill();ctx.strokeStyle='#c1d2c9';ctx.stroke()
  if(ranges){const notes=drawRanges(p,path,label,W,H);html+=notes}
  const spread=global&&zoom<2
- const candidates=ranges?['keys','gtmo',...(W<560?[]:['moron'])]:spread?['hav','dc','caracas','tehran']:Object.keys(locations).filter(k=>k!=='summerland'||zoom>2) // Too close to Key West to label at first.
+ // Every regional map shows the same places. See CLAUDE.md for the exceptions.
+ const candidates=ranges?['keys','gtmo',...(W<560?[]:['moron'])]:spread?['hav','dc','caracas','tehran']:Object.keys(locations)
  const distance=(a,b)=>{
    const [x,y]=p(locations[a].slice(1,3)),[u,v]=p(locations[b].slice(1,3))
    return Math.hypot(x-u,y-v)
