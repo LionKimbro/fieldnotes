@@ -1072,5 +1072,23 @@ const S = {
     "Report that the U.S. stopped negotiating with Raúl Castro’s grandson",
     "26 December · secondhand, our description of the headline; the Post article of December 25 was not opened",
     "https://en.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349206-eeuu-dejo-negociar-cangrejo-escaso-poder-dentro"
+  ],
+  "embargotally": [
+    "UN Digital Library · voting data",
+    "Voting record for A/RES/81/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba",
+    "28 October 2026 · official tally and each country’s vote",
+    "https://digitallibrary.un.org/record/4131295?ln=en"
+  ],
+  "embargotallyprior": [
+    "UN Digital Library · voting data",
+    "Voting record for A/RES/80/4 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba",
+    "29 October 2025 · official tally for the previous year",
+    "https://digitallibrary.un.org/record/4091600?ln=en"
+  ],
+  "embargotallyearlier": [
+    "UN Digital Library · voting data",
+    "Voting record for A/RES/79/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba",
+    "30 October 2024 · official tally",
+    "https://digitallibrary.un.org/record/4064910?ln=en"
   ]
 };

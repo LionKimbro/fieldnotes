@@ -96,7 +96,7 @@ No arrows were added to directLinks. The new entries use related links only, sin
 
 ## Statements, contacts and people · December 29
 
-Eight entries were added: leaflets, airwarning, statement, contact, readytalk, reply, council and call. dec19 was rewritten from the official transcript. The edition has 80 events and 179 sources.
+Eight entries were added: leaflets, airwarning, statement, contact, readytalk, reply, council and call. dec19 was rewritten from the official transcript. The edition has 80 events and 182 sources, including the UN voting records added to embargovote.
 
 - Claim labels: a paragraph can open with {level:who}, for example {side:Trump}. Levels are in the certainty object in events.js. "On record" means the original was read; it never means the content is true. Entries tagged Attack from December 4 on must have at least one label. Always name who reports or claims something. Never use a bare "Reported" status.
 - People: each profile belongs in people, nameForms and directory. A portrait is optional; initials appear without one. No free portrait was found for Soberón, Álvarez Casas or Romero Curbelo. Organizations are in groups.

@@ -564,11 +564,13 @@ She described additional funding needs for food aid and logistical support acros
 
 ## 2026-10-28  — Cuba challenges the fuel blockade at the United Nations
 
-Official statement · resolution · Diplomacy · embargovote
+Cuban statement · UN voting record · Diplomacy · embargovote
 
 Foreign Minister Bruno Rodríguez told the General Assembly that the tightened fuel restrictions were a form of economic warfare and collective punishment, describing effects on food, health, drinking water and education. These are Cuba’s official claims and characterizations. [Bruno Rodríguez · United Nations](https://estatements.un.org/estatements/10.0010/20261028100000000/gvfQTEIWbQtxrtF/CvSvaKXtseJqYzI_nyc_en.pdf#page=1)
 
-The General Assembly adopted A/RES/81/7 calling for an end to the longstanding U.S. economic, commercial and financial embargo on Cuba. [United Nations General Assembly](https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf)
+The General Assembly adopted A/RES/81/7 calling for an end to the longstanding U.S. economic, commercial and financial embargo on Cuba. The vote was 130 in favor and 17 against, with 25 abstentions. The other 21 member states did not vote. [United Nations General Assembly](https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf) · [UN Digital Library · voting data](https://digitallibrary.un.org/record/4131295?ln=en)
+
+The United States, Israel, Argentina and Ukraine were among those voting no. Canada, France and the United Kingdom voted yes. Support was lower than in the two previous years: the vote was 165 to 7 in 2025, with 12 abstentions, and 187 to 2 in 2024, with one. [UN Digital Library · voting data](https://digitallibrary.un.org/record/4131295?ln=en) · [UN Digital Library · voting data](https://digitallibrary.un.org/record/4091600?ln=en) · [UN Digital Library · voting data](https://digitallibrary.un.org/record/4064910?ln=en)
 
 - January fuel restrictions → 2026-01-29 / Oil suppliers face a tariff threat
 - Humanitarian testimony → 2026-10-19 / World Food Programme describes costly relief operations
@@ -1232,7 +1234,7 @@ Met on December 29 at Cuba’s request and took no action. [UN News](https://new
 
 **UN General Assembly** · All UN member states
 
-Voted in October for an end to the U.S. embargo. [United Nations General Assembly](https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf)
+Voted 130 to 17 in October for an end to the U.S. embargo, with 25 abstentions. [United Nations General Assembly](https://digitallibrary.un.org/record/4132081/files/A_RES_81_7-EN.pdf) · [UN Digital Library · voting data](https://digitallibrary.un.org/record/4131295?ln=en)
 
 **World Health Organization** · UN health agency
 
@@ -1613,6 +1615,12 @@ The plane used in the leaflet flight was registered to it. Its YouTube channel c
 178. Bloomberg via Investing.com · [Rubio spoke with Castro’s grandson after Cuba strike, Bloomberg reports](https://www.investing.com/news/economy-news/rubio-spoke-with-castros-grandson-after-cuba-strike-bloomberg-reports-5107010) — 29 December · secondhand; the original could not be opened (callbloomberg)
 
 179. CiberCuba, relaying The Washington Post · [Report that the U.S. stopped negotiating with Raúl Castro’s grandson](https://en.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349206-eeuu-dejo-negociar-cangrejo-escaso-poder-dentro) — 26 December · secondhand, our description of the headline; the Post article of December 25 was not opened (nietopost)
+
+180. UN Digital Library · voting data · [Voting record for A/RES/81/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba](https://digitallibrary.un.org/record/4131295?ln=en) — 28 October 2026 · official tally and each country’s vote (embargotally)
+
+181. UN Digital Library · voting data · [Voting record for A/RES/80/4 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba](https://digitallibrary.un.org/record/4091600?ln=en) — 29 October 2025 · official tally for the previous year (embargotallyprior)
+
+182. UN Digital Library · voting data · [Voting record for A/RES/79/7 — Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba](https://digitallibrary.un.org/record/4064910?ln=en) — 30 October 2024 · official tally (embargotallyearlier)
 
 ## Media ledger
 
