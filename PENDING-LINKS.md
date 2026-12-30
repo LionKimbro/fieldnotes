@@ -14,4 +14,4 @@ Last checked: 30 December 2026
 | Lázaro Álvarez Casas | Cuban interior minister | CIA visit, profile | No |
 | Ramón Romero Curbelo | Head of Cuban intelligence | CIA visit, profile | No |
 | Skywalker X8 | Hobby drone identified in the released photos | Evidence tested | No |
-| True Centre Flying Boat | One-off homebuilt plane, C-ILYU | Leaflet flight | No |
+| True Centre Flying Boat | One-off homebuilt plane, C-ILYU | Leaflet flight | No, registry page linked |

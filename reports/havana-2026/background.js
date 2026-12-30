@@ -8,8 +8,6 @@ const reading = {
   'A-10': ['Fairchild_Republic_A-10_Thunderbolt_II'],
   'F-15E': ['McDonnell_Douglas_F-15E_Strike_Eagle'],
   'GBU-39': ['GBU-39_Small_Diameter_Bomb'],
-  'Amphibious aircraft': ['Amphibious_aircraft'],
-  'Ultralight aircraft': ['Ultralight_aviation'],
   'Aerial drones': ['Unmanned_aerial_vehicle'],
   'Sea drones': ['Unmanned_surface_vehicle'],
   'Underwater drones': ['Unmanned_underwater_vehicle'],
@@ -36,12 +34,15 @@ const reading = {
   'Nicolás Maduro': ['Nicolás_Maduro'],
   'Trey Yingst': ['Trey_Yingst']
 }
-const aircraft=['KC-135','KC-46','F-35A','A-10','F-15E','Amphibious aircraft','Ultralight aircraft']
+const aircraft=['KC-135','KC-46','F-35A','A-10','F-15E','True Centre Flying Boat']
+// Equipment with no encyclopedia article: [name shown, publisher, link].
+const otherReference={
+  'True Centre Flying Boat':['2020 True Centre Flying Boat (C-ILYU)','Marketplane','https://www.marketplane.ca/registry/C-ILYU']
+}
 const bombs=['GBU-39']
 const drones=['Aerial drones','Sea drones','Underwater drones','Midget submarines']
 // Some equipment is described in words rather than by its name in the guide.
 const mentions={
-  'Amphibious aircraft':/amphibious/i,'Ultralight aircraft':/ultralight/i,
   'Aerial drones':/(?<!sea |underwater |surface |ship-sinking )\bdrones?\b(?! boat)/i,
   'Sea drones':/drone boats?|boat hulls|sea drones?|surface drones?|naval hulls/i,
   'Underwater drones':/underwater (craft|systems|vehicle)|torpedo-like/i,'Midget submarines':/midget submarine/i
@@ -49,6 +50,10 @@ const mentions={
 const mentioned=(k,content)=>mentions[k]?mentions[k].test(content):content.includes(k)
 const aircraftPhotos={jet:'F-35A',tanker:'KC-46'}
 function readingLinks(key, full=false,index=reading){
+  if(otherReference[key]){
+    const [name,publisher,url]=otherReference[key],label=publisher+' · '+name
+    return '<a class="read-link" href="'+url+'" '+ext+' aria-label="'+label+'" data-publisher="'+publisher+'" data-article="'+name+'"><i aria-hidden="true">'+publisher[0]+'</i>'+(full?publisher+' ↗':'')+'</a>'
+  }
   if(!index[key])return '' // No article found for some officials.
   const [wiki,grok=wiki]=index[key]
   return [['Grokipedia',grok,'https://grokipedia.com/page/'],['Wikipedia',wiki,'https://en.wikipedia.org/wiki/']].filter(([,slug])=>slug).map(([publisher,slug,base])=>{
@@ -148,7 +153,7 @@ function droneReading(content){
 }
 function equipmentGuide(title,keys){
   if(!keys.length)return ''
-  return '<div class="reading"><span class="small">'+title+'</span>'+keys.map(k=>'<span class="subject">'+k+readingLinks(k,keys.length===1)+'</span>').join('')+'</div>'
+  return '<div class="reading"><span class="small">'+title+'</span>'+keys.map(k=>'<span class="subject">'+(otherReference[k]?.[0]||k)+readingLinks(k,keys.length===1)+'</span>').join('')+'</div>'
 }
 function otherReading(content){
   const keys=Object.keys(reading).filter(k=>!people[k]&&!aircraft.includes(k)&&!bombs.includes(k)&&!drones.includes(k)&&content.includes(k))

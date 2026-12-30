@@ -9,7 +9,7 @@ When you add, edit or review an entry, check that entry against this list and fi
 ### Encyclopedia links
 - Link every city or other named place, aircraft type, bomb or missile type, drone type and profiled person that an entry mentions, if an article exists.
 - Grokipedia comes first, Wikipedia second.
-- If a type has no article, link the class it belongs to. The leaflet plane is a one-off, so it links to amphibious and ultralight aircraft.
+- If a type has no article on either site, name it exactly and link the best page about that specific thing, such as a registry entry (`otherReference` in `background.js`). Do not substitute links to a general class: the leaflet plane links to its Marketplane registry page, not to amphibious or ultralight aircraft.
 - Check both sites before calling an article missing. Grokipedia addresses are case-sensitive and vary: try `Summerland_Key,_Florida`, `Summerland_Key` and `summerland_key`. Open the page and confirm it is about the right subject.
 - If Grokipedia has no article, tell the user in chat, so they can request one, and add it to `PENDING-LINKS.md`. Recheck an entry's pending links when you visit it.
 - The links are set in `background.js`: `reading`, `mentions` and `placeReading`.

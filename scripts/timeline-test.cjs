@@ -128,8 +128,8 @@ const {chromium} = require('../.work/node_modules/playwright-core')
       if(!$('#rail .chosen'))throw Error('Not visible '+e.id)
       for(const subject of all('#focus .subject')){
         const linkCount=subject.querySelectorAll('.read-link').length
-        const verifiedWikipediaOnly=['Morón','Cabañas'].some(name=>subject.textContent.startsWith(name))
-        if(linkCount!==(verifiedWikipediaOnly?1:2))throw Error(e.id)
+        const oneLink=['Morón','Cabañas','2020 True Centre Flying Boat'].some(name=>subject.textContent.startsWith(name))
+        if(linkCount!==(oneLink?1:2))throw Error(e.id)
         count++
       }
       for(const link of all('#focus [data-person]'))if(!people[link.dataset.person])throw Error('No person')
